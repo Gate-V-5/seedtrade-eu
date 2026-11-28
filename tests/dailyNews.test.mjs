@@ -10,9 +10,9 @@ const read=file=>JSON.parse(fs.readFileSync(file,'utf8'))
 const news=read('src/generated/news.json'),registry=read('src/data/news_sources.json'),initial=news.items.filter(item=>item.stream).slice(0,4)
 const clone=item=>structuredClone(item),asOf='2026-10-01'
 
-test('reviewed collection and 23 active public source families validate',()=>{
+test('reviewed collection and 26 active public source families validate',()=>{
  assert.deepEqual(validateDailyNews(news,registry),[])
- assert.equal(registry.sources.filter(source=>source.active).length,23)
+ assert.equal(registry.sources.filter(source=>source.active).length,26)
  assert.deepEqual(validateSourceRegistry({...registry,sources:[...registry.sources,registry.sources[0]]}).length>0,true)
  const restricted=clone(registry);restricted.sources[0].access_type='SUBSCRIPTION';assert.ok(validateSourceRegistry(restricted).length)
  assert.ok(validateSourceRegistry({sources:[null]}).length)

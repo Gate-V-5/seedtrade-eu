@@ -6,7 +6,7 @@ import assert from 'node:assert/strict'
 import {catalogueImageProps} from '../src/catalogueImages.mjs'
 const project=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..')
 // Updating this reviewed pin is a deliberate source review,not a runtime override.
-export const INVENTORY_SHA256='802617bd42783fce7c3fbd392cbdab55504687ea2f6861870409867b37e94073'
+export const INVENTORY_SHA256='9b771ba3af8fdc1ed60902e56f35e4f002528b1e601b962ae0e798f6a682fc48'
 const digest=b=>createHash('sha256').update(b).digest('hex')
 function webpSize(b){
  assert.equal(b.toString('ascii',0,4),'RIFF');assert.equal(b.toString('ascii',8,12),'WEBP')

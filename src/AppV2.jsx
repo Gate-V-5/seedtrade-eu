@@ -4,7 +4,7 @@ import QualitySpecifications from './b2b/QualitySpecifications.jsx'
 import {listingTrading} from './listingTrading.mjs'
 import EventsCalendar,{HomepageEventStrip} from './EventsCalendar.jsx'
 import {languageHref} from './i18n/languageState.mjs'
-import {PartnerAudience,InsightArticle,InsightVisual,InsightContext} from './PartnerInsights.jsx'
+import {InsightArticle,InsightVisual,InsightContext} from './PartnerInsights.jsx'
 import {featuredInsights} from './partnerInsights.mjs'
 import AnalysisContinuation from './AnalysisContinuation.jsx'
 import MarketIntelligenceBackLink from './MarketIntelligenceBackLink.jsx'
@@ -258,7 +258,23 @@ function FixedEvidenceImage({ name }) {
 }
 function LinkedSpecies({ item }) { const linked=(item.links?.crops || []).map(name=>speciesMaster.species.find(species=>species.aliases.some(alias=>alias.toLowerCase()===String(name).toLowerCase()) || species.common_name_en.toLowerCase()===String(name).toLowerCase())).filter(Boolean); return linked.length ? <p className="linked-species">{[...new Map(linked.map(species=>[species.species_id,species])).values()].map((species,index)=><span key={species.species_id}>{index ? " · " : ""}<SpeciesName species={species}/></span>)}</p> : null }
 const homepageInsightTitles={"ista-seed-priming-webinar-2026":"Seed Priming: Science, Testing & Practice","isf-world-seed-congress-toronto-2027":"World Seed Congress 2027 \u2014 Toronto","lagrenas-contract-seed-multiplication-lithuania":"Contract Seed Multiplication in Lithuania"}
-function ArticleCard({ article, homepage=false }) { const {language}=useLanguage(),t=useT(),articleHref=languageHref(`/insights/${article.slug}`,language); return <article className="article-card">{article.editorial_status?<InsightVisual article={article}/>:<EditorialVisual item={article} type="insight"/>}<div className="editorial-card-body"><span className="category"><I18n text={article.category}/></span>{article.editorial_status?<InsightContext article={article}/>:<GeographicLabel item={article} context/>}<h3>{homepage?<a className="insight-title-link" href={articleHref}><BotanicalText>{homepageInsightTitles[article.slug]?t(homepageInsightTitles[article.slug]):localizedContentText(article,language,"title")}</BotanicalText></a>:<BotanicalText>{localizedContentText(article,language,"title")}</BotanicalText>}</h3><LinkedSpecies item={article}/><p className={homepage?"insight-card-summary":undefined}><BotanicalText>{localizedContentText(article,language,"summary")}</BotanicalText></p><small>{article.publication_date} · {article.author}</small><a href={homepage?articleHref:`/insights/${article.slug}`}><T>Read insight →</T></a></div></article> }
+function ArticleCard({ article, homepage=false }) {
+ const {language}=useLanguage(),t=useT(),articleHref=languageHref(`/insights/${article.slug}`,language)
+ if(homepage){
+  const titleId=`insight-card-${article.slug}`,date=new Intl.DateTimeFormat(language.toLowerCase(),{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(article.publication_date+'T12:00:00Z'))
+  const action=article.category==='EVENT'?'View event →':article.category==='RESEARCH'?'Read research →':'Read insight →'
+  return <article className="article-card"><a className="insight-card-link" href={articleHref} aria-labelledby={titleId}>
+   {article.editorial_status?<InsightVisual article={article}/>:<EditorialVisual item={article} type="insight"/>}
+   <div className="editorial-card-body"><span className="category"><I18n text={article.category}/></span>
+    {article.editorial_status?<InsightContext article={article} labelDates/>:<GeographicLabel item={article} context/>}
+    <h3 id={titleId}><BotanicalText>{homepageInsightTitles[article.slug]?t(homepageInsightTitles[article.slug]):localizedContentText(article,language,"title")}</BotanicalText></h3>
+    <LinkedSpecies item={article}/><p className="insight-card-summary"><BotanicalText>{localizedContentText(article,language,"summary")}</BotanicalText></p>
+    <small className="insight-publication"><span><T>Published</T> <time dateTime={article.publication_date}>{date}</time></span><span>{article.author}</span></small>
+    <span className="insight-card-action"><T>{action}</T></span>
+   </div></a></article>
+ }
+ return <article className="article-card">{article.editorial_status?<InsightVisual article={article}/>:<EditorialVisual item={article} type="insight"/>}<div className="editorial-card-body"><span className="category"><I18n text={article.category}/></span>{article.editorial_status?<InsightContext article={article}/>:<GeographicLabel item={article} context/>}<h3><BotanicalText>{localizedContentText(article,language,"title")}</BotanicalText></h3><LinkedSpecies item={article}/><p><BotanicalText>{localizedContentText(article,language,"summary")}</BotanicalText></p><small>{article.publication_date} · {article.author}</small><a href={`/insights/${article.slug}`}><T>Read insight →</T></a></div></article>
+}
 // Match the build snapshot during hydration; apply the actual date afterwards.
 function useNewsDate() {
   const [date,setDate]=useState(()=>globalThis.__SEEDTRADE_NEWS_DATE__ || (typeof document!=='undefined'&&document.querySelector('meta[name=seedtrade-news-render-date]')?.content) || newsDate())
@@ -490,7 +506,7 @@ function Home() {
       <section className="top-news"><div className="section-head"><div><p className="eyebrow"><T>Top News</T></p><h2><T>What is changing now</T></h2></div><a href={languageHref('/news',language)}><T>Browse News</T><span aria-hidden="true"> →</span></a></div><DailyNewsHighlights/></section>
       <IntelligenceOverview/><PeriodNote/>
       <section className="market-snapshot" {...marketCarousel.handlers}><div className="section-head"><div><p className="eyebrow"><T>Current market numbers</T></p><h2><T>European Seed Market Snapshot</T></h2></div><a href="/market"><T>All categories →</T></a></div><SnapshotCardTrain cards={catalogueSnapshot} shown={circularSlice(catalogueSnapshot,marketCarousel.position,marketCarousel.visible)}/><div className="carousel-controls"><button className="carousel-pause" type="button" aria-pressed={marketCarousel.manualPaused} onClick={marketCarousel.togglePause}>{t(marketCarousel.manualPaused?"Resume rotation":"Pause rotation")}</button><button type="button" onClick={()=>marketCarousel.move(-1)} aria-label={t("Previous market category")}>←</button><button type="button" onClick={()=>marketCarousel.move(1)} aria-label={t("Next market category")}>→</button></div><p className="rotation-note"><T>Cards advance one position approximately every 2–3 seconds. This is display rotation only.</T></p></section>
-      <HomepageEventStrip/><section id="research-insights" className="insights-teaser"><div className="section-head"><div><p className="eyebrow"><T>Research & Partner Insights / Events</T></p><h2><T>Context beyond the numbers</T></h2></div><a href="/insights"><T>View all →</T></a></div><div className="article-grid visual-insights">{featuredInsights(insights).map(a => <ArticleCard key={a.slug} article={a} homepage/>)}</div><PartnerAudience/><p className="muted"><T>Editorial content does not influence Market Signal or quantitative calculations.</T></p></section>
+      <HomepageEventStrip/><section id="research-insights" className="insights-teaser"><div className="section-head"><div><p className="eyebrow"><T>Research & Partner Insights / Events</T></p><h2><T>Context beyond the numbers</T></h2></div><a href="/insights"><T>View all →</T></a></div><div className="article-grid visual-insights">{featuredInsights(insights).map(a => <ArticleCard key={a.slug} article={a} homepage/>)}</div><div className="insights-cooperation"><a href="mailto:info@seedtrade.eu"><T>Discuss a Partner Insight</T> <span aria-hidden="true">→</span></a></div></section>
       <ActiveBuyingRequests/><NetworkInterest/>
     </main>
   </>

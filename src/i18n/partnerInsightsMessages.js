@@ -1,4 +1,8 @@
 export const partnerInsightsRows=[
+['View event →','Veranstaltung ansehen →','Voir l’événement →','Ver evento →','Vedi evento →'],
+['Read research →','Forschung lesen →','Lire l’étude →','Leer investigación →','Leggi la ricerca →'],
+['Event dates','Veranstaltungstermine','Dates de l’événement','Fechas del evento','Date dell’evento'],
+['Published','Veröffentlicht','Publié le','Publicado el','Pubblicato il'],
 ['Audience statistics','Zielgruppenstatistiken','Statistiques d’audience','Estadísticas de audiencia','Statistiche del pubblico'],
 ['Active Users','Aktive Nutzer','Utilisateurs actifs','Usuarios activos','Utenti attivi'],
 ['Seed Priming: Science, Testing & Practice','Seed Priming: Forschung, Prüfung & Praxis','Priming : science, essais et pratique','Priming: ciencia, análisis y práctica','Priming: scienza, analisi e pratica'],

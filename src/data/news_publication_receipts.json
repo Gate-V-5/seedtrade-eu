@@ -26,5 +26,33 @@
     "previous_package_sha256": "9de824344d1aa2b224a7cffef7a3d29f7259cbd65e4ab3cc07e2be8f7e45e594",
     "editorial_evidence_reference": "Current owner message: SEEDTRADE.EU — STAGE 2 ARTICLE LENGTH & UNIQUE PHOTOGRAPHY UPDATE",
     "publication_authorization_reference": "Current owner message: SEEDTRADE.EU — STAGE 2 ARTICLE LENGTH & UNIQUE PHOTOGRAPHY UPDATE"
+  },
+  "december-2026-ista-seed-health-priming-webinars": {
+    "status": "APPROVED_AFTER_PRIVATE_VALIDATION",
+    "package_sha256": "e3522304ae83b8ed6764b98800287e3012adc1243dd0e026a43c2b607528a7cb",
+    "source_draft_sha256": "95d8706ff1dfa33cf2abbd2f50c0622e74fbf479c6cb9b9af0b3781e2c6028ef",
+    "editorial_evidence_reference": "Owner message: OWNER APPROVAL — PROCEED WITH THE COMPLETE INTEGRATED RELEASE (28 November 2026)",
+    "publication_authorization_reference": "Owner message: OWNER APPROVAL — PROCEED WITH THE COMPLETE INTEGRATED RELEASE (28 November 2026)"
+  },
+  "eu-cereal-oilseed-november-2026-balance-sheets": {
+    "status": "APPROVED_AFTER_PRIVATE_VALIDATION",
+    "package_sha256": "ca6b34e516f161bf3a7ed54401f7dc4a76cf717625fc8dc16bfdbe5059116ea6",
+    "source_draft_sha256": "fe44165b2460a9fa4d9fd4f59d414bfedaa1d99112fa02599a368bd1227009ef",
+    "editorial_evidence_reference": "Owner message: OWNER APPROVAL — PROCEED WITH THE COMPLETE INTEGRATED RELEASE (28 November 2026)",
+    "publication_authorization_reference": "Owner message: OWNER APPROVAL — PROCEED WITH THE COMPLETE INTEGRATED RELEASE (28 November 2026)"
+  },
+  "europe-winter-crops-moisture-hardening-november-2026": {
+    "status": "APPROVED_AFTER_PRIVATE_VALIDATION",
+    "package_sha256": "19035d393e2e853930954fed1cab435d9d29fcfc529040be36cad05ed183691f",
+    "source_draft_sha256": "6d6d1efff0011823b8b7464402253d9aed7944f7c9cb7238b3bffc347ab70649",
+    "editorial_evidence_reference": "Owner message: OWNER APPROVAL — PROCEED WITH THE COMPLETE INTEGRATED RELEASE (28 November 2026)",
+    "publication_authorization_reference": "Owner message: OWNER APPROVAL — PROCEED WITH THE COMPLETE INTEGRATED RELEASE (28 November 2026)"
+  },
+  "rapeseed-long-hypocotyl-deep-sowing-research-2026": {
+    "status": "APPROVED_AFTER_PRIVATE_VALIDATION",
+    "package_sha256": "ef8590618b4fa9eef5cc08b219d4222fae6cad720130d4e578779fcb467a8f98",
+    "source_draft_sha256": "9b9392f0bb7c657d8460d46bb04e710b362520598f349e30416ed80e1c6ce5af",
+    "editorial_evidence_reference": "Owner message: OWNER APPROVAL — PROCEED WITH THE COMPLETE INTEGRATED RELEASE (28 November 2026)",
+    "publication_authorization_reference": "Owner message: OWNER APPROVAL — PROCEED WITH THE COMPLETE INTEGRATED RELEASE (28 November 2026)"
   }
 }

@@ -12,10 +12,10 @@ export function InsightVisual({article,hero=false}){
  if(!v)return null
  return <div className={`insight-image-frame${hero?' insight-image-frame-hero':''}`}><img className="news-editorial-image context-image" src={v.src} width={v.width} height={v.height} alt={v.localizations?.[language.toLowerCase()]?.alt||v.alt} loading={hero?'eager':'lazy'} decoding="async" style={{maxWidth:`min(100%, ${v.width}px)`,maxHeight:`min(100%, ${v.height}px)`}}/></div>
 }
-export function InsightContext({article}){
+export function InsightContext({article,labelDates=false}){
  const {language}=useLanguage(),date=d=>new Intl.DateTimeFormat(language.toLowerCase(),{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(d+'T12:00:00Z'))
  return <p className="insight-context">
-  {article.event ? <><time dateTime={article.event.startDate}>{date(article.event.startDate)}</time>
+  {article.event ? <>{labelDates&&<><T>Event dates</T>: </>}<time dateTime={article.event.startDate}>{date(article.event.startDate)}</time>
     {article.event.endDate!==article.event.startDate&&<> – <time dateTime={article.event.endDate}>{date(article.event.endDate)}</time></>}
    </> : <T>Lithuania</T>}
   {article.event&&<> · {article.event.attendanceMode==='OnlineEventAttendanceMode'?<T>Online webinar</T>:<T>Toronto, Canada</T>}</>}

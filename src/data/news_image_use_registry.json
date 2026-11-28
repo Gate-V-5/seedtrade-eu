@@ -2936,6 +2936,1158 @@
         ]
       },
       "reserved_since": "2026-11-17_OWNER_AUTHORIZED_REVISION"
+    },
+    {
+      "photo_id": "cc281c19ada1bcf06b7ab0b9fc0ee55e834413f806607eec528623ca42098d4c",
+      "kind": "PHOTOGRAPH",
+      "first_article_slug": "december-2026-ista-seed-health-priming-webinars",
+      "article_slugs": [
+        "december-2026-ista-seed-health-priming-webinars"
+      ],
+      "original_path": "assets/licensed-news-originals/nov28-events.jpg",
+      "original_sha256": "cc281c19ada1bcf06b7ab0b9fc0ee55e834413f806607eec528623ca42098d4c",
+      "asset_sha256s": [
+        "4bf1b49c9c42fbd1b3f48887116f7878a0da2766796a2204ea5c6e7f712f0b41"
+      ],
+      "source_identity": "https://commons.wikimedia.org/wiki/File:Kiemtafel_(germination_table).jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Kiemtafel_(germination_table).jpg",
+      "creator": "Rasbak",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true,
+      "features": {
+        "algorithm": "DCT64_DHASH64_RGB_MULTICROP_V1",
+        "width": 2272,
+        "height": 1704,
+        "signatures": [
+          {
+            "phash": "411d6d4b766c31ac",
+            "dhash": "0e450d14191699e7",
+            "rgb": [
+              0.4402,
+              0.4235,
+              0.3126
+            ]
+          },
+          {
+            "phash": "413c4b566daa2c6d",
+            "dhash": "47040544592d1f9c",
+            "rgb": [
+              0.499,
+              0.4802,
+              0.3483
+            ]
+          },
+          {
+            "phash": "403f685265a92ee7",
+            "dhash": "0c0226326c170e99",
+            "rgb": [
+              0.4827,
+              0.4658,
+              0.3401
+            ]
+          },
+          {
+            "phash": "40176d6b36b52726",
+            "dhash": "0404045535169d53",
+            "rgb": [
+              0.4601,
+              0.4458,
+              0.3271
+            ]
+          },
+          {
+            "phash": "41b64b52756b2a69",
+            "dhash": "0e01094916693619",
+            "rgb": [
+              0.5087,
+              0.4897,
+              0.3553
+            ]
+          },
+          {
+            "phash": "4097685a766d2bac",
+            "dhash": "18020514da2b0db3",
+            "rgb": [
+              0.492,
+              0.4751,
+              0.3469
+            ]
+          },
+          {
+            "phash": "40956d49726c3dae",
+            "dhash": "01294b326b2e39a7",
+            "rgb": [
+              0.4681,
+              0.4539,
+              0.3331
+            ]
+          },
+          {
+            "phash": "41b6685a545d72da",
+            "dhash": "0c21139228d36c33",
+            "rgb": [
+              0.5095,
+              0.4903,
+              0.3556
+            ]
+          },
+          {
+            "phash": "40976d4b525c51de",
+            "dhash": "2a610b1939765967",
+            "rgb": [
+              0.4921,
+              0.4751,
+              0.3467
+            ]
+          },
+          {
+            "phash": "409527497b4e594f",
+            "dhash": "230b86add36d3347",
+            "rgb": [
+              0.4671,
+              0.453,
+              0.3321
+            ]
+          },
+          {
+            "phash": "053a556a562f6a35",
+            "dhash": "83069003232e2a1d",
+            "rgb": [
+              0.5413,
+              0.521,
+              0.3685
+            ]
+          },
+          {
+            "phash": "502d5a75292a65b7",
+            "dhash": "024b5059162a0b8e",
+            "rgb": [
+              0.5235,
+              0.507,
+              0.3653
+            ]
+          },
+          {
+            "phash": "5c076c7236b53358",
+            "dhash": "a22615361f97dc59",
+            "rgb": [
+              0.4481,
+              0.4364,
+              0.3204
+            ]
+          },
+          {
+            "phash": "07bc52156a54757a",
+            "dhash": "87994949d6aca937",
+            "rgb": [
+              0.5693,
+              0.5487,
+              0.387
+            ]
+          },
+          {
+            "phash": "40b74b5255d93a6c",
+            "dhash": "944943755cab2e38",
+            "rgb": [
+              0.5483,
+              0.5321,
+              0.3823
+            ]
+          },
+          {
+            "phash": "57916749434e4d27",
+            "dhash": "028b55583b4e3ba7",
+            "rgb": [
+              0.4655,
+              0.4539,
+              0.3331
+            ]
+          },
+          {
+            "phash": "43ac6ad6258a6acd",
+            "dhash": "146305975995a65c",
+            "rgb": [
+              0.5559,
+              0.5351,
+              0.3774
+            ]
+          },
+          {
+            "phash": "40952dcb324c75d7",
+            "dhash": "45278d3575a69a66",
+            "rgb": [
+              0.528,
+              0.5126,
+              0.3682
+            ]
+          },
+          {
+            "phash": "519435e52d632af8",
+            "dhash": "b22b5463ecbae68e",
+            "rgb": [
+              0.44,
+              0.4288,
+              0.3149
+            ]
+          },
+          {
+            "phash": "0b6f5c591211557b",
+            "dhash": "78010006244c4805",
+            "rgb": [
+              0.5219,
+              0.5002,
+              0.3474
+            ]
+          },
+          {
+            "phash": "5e574a6b60762561",
+            "dhash": "244c48058a091b05",
+            "rgb": [
+              0.5525,
+              0.5372,
+              0.3873
+            ]
+          },
+          {
+            "phash": "5a362996054b66bd",
+            "dhash": "8a091b05cce3b7f6",
+            "rgb": [
+              0.3725,
+              0.3592,
+              0.295
+            ]
+          },
+          {
+            "phash": "19794f2c92db24aa",
+            "dhash": "212d245a088619b2",
+            "rgb": [
+              0.6097,
+              0.5868,
+              0.3804
+            ]
+          },
+          {
+            "phash": "76a956a56a9445ca",
+            "dhash": "088619b251b16df7",
+            "rgb": [
+              0.6275,
+              0.6142,
+              0.4195
+            ]
+          },
+          {
+            "phash": "529eb2a62ce10d79",
+            "dhash": "51b16df79e78e1c5",
+            "rgb": [
+              0.3969,
+              0.3845,
+              0.311
+            ]
+          },
+          {
+            "phash": "0cb854aa57b36a95",
+            "dhash": "30a845231eda4ad3",
+            "rgb": [
+              0.6315,
+              0.6052,
+              0.4165
+            ]
+          },
+          {
+            "phash": "579425c93ae29c93",
+            "dhash": "1eda4ad3b20e3df5",
+            "rgb": [
+              0.5208,
+              0.5076,
+              0.3606
+            ]
+          },
+          {
+            "phash": "7ee4061e5800f9f9",
+            "dhash": "b20e3df5cd3f7f7b",
+            "rgb": [
+              0.2344,
+              0.2288,
+              0.191
+            ]
+          },
+          {
+            "phash": "409f6e5a65ad2a2c",
+            "dhash": "010b07243b4b2c9b",
+            "rgb": [
+              0.4995,
+              0.4836,
+              0.3527
+            ]
+          }
+        ]
+      },
+      "reserved_since": "2026-11-28"
+    },
+    {
+      "photo_id": "dbf6033187ebc62b4915403e9bea87dce4ec3f3ecae06d3116de85d66bf0abd8",
+      "kind": "PHOTOGRAPH",
+      "first_article_slug": "eu-cereal-oilseed-november-2026-balance-sheets",
+      "article_slugs": [
+        "eu-cereal-oilseed-november-2026-balance-sheets"
+      ],
+      "original_path": "assets/licensed-news-originals/nov28-trade.jpg",
+      "original_sha256": "dbf6033187ebc62b4915403e9bea87dce4ec3f3ecae06d3116de85d66bf0abd8",
+      "asset_sha256s": [
+        "4ff5d60dbc5fb180bbf5930141d1de007cd107078257a3d7d03979f2dfa7d57d"
+      ],
+      "source_identity": "https://commons.wikimedia.org/wiki/File:Grain_storage_silos_near_Droschka,_Thuringia.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Grain_storage_silos_near_Droschka,_Thuringia.jpg",
+      "creator": "Steffen Mokosch",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true,
+      "features": {
+        "algorithm": "DCT64_DHASH64_RGB_MULTICROP_V1",
+        "width": 4080,
+        "height": 3060,
+        "signatures": [
+          {
+            "phash": "4864647331d9c6de",
+            "dhash": "248cb21a8a51f222",
+            "rgb": [
+              0.4599,
+              0.5813,
+              0.5839
+            ]
+          },
+          {
+            "phash": "4a2c696672ce9d61",
+            "dhash": "9212a9ad32a993b5",
+            "rgb": [
+              0.4434,
+              0.5803,
+              0.615
+            ]
+          },
+          {
+            "phash": "4a2525336acf9734",
+            "dhash": "0996a929892a758c",
+            "rgb": [
+              0.4687,
+              0.58,
+              0.5785
+            ]
+          },
+          {
+            "phash": "6d3735313dc8c232",
+            "dhash": "92a1a929ab9ad9d1",
+            "rgb": [
+              0.4903,
+              0.5759,
+              0.5374
+            ]
+          },
+          {
+            "phash": "4a6ca9646372ce71",
+            "dhash": "320d565a585a26fa",
+            "rgb": [
+              0.444,
+              0.5842,
+              0.622
+            ]
+          },
+          {
+            "phash": "4a242533636bcf74",
+            "dhash": "13255a5a4a75eacc",
+            "rgb": [
+              0.4696,
+              0.5839,
+              0.5858
+            ]
+          },
+          {
+            "phash": "6937a6333139cc32",
+            "dhash": "2d6a5a5a4b34beaa",
+            "rgb": [
+              0.4911,
+              0.5791,
+              0.5445
+            ]
+          },
+          {
+            "phash": "4a2ca9ad2d33669a",
+            "dhash": "6c24a5729494a6f2",
+            "rgb": [
+              0.443,
+              0.5836,
+              0.6195
+            ]
+          },
+          {
+            "phash": "4a24e495347933cf",
+            "dhash": "125b753416ccc218",
+            "rgb": [
+              0.4696,
+              0.5842,
+              0.5842
+            ]
+          },
+          {
+            "phash": "4867e692333939cc",
+            "dhash": "26b4b4b697665556",
+            "rgb": [
+              0.4927,
+              0.5806,
+              0.544
+            ]
+          },
+          {
+            "phash": "594b656515986b9c",
+            "dhash": "1948cbd6f6acb4b9",
+            "rgb": [
+              0.4456,
+              0.591,
+              0.6549
+            ]
+          },
+          {
+            "phash": "4a2e23735a8f348b",
+            "dhash": "0bd1d646a4a4d5db",
+            "rgb": [
+              0.4751,
+              0.5667,
+              0.5489
+            ]
+          },
+          {
+            "phash": "61353e3c4dca3bc0",
+            "dhash": "e6d6248435595744",
+            "rgb": [
+              0.5144,
+              0.552,
+              0.4548
+            ]
+          },
+          {
+            "phash": "544acb696355946b",
+            "dhash": "a6092c7b599b5be2",
+            "rgb": [
+              0.4579,
+              0.6081,
+              0.6823
+            ]
+          },
+          {
+            "phash": "4b2cec26387a8b74",
+            "dhash": "2ad65b595b525575",
+            "rgb": [
+              0.478,
+              0.5767,
+              0.5701
+            ]
+          },
+          {
+            "phash": "6835f2301f2dc43b",
+            "dhash": "5b5b5b5b56e9af5a",
+            "rgb": [
+              0.5224,
+              0.5652,
+              0.4799
+            ]
+          },
+          {
+            "phash": "54484a9b4bcb6b56",
+            "dhash": "4865876d6d6d2dce",
+            "rgb": [
+              0.4613,
+              0.6174,
+              0.6932
+            ]
+          },
+          {
+            "phash": "4b2a6ccee4ec3429",
+            "dhash": "a85b6d6d6caacef4",
+            "rgb": [
+              0.4739,
+              0.5809,
+              0.5756
+            ]
+          },
+          {
+            "phash": "687531c0f3833b27",
+            "dhash": "656d6d6ddba5ae8f",
+            "rgb": [
+              0.5213,
+              0.5704,
+              0.4873
+            ]
+          },
+          {
+            "phash": "155555ba8ea34a78",
+            "dhash": "8ba621c1ace56d8a",
+            "rgb": [
+              0.4322,
+              0.6574,
+              0.8328
+            ]
+          },
+          {
+            "phash": "426f3788a5943d6c",
+            "dhash": "ace56d8a09adead7",
+            "rgb": [
+              0.4813,
+              0.5628,
+              0.5313
+            ]
+          },
+          {
+            "phash": "321a61fe8ee61e11",
+            "dhash": "09adead71ea72d4c",
+            "rgb": [
+              0.4845,
+              0.4849,
+              0.2948
+            ]
+          },
+          {
+            "phash": "1292a6964cb3b755",
+            "dhash": "6322295a3539b979",
+            "rgb": [
+              0.466,
+              0.6359,
+              0.7729
+            ]
+          },
+          {
+            "phash": "5268ece82fd28473",
+            "dhash": "3539b979392975b3",
+            "rgb": [
+              0.5582,
+              0.5848,
+              0.5396
+            ]
+          },
+          {
+            "phash": "651e1e0e0ff0c378",
+            "dhash": "392975b3dadd1e69",
+            "rgb": [
+              0.5086,
+              0.5102,
+              0.3439
+            ]
+          },
+          {
+            "phash": "017b564e4c4d59b3",
+            "dhash": "6220635ba7373626",
+            "rgb": [
+              0.4148,
+              0.65,
+              0.8317
+            ]
+          },
+          {
+            "phash": "5234291b2d2f3ada",
+            "dhash": "a73736263437cddb",
+            "rgb": [
+              0.5054,
+              0.6148,
+              0.6191
+            ]
+          },
+          {
+            "phash": "6d431ef4071731f0",
+            "dhash": "3437cddb16acc823",
+            "rgb": [
+              0.5074,
+              0.532,
+              0.376
+            ]
+          },
+          {
+            "phash": "4b2e2433335bc786",
+            "dhash": "0cb5ba1a5a1174ba",
+            "rgb": [
+              0.4613,
+              0.5768,
+              0.5726
+            ]
+          }
+        ]
+      },
+      "reserved_since": "2026-11-28"
+    },
+    {
+      "photo_id": "64f59cde0bd2ff0d164a161c4677bc58dfe157c34302015d671628f1e0e8848f",
+      "kind": "PHOTOGRAPH",
+      "first_article_slug": "europe-winter-crops-moisture-hardening-november-2026",
+      "article_slugs": [
+        "europe-winter-crops-moisture-hardening-november-2026"
+      ],
+      "original_path": "assets/licensed-news-originals/nov28-weather.jpg",
+      "original_sha256": "64f59cde0bd2ff0d164a161c4677bc58dfe157c34302015d671628f1e0e8848f",
+      "asset_sha256s": [
+        "7c8cae585e9730e743aa63cd8204052e3f5b7a50acc3fa6336bb741a1228464a"
+      ],
+      "source_identity": "https://commons.wikimedia.org/wiki/File:Winter_wheat.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Winter_wheat.jpg",
+      "creator": "Канопус Киля",
+      "licence": "Public domain (author dedication)",
+      "licence_url": "https://commons.wikimedia.org/wiki/File:Winter_wheat.jpg#file",
+      "attribution_required": false,
+      "features": {
+        "algorithm": "DCT64_DHASH64_RGB_MULTICROP_V1",
+        "width": 2272,
+        "height": 1704,
+        "signatures": [
+          {
+            "phash": "6673654d62cc31a9",
+            "dhash": "02015b090735b1aa",
+            "rgb": [
+              0.6272,
+              0.6498,
+              0.5344
+            ]
+          },
+          {
+            "phash": "4c666b5256ab22d5",
+            "dhash": "01003725100657db",
+            "rgb": [
+              0.6643,
+              0.7008,
+              0.5784
+            ]
+          },
+          {
+            "phash": "667365536ab522c8",
+            "dhash": "01ab543415893832",
+            "rgb": [
+              0.6172,
+              0.6521,
+              0.5201
+            ]
+          },
+          {
+            "phash": "637974596b94298a",
+            "dhash": "01650a01120b1954",
+            "rgb": [
+              0.5688,
+              0.6006,
+              0.4615
+            ]
+          },
+          {
+            "phash": "4c766d5a7659224a",
+            "dhash": "0103bb1b000964a2",
+            "rgb": [
+              0.6701,
+              0.7031,
+              0.5852
+            ]
+          },
+          {
+            "phash": "667365597248356a",
+            "dhash": "0317b828058b715a",
+            "rgb": [
+              0.6239,
+              0.6547,
+              0.5275
+            ]
+          },
+          {
+            "phash": "63793455694c316d",
+            "dhash": "039b0d0313d632ad",
+            "rgb": [
+              0.576,
+              0.6033,
+              0.4691
+            ]
+          },
+          {
+            "phash": "4c76654b7659312a",
+            "dhash": "0203db1f025a4aa6",
+            "rgb": [
+              0.6749,
+              0.7033,
+              0.5911
+            ]
+          },
+          {
+            "phash": "6673254d734a55a1",
+            "dhash": "075bf1514b15332c",
+            "rgb": [
+              0.6297,
+              0.6552,
+              0.5342
+            ]
+          },
+          {
+            "phash": "63793244794a5675",
+            "dhash": "0559112d3738222a",
+            "rgb": [
+              0.5825,
+              0.6042,
+              0.4762
+            ]
+          },
+          {
+            "phash": "4d64466455645b6f",
+            "dhash": "0000267603080719",
+            "rgb": [
+              0.7122,
+              0.7579,
+              0.6377
+            ]
+          },
+          {
+            "phash": "67736952253a5554",
+            "dhash": "0057350c22124d48",
+            "rgb": [
+              0.6028,
+              0.6503,
+              0.5007
+            ]
+          },
+          {
+            "phash": "703c566d223daa5a",
+            "dhash": "5a230002841e0911",
+            "rgb": [
+              0.4896,
+              0.5326,
+              0.3632
+            ]
+          },
+          {
+            "phash": "4d646a556ad16e54",
+            "dhash": "0101135804032f65",
+            "rgb": [
+              0.7216,
+              0.7625,
+              0.65
+            ]
+          },
+          {
+            "phash": "6773257b524522aa",
+            "dhash": "015d4d2595461133",
+            "rgb": [
+              0.6163,
+              0.6558,
+              0.5163
+            ]
+          },
+          {
+            "phash": "703c3654695275b5",
+            "dhash": "ad0d02270b782625",
+            "rgb": [
+              0.507,
+              0.5395,
+              0.3814
+            ]
+          },
+          {
+            "phash": "49646ad265da31ce",
+            "dhash": "030535a5184c3394",
+            "rgb": [
+              0.7286,
+              0.7617,
+              0.6612
+            ]
+          },
+          {
+            "phash": "6753358d324a56c5",
+            "dhash": "03fb7521571f54cd",
+            "rgb": [
+              0.6276,
+              0.6556,
+              0.5312
+            ]
+          },
+          {
+            "phash": "704c3af61ced0aaa",
+            "dhash": "3a7b051b6f425db5",
+            "rgb": [
+              0.5214,
+              0.5397,
+              0.3984
+            ]
+          },
+          {
+            "phash": "55525a52a956ad5a",
+            "dhash": "00000000993b0000",
+            "rgb": [
+              0.9127,
+              0.9267,
+              0.8975
+            ]
+          },
+          {
+            "phash": "637952314c398e3b",
+            "dhash": "993b00000560b42d",
+            "rgb": [
+              0.5549,
+              0.6296,
+              0.439
+            ]
+          },
+          {
+            "phash": "5d5a64b52a4cb46a",
+            "dhash": "0560b42d2da13aab",
+            "rgb": [
+              0.2973,
+              0.3652,
+              0.1193
+            ]
+          },
+          {
+            "phash": "55525a52adaa565a",
+            "dhash": "0001000296a51911",
+            "rgb": [
+              0.9274,
+              0.9372,
+              0.92
+            ]
+          },
+          {
+            "phash": "63317839c6cc313b",
+            "dhash": "96a51911aa6b2cdd",
+            "rgb": [
+              0.5856,
+              0.6483,
+              0.4758
+            ]
+          },
+          {
+            "phash": "5f249b76a86a494a",
+            "dhash": "aa6b2cddc4f53592",
+            "rgb": [
+              0.3383,
+              0.3767,
+              0.1554
+            ]
+          },
+          {
+            "phash": "55b254b2699568ab",
+            "dhash": "053f172df40b7f12",
+            "rgb": [
+              0.9315,
+              0.9389,
+              0.9332
+            ]
+          },
+          {
+            "phash": "63d431ca15f30ecc",
+            "dhash": "f40b7f1253adb6b1",
+            "rgb": [
+              0.6019,
+              0.6414,
+              0.5083
+            ]
+          },
+          {
+            "phash": "5f732634a9992296",
+            "dhash": "53adb6b10e74aac9",
+            "rgb": [
+              0.3674,
+              0.3691,
+              0.1876
+            ]
+          },
+          {
+            "phash": "67736149724d334a",
+            "dhash": "015a55084b2b1412",
+            "rgb": [
+              0.613,
+              0.6495,
+              0.5147
+            ]
+          }
+        ]
+      },
+      "reserved_since": "2026-11-28"
+    },
+    {
+      "photo_id": "afda8f2e935705d26658dc9b5d0fa39d72d32619fe798712a0725c260259c178",
+      "kind": "PHOTOGRAPH",
+      "first_article_slug": "rapeseed-long-hypocotyl-deep-sowing-research-2026",
+      "article_slugs": [
+        "rapeseed-long-hypocotyl-deep-sowing-research-2026"
+      ],
+      "original_path": "assets/licensed-news-originals/nov28-agronomy.jpg",
+      "original_sha256": "afda8f2e935705d26658dc9b5d0fa39d72d32619fe798712a0725c260259c178",
+      "asset_sha256s": [
+        "e0fa5e197e9c0302707d007f2b88ab53342b1ef0f7849669004af8c602d5de9c"
+      ],
+      "source_identity": "https://commons.wikimedia.org/wiki/File:Brassica_napus_young_plant,_koolzaad_jonge_plant.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Brassica_napus_young_plant,_koolzaad_jonge_plant.jpg",
+      "creator": "Rasbak",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true,
+      "features": {
+        "algorithm": "DCT64_DHASH64_RGB_MULTICROP_V1",
+        "width": 1610,
+        "height": 1068,
+        "signatures": [
+          {
+            "phash": "799c11bdc24b8669",
+            "dhash": "a68e47bac96933c9",
+            "rgb": [
+              0.5549,
+              0.5205,
+              0.2868
+            ]
+          },
+          {
+            "phash": "7ab53ae4528469b1",
+            "dhash": "6356ab599a946459",
+            "rgb": [
+              0.5536,
+              0.5275,
+              0.2844
+            ]
+          },
+          {
+            "phash": "3b9439e658866cd1",
+            "dhash": "a48242859674329d",
+            "rgb": [
+              0.5502,
+              0.5267,
+              0.2821
+            ]
+          },
+          {
+            "phash": "3d961df3488364d8",
+            "dhash": "95eb19b694746988",
+            "rgb": [
+              0.5481,
+              0.5243,
+              0.2825
+            ]
+          },
+          {
+            "phash": "73ad33ec43920c5a",
+            "dhash": "464b4e53b6ac49b3",
+            "rgb": [
+              0.5469,
+              0.524,
+              0.2758
+            ]
+          },
+          {
+            "phash": "3a8c19bf48db8649",
+            "dhash": "6e6dd5bacc69716b",
+            "rgb": [
+              0.5445,
+              0.5237,
+              0.2746
+            ]
+          },
+          {
+            "phash": "3c871cb768c9a34c",
+            "dhash": "4f555bb2acc9d359",
+            "rgb": [
+              0.5432,
+              0.522,
+              0.2753
+            ]
+          },
+          {
+            "phash": "73ac353ce552844e",
+            "dhash": "c896bd365da992b5",
+            "rgb": [
+              0.548,
+              0.524,
+              0.2757
+            ]
+          },
+          {
+            "phash": "788e113fe45b8626",
+            "dhash": "cd5ca37da9f3e793",
+            "rgb": [
+              0.5453,
+              0.5235,
+              0.2742
+            ]
+          },
+          {
+            "phash": "38871437f6699323",
+            "dhash": "9cb32775a9d3b5af",
+            "rgb": [
+              0.543,
+              0.5209,
+              0.2741
+            ]
+          },
+          {
+            "phash": "7a362cc78551a6e8",
+            "dhash": "512a952b4e526baa",
+            "rgb": [
+              0.5646,
+              0.5387,
+              0.2933
+            ]
+          },
+          {
+            "phash": "3f983758926cb126",
+            "dhash": "2a8349524a9b6a34",
+            "rgb": [
+              0.5558,
+              0.5377,
+              0.2871
+            ]
+          },
+          {
+            "phash": "1f87146f88261fb1",
+            "dhash": "a58c55cbaa3834a4",
+            "rgb": [
+              0.5599,
+              0.5409,
+              0.2906
+            ]
+          },
+          {
+            "phash": "76ab34e876ac4914",
+            "dhash": "45ca4eb5db6a2ce9",
+            "rgb": [
+              0.5481,
+              0.5334,
+              0.2744
+            ]
+          },
+          {
+            "phash": "3ba419a75893664b",
+            "dhash": "a64c594a286dadd3",
+            "rgb": [
+              0.5362,
+              0.5279,
+              0.2668
+            ]
+          },
+          {
+            "phash": "2d9316b26f9870c6",
+            "dhash": "d5bb76aca9e25992",
+            "rgb": [
+              0.5385,
+              0.5301,
+              0.2694
+            ]
+          },
+          {
+            "phash": "7699033caa53b2a3",
+            "dhash": "541ab94d6d719522",
+            "rgb": [
+              0.5465,
+              0.5265,
+              0.2744
+            ]
+          },
+          {
+            "phash": "78ce980fa55899b4",
+            "dhash": "3a2a6b593bb6a2e6",
+            "rgb": [
+              0.535,
+              0.5204,
+              0.2649
+            ]
+          },
+          {
+            "phash": "4fa14f849346ce99",
+            "dhash": "6ecd9b99a2ebe459",
+            "rgb": [
+              0.5299,
+              0.5179,
+              0.2611
+            ]
+          },
+          {
+            "phash": "6b72da0cc8d3522e",
+            "dhash": "6ac865c2cc994224",
+            "rgb": [
+              0.5733,
+              0.5148,
+              0.3077
+            ]
+          },
+          {
+            "phash": "1c38f2d5bd63b00c",
+            "dhash": "cc99422425b24656",
+            "rgb": [
+              0.5775,
+              0.5386,
+              0.3081
+            ]
+          },
+          {
+            "phash": "46db64e3cf8cc016",
+            "dhash": "25b246569b555ab2",
+            "rgb": [
+              0.5894,
+              0.5537,
+              0.3204
+            ]
+          },
+          {
+            "phash": "672936e84ae9a938",
+            "dhash": "a5454daa2b2a654d",
+            "rgb": [
+              0.5753,
+              0.5477,
+              0.2997
+            ]
+          },
+          {
+            "phash": "699c814d9dad4b64",
+            "dhash": "2b2a654d496e4a6a",
+            "rgb": [
+              0.5357,
+              0.5547,
+              0.2597
+            ]
+          },
+          {
+            "phash": "26e2db1bc9863a32",
+            "dhash": "496e4a6a61980a57",
+            "rgb": [
+              0.546,
+              0.5531,
+              0.269
+            ]
+          },
+          {
+            "phash": "48f78c49a25ef429",
+            "dhash": "7577cae1555432a6",
+            "rgb": [
+              0.5421,
+              0.5134,
+              0.2691
+            ]
+          },
+          {
+            "phash": "3ac1ed5e98b1049e",
+            "dhash": "555432a666c60d1c",
+            "rgb": [
+              0.4978,
+              0.5023,
+              0.2353
+            ]
+          },
+          {
+            "phash": "70bb4e60eac522e5",
+            "dhash": "66c60d1c6ea7546a",
+            "rgb": [
+              0.5138,
+              0.4995,
+              0.2493
+            ]
+          },
+          {
+            "phash": "398e113ff05b8668",
+            "dhash": "e5aed7badd69715b",
+            "rgb": [
+              0.5502,
+              0.5208,
+              0.2825
+            ]
+          }
+        ]
+      },
+      "reserved_since": "2026-11-28"
     }
   ]
 }

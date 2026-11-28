@@ -510,5 +510,273 @@
       }
     },
     "original_local_path": "assets/licensed-news-originals/brief-interpom-venue.jpg"
+  },
+  "december-2026-ista-seed-health-priming-webinars": {
+    "src": "/editorial/nov28-events.webp",
+    "width": 1280,
+    "height": 720,
+    "alt": "Seed germination table; historical laboratory photograph, not an ISTA event or an approved testing protocol.",
+    "classification": "PUBLIC_SAFE",
+    "kind": "EDITORIAL_PHOTOGRAPH",
+    "creator": "Rasbak",
+    "title": "Kiemtafel (germination table)",
+    "source_platform": "Wikimedia Commons",
+    "original_source_url": "https://commons.wikimedia.org/wiki/File:Kiemtafel_(germination_table).jpg",
+    "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Kiemtafel_%28germination_table%29.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "derivative_licence": "CC BY-SA 3.0",
+    "attribution_required": true,
+    "reuse_basis": "Commercial reuse, modification and redistribution permitted with attribution and ShareAlike; derivative retains the same licence.",
+    "retrieval_date": "2026-11-28",
+    "license_verified_at": "2026-11-28",
+    "article_mapping": "december-2026-ista-seed-health-priming-webinars",
+    "changes": "Full photograph retained; resized, centred on a neutral 16:9 canvas and converted to WebP.",
+    "object_position": "50% 50%",
+    "documentary_evidence": false,
+    "ai_generated": false,
+    "image_policy_version": 1,
+    "commercial_use_verified": true,
+    "redistribution_verified": true,
+    "relevance_verified": true,
+    "relevance_note": "Seed germination table; historical laboratory photograph, not an ISTA event or an approved testing protocol.",
+    "original_local_path": "assets/licensed-news-originals/nov28-events.jpg",
+    "original_sha256": "cc281c19ada1bcf06b7ab0b9fc0ee55e834413f806607eec528623ca42098d4c",
+    "asset_sha256": "4bf1b49c9c42fbd1b3f48887116f7878a0da2766796a2204ea5c6e7f712f0b41",
+    "license_evidence_sha256": "f4571f25a7527693620b4eb165bab7947deb12796e239fc8183c06672433a640",
+    "topic": "Kiemtafel (germination table)",
+    "localizations": {
+      "en": {
+        "alt": "Seed germination table; historical laboratory photograph, not an ISTA event or an approved testing protocol.",
+        "caption": "Seed germination table; historical laboratory photograph, not an ISTA event or an approved testing protocol.",
+        "changes": "Full photograph retained; resized, centred on a neutral 16:9 canvas and converted to WebP.",
+        "fallback": "Photograph unavailable"
+      },
+      "de": {
+        "alt": "Keimtisch; historisches Laborfoto, keine ISTA-Veranstaltung oder freigegebene Prüfanweisung.",
+        "caption": "Keimtisch; historisches Laborfoto, keine ISTA-Veranstaltung oder freigegebene Prüfanweisung.",
+        "changes": "Vollständiges Foto verkleinert, auf neutraler 16:9-Fläche zentriert und in WebP umgewandelt.",
+        "fallback": "Foto nicht verfügbar"
+      },
+      "fr": {
+        "alt": "Table de germination ; photographie historique de laboratoire, ni événement ISTA ni protocole validé.",
+        "caption": "Table de germination ; photographie historique de laboratoire, ni événement ISTA ni protocole validé.",
+        "changes": "Photographie entière redimensionnée, centrée sur un fond neutre 16:9 et convertie en WebP.",
+        "fallback": "Photographie indisponible"
+      },
+      "es": {
+        "alt": "Mesa de germinación; fotografía histórica de laboratorio, no de un evento ISTA ni de un protocolo aprobado.",
+        "caption": "Mesa de germinación; fotografía histórica de laboratorio, no de un evento ISTA ni de un protocolo aprobado.",
+        "changes": "Fotografía completa redimensionada, centrada sobre fondo neutro 16:9 y convertida a WebP.",
+        "fallback": "Fotografía no disponible"
+      },
+      "it": {
+        "alt": "Tavolo di germinazione; fotografia storica di laboratorio, non di un evento ISTA o di un protocollo approvato.",
+        "caption": "Tavolo di germinazione; fotografia storica di laboratorio, non di un evento ISTA o di un protocollo approvato.",
+        "changes": "Fotografia integrale ridimensionata, centrata su fondo neutro 16:9 e convertita in WebP.",
+        "fallback": "Fotografia non disponibile"
+      }
+    }
+  },
+  "eu-cereal-oilseed-november-2026-balance-sheets": {
+    "src": "/editorial/nov28-trade.webp",
+    "width": 1280,
+    "height": 720,
+    "alt": "Grain storage silos near Droschka, Thuringia, Germany, July 2026; illustrative photograph, not evidence of stock volumes.",
+    "classification": "PUBLIC_SAFE",
+    "kind": "EDITORIAL_PHOTOGRAPH",
+    "creator": "Steffen Mokosch",
+    "title": "Grain storage silos near Droschka, Thuringia",
+    "source_platform": "Wikimedia Commons",
+    "original_source_url": "https://commons.wikimedia.org/wiki/File:Grain_storage_silos_near_Droschka,_Thuringia.jpg",
+    "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Grain_storage_silos_near_Droschka%2C_Thuringia.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "derivative_licence": "CC BY-SA 4.0",
+    "attribution_required": true,
+    "reuse_basis": "Commercial reuse, modification and redistribution permitted with attribution and ShareAlike; derivative retains the same licence.",
+    "retrieval_date": "2026-11-28",
+    "license_verified_at": "2026-11-28",
+    "article_mapping": "eu-cereal-oilseed-november-2026-balance-sheets",
+    "changes": "Full photograph retained; resized, centred on a neutral 16:9 canvas and converted to WebP.",
+    "object_position": "50% 50%",
+    "documentary_evidence": false,
+    "ai_generated": false,
+    "image_policy_version": 1,
+    "commercial_use_verified": true,
+    "redistribution_verified": true,
+    "relevance_verified": true,
+    "relevance_note": "Grain storage silos near Droschka, Thuringia, Germany, July 2026; illustrative photograph, not evidence of stock volumes.",
+    "original_local_path": "assets/licensed-news-originals/nov28-trade.jpg",
+    "original_sha256": "dbf6033187ebc62b4915403e9bea87dce4ec3f3ecae06d3116de85d66bf0abd8",
+    "asset_sha256": "4ff5d60dbc5fb180bbf5930141d1de007cd107078257a3d7d03979f2dfa7d57d",
+    "license_evidence_sha256": "92a520ce5bd2a3fde40559b2f86c986cd1ec5bb7c338baeb2deb6aa174335e59",
+    "topic": "Grain storage silos near Droschka, Thuringia",
+    "localizations": {
+      "en": {
+        "alt": "Grain storage silos near Droschka, Thuringia, Germany, July 2026; illustrative photograph, not evidence of stock volumes.",
+        "caption": "Grain storage silos near Droschka, Thuringia, Germany, July 2026; illustrative photograph, not evidence of stock volumes.",
+        "changes": "Full photograph retained; resized, centred on a neutral 16:9 canvas and converted to WebP.",
+        "fallback": "Photograph unavailable"
+      },
+      "de": {
+        "alt": "Getreidesilos bei Droschka in Thüringen, Juli 2026; Symbolfoto, kein Nachweis von Lagermengen.",
+        "caption": "Getreidesilos bei Droschka in Thüringen, Juli 2026; Symbolfoto, kein Nachweis von Lagermengen.",
+        "changes": "Vollständiges Foto verkleinert, auf neutraler 16:9-Fläche zentriert und in WebP umgewandelt.",
+        "fallback": "Foto nicht verfügbar"
+      },
+      "fr": {
+        "alt": "Silos à céréales près de Droschka, Thuringe, Allemagne, juillet 2026 ; illustration, sans indication des stocks.",
+        "caption": "Silos à céréales près de Droschka, Thuringe, Allemagne, juillet 2026 ; illustration, sans indication des stocks.",
+        "changes": "Photographie entière redimensionnée, centrée sur un fond neutre 16:9 et convertie en WebP.",
+        "fallback": "Photographie indisponible"
+      },
+      "es": {
+        "alt": "Silos de cereales cerca de Droschka, Turingia, Alemania, julio de 2026; ilustración, no evidencia de existencias.",
+        "caption": "Silos de cereales cerca de Droschka, Turingia, Alemania, julio de 2026; ilustración, no evidencia de existencias.",
+        "changes": "Fotografía completa redimensionada, centrada sobre fondo neutro 16:9 y convertida a WebP.",
+        "fallback": "Fotografía no disponible"
+      },
+      "it": {
+        "alt": "Silos per cereali presso Droschka, Turingia, Germania, luglio 2026; immagine illustrativa, non prova dei volumi stoccati.",
+        "caption": "Silos per cereali presso Droschka, Turingia, Germania, luglio 2026; immagine illustrativa, non prova dei volumi stoccati.",
+        "changes": "Fotografia integrale ridimensionata, centrata su fondo neutro 16:9 e convertita in WebP.",
+        "fallback": "Fotografia non disponibile"
+      }
+    }
+  },
+  "europe-winter-crops-moisture-hardening-november-2026": {
+    "src": "/editorial/nov28-weather.webp",
+    "width": 1280,
+    "height": 720,
+    "alt": "Winter wheat (Triticum aestivum) field in early spring, March 2008; illustrative historical photograph.",
+    "classification": "PUBLIC_SAFE",
+    "kind": "EDITORIAL_PHOTOGRAPH",
+    "creator": "Канопус Киля",
+    "title": "Winter wheat",
+    "source_platform": "Wikimedia Commons",
+    "original_source_url": "https://commons.wikimedia.org/wiki/File:Winter_wheat.jpg",
+    "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Winter_wheat.jpg",
+    "licence": "Public domain (author dedication)",
+    "licence_url": "https://commons.wikimedia.org/wiki/File:Winter_wheat.jpg#file",
+    "derivative_licence": "Public domain (author dedication)",
+    "attribution_required": false,
+    "reuse_basis": "Author public-domain dedication permits unrestricted commercial reuse.",
+    "retrieval_date": "2026-11-28",
+    "license_verified_at": "2026-11-28",
+    "article_mapping": "europe-winter-crops-moisture-hardening-november-2026",
+    "changes": "Full photograph retained; resized, centred on a neutral 16:9 canvas and converted to WebP.",
+    "object_position": "50% 50%",
+    "documentary_evidence": false,
+    "ai_generated": false,
+    "image_policy_version": 1,
+    "commercial_use_verified": true,
+    "redistribution_verified": true,
+    "relevance_verified": true,
+    "relevance_note": "Winter wheat (Triticum aestivum) field in early spring, March 2008; illustrative historical photograph.",
+    "original_local_path": "assets/licensed-news-originals/nov28-weather.jpg",
+    "original_sha256": "64f59cde0bd2ff0d164a161c4677bc58dfe157c34302015d671628f1e0e8848f",
+    "asset_sha256": "7c8cae585e9730e743aa63cd8204052e3f5b7a50acc3fa6336bb741a1228464a",
+    "license_evidence_sha256": "f779e76c46a49551bb6a751f71a8f321645a2a33c922b61bbce389387e1d0de2",
+    "topic": "Winter wheat",
+    "localizations": {
+      "en": {
+        "alt": "Winter wheat (Triticum aestivum) field in early spring, March 2008; illustrative historical photograph.",
+        "caption": "Winter wheat (Triticum aestivum) field in early spring, March 2008; illustrative historical photograph.",
+        "changes": "Full photograph retained; resized, centred on a neutral 16:9 canvas and converted to WebP.",
+        "fallback": "Photograph unavailable"
+      },
+      "de": {
+        "alt": "Winterweizen (Triticum aestivum) im zeitigen Frühjahr, März 2008; historisches Symbolfoto.",
+        "caption": "Winterweizen (Triticum aestivum) im zeitigen Frühjahr, März 2008; historisches Symbolfoto.",
+        "changes": "Vollständiges Foto verkleinert, auf neutraler 16:9-Fläche zentriert und in WebP umgewandelt.",
+        "fallback": "Foto nicht verfügbar"
+      },
+      "fr": {
+        "alt": "Champ de blé d’hiver (Triticum aestivum) au début du printemps, mars 2008 ; photographie historique illustrative.",
+        "caption": "Champ de blé d’hiver (Triticum aestivum) au début du printemps, mars 2008 ; photographie historique illustrative.",
+        "changes": "Photographie entière redimensionnée, centrée sur un fond neutre 16:9 et convertie en WebP.",
+        "fallback": "Photographie indisponible"
+      },
+      "es": {
+        "alt": "Campo de trigo de invierno (Triticum aestivum) a comienzos de primavera, marzo de 2008; fotografía histórica ilustrativa.",
+        "caption": "Campo de trigo de invierno (Triticum aestivum) a comienzos de primavera, marzo de 2008; fotografía histórica ilustrativa.",
+        "changes": "Fotografía completa redimensionada, centrada sobre fondo neutro 16:9 y convertida a WebP.",
+        "fallback": "Fotografía no disponible"
+      },
+      "it": {
+        "alt": "Campo di frumento tenero invernale (Triticum aestivum) a inizio primavera, marzo 2008; fotografia storica illustrativa.",
+        "caption": "Campo di frumento tenero invernale (Triticum aestivum) a inizio primavera, marzo 2008; fotografia storica illustrativa.",
+        "changes": "Fotografia integrale ridimensionata, centrata su fondo neutro 16:9 e convertita in WebP.",
+        "fallback": "Fotografia non disponibile"
+      }
+    }
+  },
+  "rapeseed-long-hypocotyl-deep-sowing-research-2026": {
+    "src": "/editorial/nov28-agronomy.webp",
+    "width": 1280,
+    "height": 720,
+    "alt": "Young volunteer rapeseed plant (Brassica napus), 2014; illustrative photograph, not an experimental accession.",
+    "classification": "PUBLIC_SAFE",
+    "kind": "EDITORIAL_PHOTOGRAPH",
+    "creator": "Rasbak",
+    "title": "Brassica napus young plant, koolzaad jonge plant",
+    "source_platform": "Wikimedia Commons",
+    "original_source_url": "https://commons.wikimedia.org/wiki/File:Brassica_napus_young_plant,_koolzaad_jonge_plant.jpg",
+    "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Brassica_napus_young_plant%2C_koolzaad_jonge_plant.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "derivative_licence": "CC BY-SA 3.0",
+    "attribution_required": true,
+    "reuse_basis": "Commercial reuse, modification and redistribution permitted with attribution and ShareAlike; derivative retains the same licence.",
+    "retrieval_date": "2026-11-28",
+    "license_verified_at": "2026-11-28",
+    "article_mapping": "rapeseed-long-hypocotyl-deep-sowing-research-2026",
+    "changes": "Full photograph retained; resized, centred on a neutral 16:9 canvas and converted to WebP.",
+    "object_position": "50% 50%",
+    "documentary_evidence": false,
+    "ai_generated": false,
+    "image_policy_version": 1,
+    "commercial_use_verified": true,
+    "redistribution_verified": true,
+    "relevance_verified": true,
+    "relevance_note": "Young volunteer rapeseed plant (Brassica napus), 2014; illustrative photograph, not an experimental accession.",
+    "original_local_path": "assets/licensed-news-originals/nov28-agronomy.jpg",
+    "original_sha256": "afda8f2e935705d26658dc9b5d0fa39d72d32619fe798712a0725c260259c178",
+    "asset_sha256": "e0fa5e197e9c0302707d007f2b88ab53342b1ef0f7849669004af8c602d5de9c",
+    "license_evidence_sha256": "e8ac785b96e1ba215fb64ac99ab8f15f23a0ce711c18e12cc3ff47ea01166410",
+    "topic": "Brassica napus young plant, koolzaad jonge plant",
+    "localizations": {
+      "en": {
+        "alt": "Young volunteer rapeseed plant (Brassica napus), 2014; illustrative photograph, not an experimental accession.",
+        "caption": "Young volunteer rapeseed plant (Brassica napus), 2014; illustrative photograph, not an experimental accession.",
+        "changes": "Full photograph retained; resized, centred on a neutral 16:9 canvas and converted to WebP.",
+        "fallback": "Photograph unavailable"
+      },
+      "de": {
+        "alt": "Junge Ausfallrapspflanze (Brassica napus), 2014; Symbolfoto, keine Versuchsakzession.",
+        "caption": "Junge Ausfallrapspflanze (Brassica napus), 2014; Symbolfoto, keine Versuchsakzession.",
+        "changes": "Vollständiges Foto verkleinert, auf neutraler 16:9-Fläche zentriert und in WebP umgewandelt.",
+        "fallback": "Foto nicht verfügbar"
+      },
+      "fr": {
+        "alt": "Jeune repousse de colza (Brassica napus), 2014 ; illustration, pas une accession de l’essai.",
+        "caption": "Jeune repousse de colza (Brassica napus), 2014 ; illustration, pas une accession de l’essai.",
+        "changes": "Photographie entière redimensionnée, centrée sur un fond neutre 16:9 et convertie en WebP.",
+        "fallback": "Photographie indisponible"
+      },
+      "es": {
+        "alt": "Planta joven de colza espontánea (Brassica napus), 2014; ilustración, no una accesión del ensayo.",
+        "caption": "Planta joven de colza espontánea (Brassica napus), 2014; ilustración, no una accesión del ensayo.",
+        "changes": "Fotografía completa redimensionada, centrada sobre fondo neutro 16:9 y convertida a WebP.",
+        "fallback": "Fotografía no disponible"
+      },
+      "it": {
+        "alt": "Giovane pianta spontanea di colza (Brassica napus), 2014; immagine illustrativa, non un’accessione sperimentale.",
+        "caption": "Giovane pianta spontanea di colza (Brassica napus), 2014; immagine illustrativa, non un’accessione sperimentale.",
+        "changes": "Fotografia integrale ridimensionata, centrata su fondo neutro 16:9 e convertita in WebP.",
+        "fallback": "Fotografia non disponibile"
+      }
+    }
   }
 }

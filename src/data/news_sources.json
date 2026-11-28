@@ -434,6 +434,61 @@
       "active": true,
       "last_checked": "2026-11-16",
       "access_check_status": "VERIFIED_PUBLIC"
+    },
+    {
+      "source_id": "tag-research",
+      "source_name": "Theoretical and Applied Genetics",
+      "source_type": "RESEARCH_ADVISORY",
+      "streams": [
+        "EU Agronomist"
+      ],
+      "public_url": "https://link.springer.com/",
+      "country_region": "International; Australian experiments",
+      "approved_hosts": [],
+      "access_type": "PUBLIC_WEB",
+      "active": true,
+      "expected_update_frequency": "Manual editorial source checks",
+      "reliability_notes": "Original publisher or official institution; source scope verified for this review.",
+      "limitations": "No automatic publication authority; findings remain limited to the cited release or experiment.",
+      "last_checked": "2026-11-28"
+    },
+    {
+      "source_id": "ec-dg-agri",
+      "source_name": "European Commission DG AGRI",
+      "source_type": "OFFICIAL_DATA",
+      "streams": [
+        "EU Trade Market"
+      ],
+      "public_url": "https://agriculture.ec.europa.eu/",
+      "country_region": "EU-27",
+      "approved_hosts": [
+        "circabc.europa.eu"
+      ],
+      "access_type": "PUBLIC_WEB",
+      "active": true,
+      "expected_update_frequency": "Manual editorial source checks",
+      "reliability_notes": "Original publisher or official institution; source scope verified for this review.",
+      "limitations": "No automatic publication authority; findings remain limited to the cited release or experiment.",
+      "last_checked": "2026-11-28"
+    },
+    {
+      "source_id": "ista",
+      "source_name": "International Seed Testing Association",
+      "source_type": "INDUSTRY_SIGNAL",
+      "streams": [
+        "EU Events"
+      ],
+      "public_url": "https://www.seedtest.org/",
+      "country_region": "International online events",
+      "approved_hosts": [
+        "register.gotowebinar.com"
+      ],
+      "access_type": "PUBLIC_WEB",
+      "active": true,
+      "expected_update_frequency": "Manual editorial source checks",
+      "reliability_notes": "Original publisher or official institution; source scope verified for this review.",
+      "limitations": "No automatic publication authority; findings remain limited to the cited release or experiment.",
+      "last_checked": "2026-11-28"
     }
   ]
 }

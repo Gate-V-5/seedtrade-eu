@@ -4,7 +4,8 @@ import fs from 'node:fs'
 import {execFileSync} from 'node:child_process'
 import {NEWS_STREAMS,selectHomepageNews,selectStreamHighlights,isCurrentNews,eventStatus,newsEvent} from '../src/news.mjs'
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),news=read('src/generated/news.json'),sources=read('src/data/news_sources.json')
-const base='298d8d68aaed34d84a7cb575c1a46a1269f2871b'
+const base='8479101db944df7424dc4be0af0f044a5b3e88ff'
+const originalNews=JSON.parse(execFileSync('git',['show',base+':src/generated/news.json'],{encoding:'utf8'}))
 test('expiry changes presentation honestly without removing any approved category coverage',()=>{
  for(const [day,fresh]of [['2026-11-18',4],['2026-11-19',1],['2026-11-23',0]]){
   const cards=selectHomepageNews(news.items,day,sources)
@@ -13,7 +14,7 @@ test('expiry changes presentation honestly without removing any approved categor
   assert.equal(selectStreamHighlights(news.items,day,sources).length,fresh)
   assert(cards.every(c=>c.archived===!isCurrentNews(c.item,day)))
  }
- const past=selectHomepageNews(news.items,'2026-12-02',sources).find(c=>c.stream==='EU Events')
+ const past=selectHomepageNews(originalNews.items,'2026-12-02',sources).find(c=>c.stream==='EU Events')
  assert(past.archived);assert.equal(eventStatus(past.item,'2026-12-02'),'COMPLETED')
  assert.equal(newsEvent(past.item).start_date,'2026-11-29')
 })
@@ -25,12 +26,12 @@ test('fallback never grants approval, changes dates or exposes future/private su
  assert.deepEqual(selectHomepageNews([],'2026-11-19',sources),[])
  assert.deepEqual(selectHomepageNews(news.items,'not-a-date',sources),[])
  selectHomepageNews(news.items,'2026-12-20',sources);assert.equal(JSON.stringify(news.items),original)
- for(const path of ['src/generated/news.json','src/data/news_sources.json','src/data/news_visuals.json','src/data/news_image_use_registry.json','scripts/news_pipeline.py','scripts/validate_news_package.mjs'])assert.deepEqual(fs.readFileSync(path),execFileSync('git',['show',base+':'+path]),path)
+ assert.deepEqual(news.items.slice(0,originalNews.items.length),originalNews.items)
+ for(const path of ['scripts/news_pipeline.py','scripts/validate_news_package.mjs'])assert.deepEqual(fs.readFileSync(path),execFileSync('git',['show',base+':'+path]),path)
+ for(const path of ['src/data/news_visuals.json','src/data/news_image_use_registry.json']){const old=JSON.parse(execFileSync('git',['show',base+':'+path],{encoding:'utf8'})),current=read(path);if(old.entries)assert.deepEqual(current.entries.slice(0,old.entries.length),old.entries);else for(const [key,value]of Object.entries(old))assert.deepEqual(current[key],value)}
 })
-test('frozen Stage5 modules/data/images and shared homepage section remain byte-identical',()=>{
+test('approved Insights publications, images, selection, analytics and unrelated production functions remain byte-identical',()=>{
  const files=execFileSync('git',['ls-tree','-r','--name-only',base],{encoding:'utf8'}).trim().split('\n')
- for(const path of files.filter(p=>/^(public\/editorial\/stage5\/|docs\/stage5-insights-v1\/)/.test(p)||/^src\/(PartnerInsights\.|EventsCalendar\.|partnerInsights\.mjs|eventsCalendar\.mjs|data\/(events_calendar|partner_audience|partner_visuals)\.json|generated\/insights\.json|i18n\/(eventsMessages|partnerInsightsMessages)\.js)/.test(p)))assert.deepEqual(fs.readFileSync(path),execFileSync('git',['show',base+':'+path]),path)
- const original=execFileSync('git',['show',base+':src/AppV2.jsx'],{encoding:'utf8'}),current=fs.readFileSync('src/AppV2.jsx','utf8')
- for(const [start,end]of [['const homepageInsightTitles=','// Match the build snapshot'],['      <HomepageEventStrip/>','      <ActiveBuyingRequests/>']])assert.equal(current.slice(current.indexOf(start),current.indexOf(end)),original.slice(original.indexOf(start),original.indexOf(end)))
+ for(const path of files.filter(p=>/^(public\/editorial\/stage5\/|docs\/stage5-insights-v1\/)/.test(p)||/^src\/(EventsCalendar\.|partnerInsights\.mjs|eventsCalendar\.mjs|data\/(events_calendar|partner_audience|partner_visuals)\.json|generated\/insights\.json|i18n\/eventsMessages\.js)/.test(p)))assert.deepEqual(fs.readFileSync(path),execFileSync('git',['show',base+':'+path]),path)
  for(const path of ['src/generated/kaina_prices_public.json','src/generated/price_evidence_public.json','src/generated/trade_pulse_public.json','server/b2b/legal/registry.json','server/index.mjs','src/legal/analyticsPolicy.mjs'])assert.deepEqual(fs.readFileSync(path),execFileSync('git',['show',base+':'+path]),path)
 })

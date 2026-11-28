@@ -76,5 +76,57 @@
     "license_evidence_sha256": "416e4d7e5b8a49f11cbaa0c966efc6ac8aebc4fcc8642a7bd074a34135b16f0e",
     "commercial_use_verified": true,
     "redistribution_verified": true
+  },
+  "december-2026-ista-seed-health-priming-webinars": {
+    "creator": "Rasbak",
+    "title": "Kiemtafel (germination table)",
+    "original_source_url": "https://commons.wikimedia.org/wiki/File:Kiemtafel_(germination_table).jpg",
+    "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Kiemtafel_%28germination_table%29.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license_verified_at": "2026-11-28",
+    "original_sha256": "cc281c19ada1bcf06b7ab0b9fc0ee55e834413f806607eec528623ca42098d4c",
+    "license_evidence_sha256": "f4571f25a7527693620b4eb165bab7947deb12796e239fc8183c06672433a640",
+    "commercial_use_verified": true,
+    "redistribution_verified": true
+  },
+  "eu-cereal-oilseed-november-2026-balance-sheets": {
+    "creator": "Steffen Mokosch",
+    "title": "Grain storage silos near Droschka, Thuringia",
+    "original_source_url": "https://commons.wikimedia.org/wiki/File:Grain_storage_silos_near_Droschka,_Thuringia.jpg",
+    "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Grain_storage_silos_near_Droschka%2C_Thuringia.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_verified_at": "2026-11-28",
+    "original_sha256": "dbf6033187ebc62b4915403e9bea87dce4ec3f3ecae06d3116de85d66bf0abd8",
+    "license_evidence_sha256": "92a520ce5bd2a3fde40559b2f86c986cd1ec5bb7c338baeb2deb6aa174335e59",
+    "commercial_use_verified": true,
+    "redistribution_verified": true
+  },
+  "europe-winter-crops-moisture-hardening-november-2026": {
+    "creator": "Канопус Киля",
+    "title": "Winter wheat",
+    "original_source_url": "https://commons.wikimedia.org/wiki/File:Winter_wheat.jpg",
+    "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Winter_wheat.jpg",
+    "licence": "Public domain (author dedication)",
+    "licence_url": "https://commons.wikimedia.org/wiki/File:Winter_wheat.jpg#file",
+    "license_verified_at": "2026-11-28",
+    "original_sha256": "64f59cde0bd2ff0d164a161c4677bc58dfe157c34302015d671628f1e0e8848f",
+    "license_evidence_sha256": "f779e76c46a49551bb6a751f71a8f321645a2a33c922b61bbce389387e1d0de2",
+    "commercial_use_verified": true,
+    "redistribution_verified": true
+  },
+  "rapeseed-long-hypocotyl-deep-sowing-research-2026": {
+    "creator": "Rasbak",
+    "title": "Brassica napus young plant, koolzaad jonge plant",
+    "original_source_url": "https://commons.wikimedia.org/wiki/File:Brassica_napus_young_plant,_koolzaad_jonge_plant.jpg",
+    "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Brassica_napus_young_plant%2C_koolzaad_jonge_plant.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license_verified_at": "2026-11-28",
+    "original_sha256": "afda8f2e935705d26658dc9b5d0fa39d72d32619fe798712a0725c260259c178",
+    "license_evidence_sha256": "e8ac785b96e1ba215fb64ac99ab8f15f23a0ce711c18e12cc3ff47ea01166410",
+    "commercial_use_verified": true,
+    "redistribution_verified": true
   }
 }

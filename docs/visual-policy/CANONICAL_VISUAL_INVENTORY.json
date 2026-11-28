@@ -92,6 +92,54 @@
         "rights": "CC BY-SA 2.0",
         "top_news_eligible": true,
         "historical_archive_exception": false
+      },
+      {
+        "path": "public/editorial/nov28-events.webp",
+        "sha256": "4bf1b49c9c42fbd1b3f48887116f7878a0da2766796a2204ea5c6e7f712f0b41",
+        "key": "december-2026-ista-seed-health-priming-webinars",
+        "kind": "EDITORIAL_PHOTOGRAPH",
+        "rights": "CC BY-SA 3.0",
+        "top_news_eligible": true,
+        "source_original": {
+          "path": "assets/licensed-news-originals/nov28-events.jpg",
+          "sha256": "cc281c19ada1bcf06b7ab0b9fc0ee55e834413f806607eec528623ca42098d4c"
+        }
+      },
+      {
+        "path": "public/editorial/nov28-trade.webp",
+        "sha256": "4ff5d60dbc5fb180bbf5930141d1de007cd107078257a3d7d03979f2dfa7d57d",
+        "key": "eu-cereal-oilseed-november-2026-balance-sheets",
+        "kind": "EDITORIAL_PHOTOGRAPH",
+        "rights": "CC BY-SA 4.0",
+        "top_news_eligible": true,
+        "source_original": {
+          "path": "assets/licensed-news-originals/nov28-trade.jpg",
+          "sha256": "dbf6033187ebc62b4915403e9bea87dce4ec3f3ecae06d3116de85d66bf0abd8"
+        }
+      },
+      {
+        "path": "public/editorial/nov28-weather.webp",
+        "sha256": "7c8cae585e9730e743aa63cd8204052e3f5b7a50acc3fa6336bb741a1228464a",
+        "key": "europe-winter-crops-moisture-hardening-november-2026",
+        "kind": "EDITORIAL_PHOTOGRAPH",
+        "rights": "Public domain (author dedication)",
+        "top_news_eligible": true,
+        "source_original": {
+          "path": "assets/licensed-news-originals/nov28-weather.jpg",
+          "sha256": "64f59cde0bd2ff0d164a161c4677bc58dfe157c34302015d671628f1e0e8848f"
+        }
+      },
+      {
+        "path": "public/editorial/nov28-agronomy.webp",
+        "sha256": "e0fa5e197e9c0302707d007f2b88ab53342b1ef0f7849669004af8c602d5de9c",
+        "key": "rapeseed-long-hypocotyl-deep-sowing-research-2026",
+        "kind": "EDITORIAL_PHOTOGRAPH",
+        "rights": "CC BY-SA 3.0",
+        "top_news_eligible": true,
+        "source_original": {
+          "path": "assets/licensed-news-originals/nov28-agronomy.jpg",
+          "sha256": "afda8f2e935705d26658dc9b5d0fa39d72d32619fe798712a0725c260259c178"
+        }
       }
     ],
     "EVIDENCE_FOR_COMMERCIAL_SEED_DECISIONS": [
@@ -312,7 +360,7 @@
     },
     {
       "path": "src/data/news_visuals.json",
-      "sha256": "bbcc8f08f9b7f31cf9d7816249879d844eb033b4ed2a75f79bc3277a31241d7d"
+      "sha256": "4d7ef85b51f38a2f9178999cedcf768499d5a6c9ac553a714f14dc1eda6e8c9d"
     },
     {
       "path": "src/data/news_image_legacy_v1.json",
@@ -320,7 +368,7 @@
     },
     {
       "path": "docs/news-photography-v1/LICENSE_EVIDENCE.json",
-      "sha256": "52b662158e27af42f257645d9a22042d0a13fba51ec3a07ac9a1abee5f7bb906"
+      "sha256": "c224100ea6f4421081eeda17d1b0c954fd608884c6298046de06854ff03306f5"
     },
     {
       "path": "docs/market-catalogue-v3/OWNER_VISUAL_PROVENANCE.json",
@@ -332,7 +380,7 @@
     },
     {
       "path": "src/generated/news.json",
-      "sha256": "e21120159988c95c904004ebb3ebab96c5d1f4aac01cc4303c95777b9cd56bf8"
+      "sha256": "b475df55a033ad6809345928a14c00485858415ae21f8cd43d2f6c633a17a29d"
     },
     {
       "path": "src/data/catalogue_gate_visuals.json",

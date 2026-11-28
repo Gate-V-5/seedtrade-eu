@@ -93,3 +93,20 @@
 #research-insights .insight-title-link{color:inherit;font:inherit;text-decoration:none;padding:0;margin:0}
 #research-insights .insight-title-link:hover{color:var(--green);text-decoration:underline;text-underline-offset:3px}
 #research-insights .insight-title-link:focus-visible{outline:3px solid #147347;outline-offset:3px;border-radius:2px;text-decoration:underline}
+
+/* Owner-authorized homepage editorial refresh, November 2026. */
+#research-insights .article-card{box-shadow:none;border:1px solid #d4ded9;min-width:0}
+#research-insights .insight-card-link{display:flex;flex:1;flex-direction:column;width:100%;min-width:0;color:inherit;font-weight:400;text-decoration:none;border-radius:inherit;transition:background-color .15s ease}
+#research-insights>.section-head>a{white-space:nowrap;flex-shrink:0}
+#research-insights .insight-card-link:hover{background-color:#f3f7f4}
+#research-insights .insight-card-link:focus-visible{outline:3px solid #176444;outline-offset:4px}
+#research-insights .article-card:focus-within{outline:3px solid #176444;outline-offset:4px}
+#research-insights .editorial-card-body{min-width:0;overflow-wrap:anywhere}
+#research-insights .insight-context,#research-insights .insight-card-summary,#research-insights .insight-publication{color:#40564d}
+#research-insights .insight-publication{display:flex;flex-direction:column;gap:3px;margin-top:auto;font-size:13px;line-height:1.5}
+#research-insights .insight-card-action{display:block;color:#145c3b;font-weight:700;margin-top:12px}
+#research-insights .insights-cooperation{display:flex;justify-content:flex-end;margin-top:16px;padding:0;border:0;background:transparent}
+#research-insights .insights-cooperation a{font-size:14px;font-weight:600;color:#40564d;min-height:44px;display:inline-flex;align-items:center;gap:5px;overflow-wrap:anywhere}
+#research-insights .insights-cooperation a:focus-visible{outline:3px solid #176444;outline-offset:3px}
+@media(max-width:768px){#research-insights .visual-insights .article-card:nth-child(n+3){display:flex}#research-insights .insights-cooperation{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){#research-insights .insight-card-link{transition:none}}

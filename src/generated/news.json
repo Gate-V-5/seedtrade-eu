@@ -2831,8 +2831,1148 @@
       "fingerprint": "492b7c690eb311916432b4b9f82293d50885bb9a4ed81501f7b7968e35fc579d",
       "brief_standard_version": 2,
       "previous_revision_package_sha256": "9de824344d1aa2b224a7cffef7a3d29f7259cbd65e4ab3cc07e2be8f7e45e594"
+    },
+    {
+      "id": "news-december-2026-ista-seed-health-priming-webinars",
+      "slug": "december-2026-ista-seed-health-priming-webinars",
+      "canonical_url": "https://seedtrade.eu/news/december-2026-ista-seed-health-priming-webinars",
+      "schema_version": 2,
+      "stream": "EU Events",
+      "category": "EVENTS",
+      "editorial_type": "EDITORIAL_ANALYSIS",
+      "tags": [
+        "EU Events"
+      ],
+      "countries": [],
+      "region_codes": [],
+      "species_ids": [],
+      "geography": {
+        "countries": [],
+        "region": "Online"
+      },
+      "links": {
+        "crops": [],
+        "countries": [],
+        "regions": [],
+        "cn_codes": [],
+        "market_categories": [],
+        "market_period": null
+      },
+      "publication_date": "2026-11-28",
+      "updated_at": "2026-11-28",
+      "checked_at": "2026-11-28",
+      "valid_until": "2026-12-04",
+      "source_published_at": null,
+      "observation_period": null,
+      "observation_period_basis": "SOURCE_OBSERVATION_WINDOW_NOT_VERIFIED",
+      "classification": "PUBLIC_SAFE",
+      "publication_status": "PUBLIC_SAFE",
+      "publication_eligible": true,
+      "review_status": "APPROVED",
+      "market_engine_input": false,
+      "revision": 1,
+      "corrections": [],
+      "series_id": "brief-interpom-2026-innovation-tour-visitor-brief",
+      "previous_item_id": "brief-interpom-2026-innovation-tour-visitor-brief-2026-11-16",
+      "related_item_ids": [],
+      "assessment_outcome": "NEW_SOURCE_VERIFIED_EDITORIAL_SYNTHESIS",
+      "coverage_limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim.",
+      "image": null,
+      "sources": [
+        {
+          "id": "calendar",
+          "source_id": "ista",
+          "label": "International Seed Testing Association",
+          "source_type": "INDUSTRY_SIGNAL",
+          "url": "https://www.seedtest.org/en/events/annual-calendar/calendar.html",
+          "published_at": null,
+          "checked_at": "2026-11-28",
+          "public_access": "VERIFIED_PUBLIC",
+          "date_basis": "No verified original announcement date; current official future-event listing checked",
+          "scope": "Online",
+          "evidence_locator": "December 2026: 9 December health webinar and 14 December ISSS–ISTA priming webinar; official registration links",
+          "origin_id": "ista"
+        },
+        {
+          "id": "health",
+          "source_id": "ista",
+          "label": "International Seed Testing Association",
+          "source_type": "INDUSTRY_SIGNAL",
+          "url": "https://www.seedtest.org/en/workshops-and-webinars/the-changing-landscape-of-seed-health-testing-a-story-of-the-ista-reference-pest-product-10115.html",
+          "published_at": null,
+          "checked_at": "2026-11-28",
+          "public_access": "VERIFIED_PUBLIC",
+          "date_basis": "No verified original announcement date; current official future-event listing checked",
+          "scope": "Online",
+          "evidence_locator": "Individual event title, 9 December date, description and registration destination",
+          "origin_id": "ista"
+        },
+        {
+          "id": "health-registration",
+          "source_id": "ista",
+          "label": "ISTA / GoTo Webinar",
+          "source_type": "INDUSTRY_SIGNAL",
+          "url": "https://register.gotowebinar.com/register/4125259234795922016",
+          "published_at": null,
+          "checked_at": "2026-11-28",
+          "public_access": "VERIFIED_PUBLIC",
+          "date_basis": "No verified original announcement date; current official future-event listing checked",
+          "scope": "Online",
+          "evidence_locator": "Rendered registration page: title, 9 December 2026, 16:00–17:00 EET, registration form",
+          "origin_id": "ista"
+        },
+        {
+          "id": "priming-registration",
+          "source_id": "ista",
+          "label": "ISTA–ISSS / GoTo Webinar",
+          "source_type": "INDUSTRY_SIGNAL",
+          "url": "https://register.gotowebinar.com/register/4715352832086858847",
+          "published_at": null,
+          "checked_at": "2026-11-28",
+          "public_access": "VERIFIED_PUBLIC",
+          "date_basis": "No verified original announcement date; current official future-event listing checked",
+          "scope": "Online",
+          "evidence_locator": "Rendered registration page: title, 14 December 2026, 16:00–17:30 EET, registration form",
+          "origin_id": "ista"
+        }
+      ],
+      "source_name": "International Seed Testing Association",
+      "source_url": "https://www.seedtest.org/en/events/annual-calendar/calendar.html",
+      "source_tier": 1,
+      "provenance_class": "PUBLIC_SOURCE",
+      "event": {
+        "name": "ISTA seed health testing webinar",
+        "start_date": "2026-12-09",
+        "end_date": "2026-12-09",
+        "country": "CH",
+        "location": "Online; organiser based in Switzerland",
+        "online": true,
+        "organizer": "International Seed Testing Association",
+        "type": "WEBINAR",
+        "sector_relevance": "Seed health testing; seed laboratories and professional seed production",
+        "source_url": "https://www.seedtest.org/en/workshops-and-webinars/the-changing-landscape-of-seed-health-testing-a-story-of-the-ista-reference-pest-product-10115.html",
+        "checked_at": "2026-11-28",
+        "status": "CONFIRMED",
+        "timezone": "Europe/Zurich"
+      },
+      "localizations": {
+        "de": {
+          "headline": "Saatgut-Webinare im Dezember behandeln Saatgutgesundheit und Priming",
+          "summary": "Die Saatgutgesundheitsprüfung steht im Mittelpunkt des ersten ISTA-Webinars im Dezember.",
+          "why_it_matters": "Am 9. Dezember findet das Webinar von 15:00 bis 16:00 Uhr MEZ statt, am 14. Dezember von 15:00 bis 16:30 Uhr MEZ. In Vilnius entspricht dies 16:00–17:00 und 16:00–17:30 Uhr. Beide Anmeldeseiten wurden am 28. November geprüft; ursprüngliche Ankündigungsdaten sind nicht angegeben. Die getrennten offiziellen Links nutzen und Teilnahmebedingungen vor der Buchung prüfen.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Einordnung",
+              "body": "Die Saatgutgesundheitsprüfung steht im Mittelpunkt des ersten ISTA-Webinars im Dezember. Am 9. Dezember 2026 behandelt die Veranstaltung zum Wandel der Saatgutgesundheitsprüfung die ISTA Reference Pest List und weitere ISTA-Beiträge. Die offizielle Seite kündigt einen Überblick über technische Entwicklungen und internationale Initiativen zur Saatgutgesundheit an."
+            },
+            {
+              "id": "2",
+              "heading": "Befunde",
+              "body": "Saatgutlabore, Produzenten und Handelsteams können besprechen, welche Schaderreger mit welchen Samen verbunden sind und wie Prüfwissen die Anwender erreicht. SEEDTRADE.EU empfiehlt, Fragen aus der Qualitätssicherung und den Lieferantendokumenten vorzubereiten. Der Nutzen liegt in fundierteren Fachgesprächen; die Teilnahme validiert keine Prüfmethode."
+            },
+            {
+              "id": "3",
+              "heading": "Bedeutung für die Praxis",
+              "body": "Ein separates ISSS–ISTA-Webinar am 14. Dezember behandelt The Science and Practice of Seed Priming: Molecular Insights and Challenges in Seed Testing. Die Anmeldeseite nennt Keimung, Leistungsfähigkeit, Lagerfähigkeit und Qualitätsbewertung. Dies ergänzt das Programm für Fachleute, die mit behandeltem oder geprimtem Saatgut arbeiten."
+            },
+            {
+              "id": "4",
+              "heading": "Redaktionelle Bewertung und Grenzen",
+              "body": "Am 9. Dezember findet das Webinar von 15:00 bis 16:00 Uhr MEZ statt, am 14. Dezember von 15:00 bis 16:30 Uhr MEZ. In Vilnius entspricht dies 16:00–17:00 und 16:00–17:30 Uhr. Beide Anmeldeseiten wurden am 28. November geprüft; ursprüngliche Ankündigungsdaten sind nicht angegeben. Die getrennten offiziellen Links nutzen und Teilnahmebedingungen vor der Buchung prüfen."
+            }
+          ]
+        },
+        "fr": {
+          "headline": "Webinaires semenciers de décembre : santé des semences et priming",
+          "summary": "La santé des semences ouvre le programme de webinaires de décembre de l’ISTA.",
+          "why_it_matters": "La session du 9 décembre se tient de 15 h à 16 h CET, celle du 14 décembre de 15 h à 16 h 30 CET, soit 16 h–17 h et 16 h–17 h 30 à Vilnius. Les deux inscriptions ont été vérifiées le 28 novembre ; les dates initiales d’annonce ne sont pas affichées. Utiliser les liens officiels distincts et vérifier les conditions de participation avant de réserver.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Contexte",
+              "body": "La santé des semences ouvre le programme de webinaires de décembre de l’ISTA. Le 9 décembre 2026, la session consacrée à l’évolution des analyses sanitaires examinera la ISTA Reference Pest List et d’autres contributions de l’ISTA. La page officielle annonce un aperçu des avancées techniques et des initiatives internationales en santé des semences."
+            },
+            {
+              "id": "2",
+              "heading": "Éléments vérifiés",
+              "body": "Laboratoires, producteurs et équipes commerciales pourront discuter des organismes nuisibles associés aux graines et de la diffusion des connaissances sur les analyses. SEEDTRADE.EU suggère de préparer des questions issues des procédures qualité et des documents fournisseurs. L’intérêt réside dans des échanges techniques mieux informés ; la participation ne valide pas une méthode."
+            },
+            {
+              "id": "3",
+              "heading": "Intérêt pratique",
+              "body": "Un webinaire ISSS–ISTA distinct, le 14 décembre, traitera de The Science and Practice of Seed Priming: Molecular Insights and Challenges in Seed Testing. La page d’inscription mentionne germination, performance, aptitude à la conservation et évaluation de la qualité. Il complète le programme pour les professionnels des semences traitées ou soumises au priming."
+            },
+            {
+              "id": "4",
+              "heading": "Interprétation éditoriale et limites",
+              "body": "La session du 9 décembre se tient de 15 h à 16 h CET, celle du 14 décembre de 15 h à 16 h 30 CET, soit 16 h–17 h et 16 h–17 h 30 à Vilnius. Les deux inscriptions ont été vérifiées le 28 novembre ; les dates initiales d’annonce ne sont pas affichées. Utiliser les liens officiels distincts et vérifier les conditions de participation avant de réserver."
+            }
+          ]
+        },
+        "es": {
+          "headline": "Los seminarios de diciembre abordan sanidad de semillas y priming",
+          "summary": "La sanidad de las semillas abre el programa de seminarios de diciembre de ISTA.",
+          "why_it_matters": "El seminario del 9 de diciembre será de 15:00 a 16:00 CET; el del día 14, de 15:00 a 16:30 CET. En Vilna corresponden a 16:00–17:00 y 16:00–17:30. Ambas inscripciones se verificaron el 28 de noviembre; las fechas originales del anuncio no figuran. Utilizar los enlaces oficiales separados y revisar las condiciones de participación antes de reservar.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Contexto",
+              "body": "La sanidad de las semillas abre el programa de seminarios de diciembre de ISTA. El 9 de diciembre de 2026, la sesión sobre la evolución del análisis sanitario abordará la ISTA Reference Pest List y otras contribuciones de ISTA. La página oficial anuncia un repaso de los avances técnicos y las iniciativas internacionales sobre sanidad de semillas."
+            },
+            {
+              "id": "2",
+              "heading": "Evidencia",
+              "body": "Laboratorios, productores y equipos comerciales podrán tratar qué organismos nocivos están asociados con cada semilla y cómo llega a los usuarios el conocimiento sobre análisis. SEEDTRADE.EU sugiere preparar preguntas de los procesos de calidad y la documentación de proveedores. Su utilidad reside en un diálogo técnico mejor fundamentado; asistir no valida un método de ensayo."
+            },
+            {
+              "id": "3",
+              "heading": "Interés práctico",
+              "body": "Otro seminario ISSS–ISTA, el 14 de diciembre, tratará The Science and Practice of Seed Priming: Molecular Insights and Challenges in Seed Testing. La inscripción destaca germinación, comportamiento, conservación y evaluación de calidad. Es una sesión complementaria para profesionales de semillas tratadas o sometidas a priming."
+            },
+            {
+              "id": "4",
+              "heading": "Interpretación editorial y límites",
+              "body": "El seminario del 9 de diciembre será de 15:00 a 16:00 CET; el del día 14, de 15:00 a 16:30 CET. En Vilna corresponden a 16:00–17:00 y 16:00–17:30. Ambas inscripciones se verificaron el 28 de noviembre; las fechas originales del anuncio no figuran. Utilizar los enlaces oficiales separados y revisar las condiciones de participación antes de reservar."
+            }
+          ]
+        },
+        "it": {
+          "headline": "Webinar sementieri di dicembre su sanità delle sementi e priming",
+          "summary": "La sanità delle sementi apre il programma dei webinar ISTA di dicembre.",
+          "why_it_matters": "Il webinar del 9 dicembre si terrà dalle 15:00 alle 16:00 CET; quello del 14 dicembre dalle 15:00 alle 16:30 CET, equivalenti alle 16:00–17:00 e 16:00–17:30 a Vilnius. Le due iscrizioni sono state verificate il 28 novembre; le date iniziali degli annunci non sono indicate. Usare i collegamenti ufficiali separati e verificare le condizioni prima di prenotare.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Contesto",
+              "body": "La sanità delle sementi apre il programma dei webinar ISTA di dicembre. Il 9 dicembre 2026, la sessione sull’evoluzione delle analisi sanitarie esaminerà la ISTA Reference Pest List e altri contributi ISTA. La pagina ufficiale annuncia una panoramica degli sviluppi tecnici e delle iniziative internazionali per la sanità delle sementi."
+            },
+            {
+              "id": "2",
+              "heading": "Evidenze",
+              "body": "Laboratori, produttori e operatori commerciali potranno discutere quali organismi nocivi siano associati ai semi e come le conoscenze sulle analisi raggiungano gli utenti. SEEDTRADE.EU suggerisce di preparare domande dai processi di qualità e dai documenti dei fornitori. Il valore consiste in un confronto tecnico più informato; la partecipazione non valida un metodo di prova."
+            },
+            {
+              "id": "3",
+              "heading": "Rilevanza pratica",
+              "body": "Un webinar ISSS–ISTA separato, il 14 dicembre, affronterà The Science and Practice of Seed Priming: Molecular Insights and Challenges in Seed Testing. La pagina d’iscrizione richiama germinazione, prestazioni, conservabilità e valutazione qualitativa. Completa il programma per i professionisti delle sementi trattate o sottoposte a priming."
+            },
+            {
+              "id": "4",
+              "heading": "Interpretazione editoriale e limiti",
+              "body": "Il webinar del 9 dicembre si terrà dalle 15:00 alle 16:00 CET; quello del 14 dicembre dalle 15:00 alle 16:30 CET, equivalenti alle 16:00–17:00 e 16:00–17:30 a Vilnius. Le due iscrizioni sono state verificate il 28 novembre; le date iniziali degli annunci non sono indicate. Usare i collegamenti ufficiali separati e verificare le condizioni prima di prenotare."
+            }
+          ]
+        }
+      },
+      "headline": "December seed webinars focus on seed health and priming technologies",
+      "summary": "Seed health testing leads ISTA’s December webinar programme.",
+      "why_it_matters": "The 9 December webinar runs 15:00–16:00 CET; the 14 December session runs 15:00–16:30 CET. In Vilnius, these are 16:00–17:00 and 16:00–17:30. Both registration pages were verified on 28 November; original announcement dates are not displayed. Use the separate official registration links and check participation conditions before booking.",
+      "content": [
+        {
+          "id": "1",
+          "heading": "Context",
+          "body": "Seed health testing leads ISTA’s December webinar programme. On 9 December 2026, its session on the changing landscape of seed health testing will examine the ISTA Reference Pest List and other ISTA contributions. The official event page describes an overview of technical developments and international initiatives for seed health.",
+          "claim_ids": [
+            "1"
+          ]
+        },
+        {
+          "id": "2",
+          "heading": "Evidence",
+          "body": "For seed laboratories, producers and commercial teams, the session provides a setting to discuss which pests are associated with particular seeds and how testing knowledge reaches users. SEEDTRADE.EU suggests preparing questions from current quality workflows and supplier documentation. The practical value lies in better-informed technical discussions, rather than automatic validation of a testing method.",
+          "claim_ids": [
+            "2"
+          ]
+        },
+        {
+          "id": "3",
+          "heading": "Practical relevance",
+          "body": "A separate ISSS–ISTA webinar on 14 December covers The Science and Practice of Seed Priming: Molecular Insights and Challenges in Seed Testing. Its registration page highlights germination, performance, storability and quality assessment, offering a complementary session for professionals working with treated or primed seed.",
+          "claim_ids": [
+            "3"
+          ]
+        },
+        {
+          "id": "4",
+          "heading": "Editorial interpretation and limits",
+          "body": "The 9 December webinar runs 15:00–16:00 CET; the 14 December session runs 15:00–16:30 CET. In Vilnius, these are 16:00–17:00 and 16:00–17:30. Both registration pages were verified on 28 November; original announcement dates are not displayed. Use the separate official registration links and check participation conditions before booking.",
+          "claim_ids": [
+            "4"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "id": "1",
+          "statement": "Seed health testing leads ISTA’s December webinar programme. On 9 December 2026, its session on the changing landscape of seed health testing will examine the ISTA Reference Pest List and other ISTA contributions. The official event page describes an overview of technical developments and international initiatives for seed health.",
+          "evidence_class": "CONFIRMED",
+          "source_ids": [
+            "calendar",
+            "health",
+            "health-registration",
+            "priming-registration"
+          ],
+          "scope": "Online",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        },
+        {
+          "id": "2",
+          "statement": "For seed laboratories, producers and commercial teams, the session provides a setting to discuss which pests are associated with particular seeds and how testing knowledge reaches users. SEEDTRADE.EU suggests preparing questions from current quality workflows and supplier documentation. The practical value lies in better-informed technical discussions, rather than automatic validation of a testing method.",
+          "evidence_class": "CONFIRMED",
+          "source_ids": [
+            "calendar",
+            "health",
+            "health-registration",
+            "priming-registration"
+          ],
+          "scope": "Online",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        },
+        {
+          "id": "3",
+          "statement": "A separate ISSS–ISTA webinar on 14 December covers The Science and Practice of Seed Priming: Molecular Insights and Challenges in Seed Testing. Its registration page highlights germination, performance, storability and quality assessment, offering a complementary session for professionals working with treated or primed seed.",
+          "evidence_class": "SCENARIO",
+          "source_ids": [
+            "calendar",
+            "health",
+            "health-registration",
+            "priming-registration"
+          ],
+          "scope": "Online",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        },
+        {
+          "id": "4",
+          "statement": "The 9 December webinar runs 15:00–16:00 CET; the 14 December session runs 15:00–16:30 CET. In Vilnius, these are 16:00–17:00 and 16:00–17:30. Both registration pages were verified on 28 November; original announcement dates are not displayed. Use the separate official registration links and check participation conditions before booking.",
+          "evidence_class": "CONFIRMED",
+          "source_ids": [
+            "calendar",
+            "health",
+            "health-registration",
+            "priming-registration"
+          ],
+          "scope": "Online",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        }
+      ],
+      "fingerprint": "34c6fb296f8a6db378f50f8de3fcc3c58653be6ffc378b03dab83b7de4cabf1d"
+    },
+    {
+      "id": "news-eu-cereal-oilseed-november-2026-balance-sheets",
+      "slug": "eu-cereal-oilseed-november-2026-balance-sheets",
+      "canonical_url": "https://seedtrade.eu/news/eu-cereal-oilseed-november-2026-balance-sheets",
+      "schema_version": 2,
+      "stream": "EU Trade Market",
+      "category": "MARKET",
+      "editorial_type": "EDITORIAL_ANALYSIS",
+      "tags": [
+        "EU Trade Market"
+      ],
+      "countries": [],
+      "region_codes": [],
+      "species_ids": [
+        "rapeseed",
+        "sunflower"
+      ],
+      "geography": {
+        "countries": [],
+        "region": "Europe"
+      },
+      "links": {
+        "crops": [
+          "rapeseed",
+          "sunflower"
+        ],
+        "countries": [],
+        "regions": [],
+        "cn_codes": [],
+        "market_categories": [],
+        "market_period": null
+      },
+      "publication_date": "2026-11-28",
+      "updated_at": "2026-11-28",
+      "checked_at": "2026-11-28",
+      "valid_until": "2026-12-04",
+      "source_published_at": "2026-11-26",
+      "observation_period": null,
+      "observation_period_basis": "SOURCE_OBSERVATION_WINDOW_NOT_VERIFIED",
+      "classification": "PUBLIC_SAFE",
+      "publication_status": "PUBLIC_SAFE",
+      "publication_eligible": true,
+      "review_status": "APPROVED",
+      "market_engine_input": false,
+      "revision": 1,
+      "corrections": [],
+      "series_id": "brief-netherlands-seed-potato-testing-november-2026",
+      "previous_item_id": "brief-netherlands-seed-potato-testing-november-2026-2026-11-16",
+      "related_item_ids": [],
+      "assessment_outcome": "NEW_SOURCE_VERIFIED_EDITORIAL_SYNTHESIS",
+      "coverage_limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim.",
+      "image": null,
+      "sources": [
+        {
+          "id": "cereals",
+          "source_id": "ec-dg-agri",
+          "label": "European Commission DG AGRI",
+          "source_type": "OFFICIAL_DATA",
+          "url": "https://circabc.europa.eu/sd/a/92653d37-7fff-40c1-8d5e-b6bb3625c04a/EU%20cereals%20market.pdf",
+          "published_at": "2026-11-26",
+          "checked_at": "2026-11-28",
+          "public_access": "VERIFIED_PUBLIC",
+          "date_basis": "Visible publication date or dated release cover",
+          "scope": "Europe",
+          "evidence_locator": "Cereals market situation: PDF page 6 production comparisons; balance sheets include seed use",
+          "origin_id": "ec-dg-agri"
+        },
+        {
+          "id": "oilseeds",
+          "source_id": "ec-dg-agri",
+          "label": "European Commission DG AGRI",
+          "source_type": "OFFICIAL_DATA",
+          "url": "https://circabc.europa.eu/rest/download/d5db7f03-9cfb-4c3e-a206-33073dfa1101",
+          "published_at": "2026-11-26",
+          "checked_at": "2026-11-28",
+          "public_access": "VERIFIED_PUBLIC",
+          "date_basis": "Visible publication date or dated release cover",
+          "scope": "Europe",
+          "evidence_locator": "Oilseeds market situation: PDF page 23 EU oilseeds production",
+          "origin_id": "ec-dg-agri"
+        }
+      ],
+      "source_name": "European Commission DG AGRI",
+      "source_url": "https://circabc.europa.eu/sd/a/92653d37-7fff-40c1-8d5e-b6bb3625c04a/EU%20cereals%20market.pdf",
+      "source_tier": 1,
+      "provenance_class": "PUBLIC_SOURCE",
+      "seed_sector_connection": {
+        "kind": "WIDER_AGRICULTURE_LINK",
+        "explanation": "Official cereal balance sheets include seed use; procurement interpretation distinguishes this aggregate from certified lots.",
+        "source_ids": [
+          "cereals"
+        ],
+        "source_evidence": "Cereals balance sheet includes Seed use as a separate domestic-use category.",
+        "evidence_locator": "PDF balance-sheet rows labelled Seed; commodity aggregates do not identify certified lots."
+      },
+      "localizations": {
+        "de": {
+          "headline": "EU-Getreideausblick bleibt knapp, Novemberdaten zeigen Unterschiede bei Ölsaaten",
+          "summary": "Die Getreidepräsentation der Europäischen Kommission vom 26.",
+          "why_it_matters": "SEEDTRADE.EU empfiehlt, Rohstoffrisiken und Saatgutbeschaffung getrennt zu prüfen. Die Getreidebilanz enthält Saatgutverwendung; zertifizierte Partien, Sorten und Lieferzusagen direkt beim Anbieter klären. Rohstoffnotierungen sind keine Preise für zertifiziertes Saatgut. Die Veröffentlichungen unterstützen die Versorgungsplanung, liefern aber keinen direkten Nachweis entsprechender Saatgutengpässe.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Einordnung",
+              "body": "Die Getreidepräsentation der Europäischen Kommission vom 26. November beziffert die EU-Produktion 2026/27 auf 259,1 Millionen Tonnen: unverändert zum Oktober, aber 9,4 % unter 2025/26. Die Maisprognose steigt von 47,0 auf 48,0 Millionen Tonnen, während Gerste von 53,2 auf 52,5 Millionen Tonnen sinkt. Es sind Prognosen, keine endgültigen Erntemengen."
+            },
+            {
+              "id": "2",
+              "heading": "Befunde",
+              "body": "Die begleitende Ölsaatenpräsentation veranschlagt die EU-Erzeugung auf 31,10 Millionen Tonnen, 0,7 % unter der Vorsaison. Für Raps (Brassica napus) werden 19,26 Millionen Tonnen erwartet, 3,7 % weniger als im Vorjahr; Sonnenblumen (Helianthus annuus) steigen um 13,7 % auf 9,62 Millionen Tonnen. Ein einheitlicher Rückgang aller Ölsaaten lässt sich daraus nicht ableiten."
+            },
+            {
+              "id": "3",
+              "heading": "Bedeutung für die Praxis",
+              "body": "Für Beschaffungsteams bieten die Novembertabellen eine aktuellere Planungsgrundlage als der Herbstausblick der Kommission. Jede Kultur sowohl mit dem Vormonat als auch der Vorsaison vergleichen: Die höhere Maisprognose steht einer jährlich geringeren Getreideerzeugung gegenüber. So lassen sich Risiken kulturspezifisch bewerten."
+            },
+            {
+              "id": "4",
+              "heading": "Redaktionelle Bewertung und Grenzen",
+              "body": "SEEDTRADE.EU empfiehlt, Rohstoffrisiken und Saatgutbeschaffung getrennt zu prüfen. Die Getreidebilanz enthält Saatgutverwendung; zertifizierte Partien, Sorten und Lieferzusagen direkt beim Anbieter klären. Rohstoffnotierungen sind keine Preise für zertifiziertes Saatgut. Die Veröffentlichungen unterstützen die Versorgungsplanung, liefern aber keinen direkten Nachweis entsprechender Saatgutengpässe."
+            }
+          ]
+        },
+        "fr": {
+          "headline": "Céréales européennes sous tension, bilan contrasté des oléagineux en novembre",
+          "summary": "La présentation céréalière de la Commission européenne datée du 26 novembre situe la production de l’UE en 2026/27 à 259,1 millions de tonnes, sans changement depuis octobre mais en baisse de 9,4 % sur 2025/26.",
+          "why_it_matters": "SEEDTRADE.EU recommande de traiter séparément exposition aux matières premières et achats de semences. Le bilan céréalier inclut les usages comme semences ; disponibilités certifiées, variétés et livraisons sont à confirmer auprès des fournisseurs. Les cotations des matières premières ne sont pas des prix de semences certifiées. Ces publications éclairent la planification sans preuve directe de pénurie de celles-ci.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Contexte",
+              "body": "La présentation céréalière de la Commission européenne datée du 26 novembre situe la production de l’UE en 2026/27 à 259,1 millions de tonnes, sans changement depuis octobre mais en baisse de 9,4 % sur 2025/26. La projection de maïs passe de 47,0 à 48,0 millions de tonnes, tandis que l’orge recule de 53,2 à 52,5 millions. Ce sont des projections, pas des récoltes définitives."
+            },
+            {
+              "id": "2",
+              "heading": "Éléments vérifiés",
+              "body": "La présentation correspondante des oléagineux estime la production européenne à 31,10 millions de tonnes, soit 0,7 % de moins que la campagne précédente. Le colza (Brassica napus) atteint 19,26 millions de tonnes, en recul annuel de 3,7 % ; le tournesol (Helianthus annuus) progresse de 13,7 % à 9,62 millions. Les données ne décrivent donc pas une baisse uniforme des oléagineux."
+            },
+            {
+              "id": "3",
+              "heading": "Intérêt pratique",
+              "body": "Pour les achats, les tableaux de novembre offrent une référence plus récente que les perspectives d’automne de la Commission. Comparer chaque culture au mois précédent et à la campagne antérieure : la hausse du maïs coexiste avec un recul annuel des céréales. Cette distinction permet d’évaluer les risques par culture."
+            },
+            {
+              "id": "4",
+              "heading": "Interprétation éditoriale et limites",
+              "body": "SEEDTRADE.EU recommande de traiter séparément exposition aux matières premières et achats de semences. Le bilan céréalier inclut les usages comme semences ; disponibilités certifiées, variétés et livraisons sont à confirmer auprès des fournisseurs. Les cotations des matières premières ne sont pas des prix de semences certifiées. Ces publications éclairent la planification sans preuve directe de pénurie de celles-ci."
+            }
+          ]
+        },
+        "es": {
+          "headline": "La oferta cerealista de la UE sigue ajustada y los oleaginosos muestran contrastes",
+          "summary": "La presentación cerealista de la Comisión Europea del 26 de noviembre sitúa la producción de la UE en 2026/27 en 259,1 millones de toneladas, sin cambios desde octubre pero un 9,4 % inferior a 2025/26.",
+          "why_it_matters": "SEEDTRADE.EU recomienda revisar por separado materias primas y aprovisionamiento de semillas. El balance cerealista incluye el uso como semilla; los lotes certificados, variedades y compromisos de entrega deben comprobarse con los proveedores. Las cotizaciones de materias primas no son precios de semilla certificada. Estas publicaciones orientan la planificación sin evidencia directa de escasez de ella.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Contexto",
+              "body": "La presentación cerealista de la Comisión Europea del 26 de noviembre sitúa la producción de la UE en 2026/27 en 259,1 millones de toneladas, sin cambios desde octubre pero un 9,4 % inferior a 2025/26. La proyección de maíz sube de 47,0 a 48,0 millones de toneladas y la de cebada baja de 53,2 a 52,5 millones. Son proyecciones, no cosechas definitivas."
+            },
+            {
+              "id": "2",
+              "heading": "Evidencia",
+              "body": "La presentación de oleaginosas estima la producción europea en 31,10 millones de toneladas, un 0,7 % menos que la campaña anterior. La colza (Brassica napus) se sitúa en 19,26 millones, con descenso interanual del 3,7 %; el girasol (Helianthus annuus) aumenta un 13,7 %, hasta 9,62 millones. Por tanto, las cifras no respaldan una caída uniforme de las oleaginosas."
+            },
+            {
+              "id": "3",
+              "heading": "Interés práctico",
+              "body": "Para compras, las tablas de noviembre ofrecen una referencia más reciente que las perspectivas de otoño de la Comisión. Comparar cada cultivo con el mes anterior y con la campaña precedente: la mejora del maíz coincide con menor producción cerealista anual. Así se valoran los riesgos sin atribuir una única tendencia a todos los cultivos."
+            },
+            {
+              "id": "4",
+              "heading": "Interpretación editorial y límites",
+              "body": "SEEDTRADE.EU recomienda revisar por separado materias primas y aprovisionamiento de semillas. El balance cerealista incluye el uso como semilla; los lotes certificados, variedades y compromisos de entrega deben comprobarse con los proveedores. Las cotizaciones de materias primas no son precios de semilla certificada. Estas publicaciones orientan la planificación sin evidencia directa de escasez de ella."
+            }
+          ]
+        },
+        "it": {
+          "headline": "Cereali UE ancora sotto pressione, quadro misto per le oleaginose a novembre",
+          "summary": "La presentazione cerealicola della Commissione europea del 26 novembre stima la produzione UE 2026/27 a 259,1 milioni di tonnellate, invariata da ottobre ma inferiore del 9,4 % al 2025/26.",
+          "why_it_matters": "SEEDTRADE.EU raccomanda di esaminare separatamente materie prime e approvvigionamento sementiero. Il bilancio cerealicolo include gli usi come seme; lotti certificati, varietà e impegni di consegna vanno verificati con i fornitori. Le quotazioni delle materie prime non sono prezzi delle sementi certificate. Queste pubblicazioni orientano la pianificazione senza prove dirette di carenze di sementi certificate.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Contesto",
+              "body": "La presentazione cerealicola della Commissione europea del 26 novembre stima la produzione UE 2026/27 a 259,1 milioni di tonnellate, invariata da ottobre ma inferiore del 9,4 % al 2025/26. La proiezione del mais sale da 47,0 a 48,0 milioni di tonnellate, mentre l’orzo scende da 53,2 a 52,5 milioni. Sono proiezioni, non raccolti definitivi."
+            },
+            {
+              "id": "2",
+              "heading": "Evidenze",
+              "body": "La presentazione sulle oleaginose stima la produzione UE a 31,10 milioni di tonnellate, lo 0,7 % in meno della campagna precedente. La colza (Brassica napus) è prevista a 19,26 milioni, in calo annuo del 3,7 %; il girasole (Helianthus annuus) aumenta del 13,7 % a 9,62 milioni. Le cifre non indicano quindi un calo generalizzato delle oleaginose."
+            },
+            {
+              "id": "3",
+              "heading": "Rilevanza pratica",
+              "body": "Per gli acquisti, le tabelle di novembre offrono un riferimento più recente delle prospettive autunnali della Commissione. Confrontare ogni coltura con il mese precedente e la campagna passata: il miglioramento del mais convive con una minore produzione cerealicola annua. La distinzione aiuta a valutare i rischi per singola coltura."
+            },
+            {
+              "id": "4",
+              "heading": "Interpretazione editoriale e limiti",
+              "body": "SEEDTRADE.EU raccomanda di esaminare separatamente materie prime e approvvigionamento sementiero. Il bilancio cerealicolo include gli usi come seme; lotti certificati, varietà e impegni di consegna vanno verificati con i fornitori. Le quotazioni delle materie prime non sono prezzi delle sementi certificate. Queste pubblicazioni orientano la pianificazione senza prove dirette di carenze di sementi certificate."
+            }
+          ]
+        }
+      },
+      "headline": "EU cereal outlook stays tight as November oilseed estimates show a mixed picture",
+      "summary": "The European Commission’s cereals presentation dated 26 November puts EU 2026/27 production at 259.1 million tonnes, unchanged from October but 9.4% below 2025/26.",
+      "why_it_matters": "SEEDTRADE.EU recommends reviewing commodity exposure and seed procurement separately. The cereal balance sheet includes seed use, while certified lot availability, varieties and delivery commitments should be checked with suppliers. Commodity quotations are not certified sowing seed prices. These releases support supply planning but provide no direct evidence of certified seed shortages.",
+      "content": [
+        {
+          "id": "1",
+          "heading": "Context",
+          "body": "The European Commission’s cereals presentation dated 26 November puts EU 2026/27 production at 259.1 million tonnes, unchanged from October but 9.4% below 2025/26. The maize projection rises from 47.0 to 48.0 million tonnes, while barley falls from 53.2 to 52.5 million tonnes. These are projections, not final harvest totals.",
+          "claim_ids": [
+            "1"
+          ]
+        },
+        {
+          "id": "2",
+          "heading": "Evidence",
+          "body": "The accompanying oilseeds presentation estimates EU output at 31.10 million tonnes, 0.7% below the previous season. Rapeseed (Brassica napus) is put at 19.26 million tonnes, down 3.7% year on year; sunflower (Helianthus annuus) rises 13.7% to 9.62 million tonnes. The figures therefore do not support a uniform decline across oilseeds.",
+          "claim_ids": [
+            "2"
+          ]
+        },
+        {
+          "id": "3",
+          "heading": "Practical relevance",
+          "body": "For procurement teams, the November tables offer a newer planning reference than the Commission’s autumn outlook. Compare each crop with both the previous month and the previous season: the improvement in maize sits alongside lower annual cereal production. This distinction helps buyers assess exposure without treating all crops as one supply trend.",
+          "claim_ids": [
+            "3"
+          ]
+        },
+        {
+          "id": "4",
+          "heading": "Editorial interpretation and limits",
+          "body": "SEEDTRADE.EU recommends reviewing commodity exposure and seed procurement separately. The cereal balance sheet includes seed use, while certified lot availability, varieties and delivery commitments should be checked with suppliers. Commodity quotations are not certified sowing seed prices. These releases support supply planning but provide no direct evidence of certified seed shortages.",
+          "claim_ids": [
+            "4"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "id": "1",
+          "statement": "The European Commission’s cereals presentation dated 26 November puts EU 2026/27 production at 259.1 million tonnes, unchanged from October but 9.4% below 2025/26. The maize projection rises from 47.0 to 48.0 million tonnes, while barley falls from 53.2 to 52.5 million tonnes. These are projections, not final harvest totals.",
+          "evidence_class": "CONFIRMED",
+          "source_ids": [
+            "cereals",
+            "oilseeds"
+          ],
+          "scope": "Europe",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        },
+        {
+          "id": "2",
+          "statement": "The accompanying oilseeds presentation estimates EU output at 31.10 million tonnes, 0.7% below the previous season. Rapeseed (Brassica napus) is put at 19.26 million tonnes, down 3.7% year on year; sunflower (Helianthus annuus) rises 13.7% to 9.62 million tonnes. The figures therefore do not support a uniform decline across oilseeds.",
+          "evidence_class": "CONFIRMED",
+          "source_ids": [
+            "cereals",
+            "oilseeds"
+          ],
+          "scope": "Europe",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        },
+        {
+          "id": "3",
+          "statement": "For procurement teams, the November tables offer a newer planning reference than the Commission’s autumn outlook. Compare each crop with both the previous month and the previous season: the improvement in maize sits alongside lower annual cereal production. This distinction helps buyers assess exposure without treating all crops as one supply trend.",
+          "evidence_class": "SCENARIO",
+          "source_ids": [
+            "cereals",
+            "oilseeds"
+          ],
+          "scope": "Europe",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        },
+        {
+          "id": "4",
+          "statement": "SEEDTRADE.EU recommends reviewing commodity exposure and seed procurement separately. The cereal balance sheet includes seed use, while certified lot availability, varieties and delivery commitments should be checked with suppliers. Commodity quotations are not certified sowing seed prices. These releases support supply planning but provide no direct evidence of certified seed shortages.",
+          "evidence_class": "SCENARIO",
+          "source_ids": [
+            "cereals",
+            "oilseeds"
+          ],
+          "scope": "Europe",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        }
+      ],
+      "fingerprint": "8d76bb02d19d92073772635009b74f18e5de506e7271580294b83d45cbcd3760"
+    },
+    {
+      "id": "news-europe-winter-crops-moisture-hardening-november-2026",
+      "slug": "europe-winter-crops-moisture-hardening-november-2026",
+      "canonical_url": "https://seedtrade.eu/news/europe-winter-crops-moisture-hardening-november-2026",
+      "schema_version": 2,
+      "stream": "EU Weather",
+      "category": "WEATHER",
+      "editorial_type": "EDITORIAL_ANALYSIS",
+      "tags": [
+        "EU Weather"
+      ],
+      "countries": [],
+      "region_codes": [],
+      "species_ids": [
+        "winter-wheat",
+        "rapeseed"
+      ],
+      "geography": {
+        "countries": [],
+        "region": "Europe"
+      },
+      "links": {
+        "crops": [
+          "winter-wheat",
+          "rapeseed"
+        ],
+        "countries": [],
+        "regions": [],
+        "cn_codes": [],
+        "market_categories": [],
+        "market_period": null
+      },
+      "publication_date": "2026-11-28",
+      "updated_at": "2026-11-28",
+      "checked_at": "2026-11-28",
+      "valid_until": "2026-12-04",
+      "source_published_at": "2026-11-23",
+      "observation_period": null,
+      "observation_period_basis": "SOURCE_OBSERVATION_WINDOW_NOT_VERIFIED",
+      "classification": "PUBLIC_SAFE",
+      "publication_status": "PUBLIC_SAFE",
+      "publication_eligible": true,
+      "review_status": "APPROVED",
+      "market_engine_input": false,
+      "revision": 1,
+      "corrections": [],
+      "series_id": "brief-ireland-harvest-weather-november-2026",
+      "previous_item_id": "brief-ireland-harvest-weather-november-2026-2026-11-16",
+      "related_item_ids": [],
+      "assessment_outcome": "NEW_SOURCE_VERIFIED_EDITORIAL_SYNTHESIS",
+      "coverage_limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim.",
+      "image": null,
+      "sources": [
+        {
+          "id": "weather",
+          "source_id": "jrc-mars",
+          "label": "Joint Research Centre / JRC MARS",
+          "source_type": "OFFICIAL_DATA",
+          "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC146213",
+          "published_at": "2026-11-23",
+          "checked_at": "2026-11-28",
+          "public_access": "VERIFIED_PUBLIC",
+          "date_basis": "Visible publication date or dated release cover",
+          "scope": "Europe",
+          "evidence_locator": "Bulletin catalogue abstract: establishment, soil moisture, Baltic waterlogging and hardening",
+          "origin_id": "jrc-mars"
+        }
+      ],
+      "source_name": "Joint Research Centre / JRC MARS",
+      "source_url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC146213",
+      "source_tier": 1,
+      "provenance_class": "PUBLIC_SOURCE",
+      "localizations": {
+        "de": {
+          "headline": "Europas Winterkulturen starten mit besserer Bodenfeuchte und Frosttoleranz",
+          "summary": "Die Winterkulturen der Saison 2026/27 sind in Europa überwiegend zufriedenstellend gestartet, berichtet das am 23.",
+          "why_it_matters": "SEEDTRADE.EU empfiehlt, mögliche Frühjahrssaatgutreserven an Feldkontrollen und bestätigte Anbauentscheidungen zu knüpfen. Anbieter können je nach örtlicher Entwicklung Alternativsorten und Lieferfenster besprechen. Das Bulletin unterstützt diese Beobachtung; Bestände zertifizierten Saatguts und künftige Bestellungen erfordern eigene Nachweise. Eine Nachfrageprognose wäre verfrüht.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Einordnung",
+              "body": "Die Winterkulturen der Saison 2026/27 sind in Europa überwiegend zufriedenstellend gestartet, berichtet das am 23. November veröffentlichte JRC-MARS-Bulletin. Niederschläge im Oktober und November verbesserten in vielen zuvor trockenen Gebieten die Bodenfeuchte und die Bestandesetablierung. Im Baltikum ließ die Staunässe bei trockenerem Wetter nach."
+            },
+            {
+              "id": "2",
+              "heading": "Befunde",
+              "body": "Die Kälte seit Anfang November förderte in weiten Teilen Nord-, West- und Mitteleuropas die Abhärtung. Das erhöht die Frosttoleranz, beseitigt aber regionale Risiken nicht. Trockene Saatbetten, unterbrochene Aussaat und spät etablierte, unzureichend abgehärtete Bestände bleiben problematisch. Mögliche Frostschäden sind keine bestätigten Verluste."
+            },
+            {
+              "id": "3",
+              "heading": "Bedeutung für die Praxis",
+              "body": "Für die Saison 2027 können Anbauer von Winterweizen (Triticum aestivum) und Winterraps (Brassica napus) die regionale Bewertung zur Planung von Feldkontrollen nutzen. Gleichmäßigkeit, spät aufgelaufene Teilflächen und Entwässerung prüfen, bevor Anbaupläne geändert werden. Der bessere Herbststart bietet eine Grundlage, um die Überwinterung zu beobachten."
+            },
+            {
+              "id": "4",
+              "heading": "Redaktionelle Bewertung und Grenzen",
+              "body": "SEEDTRADE.EU empfiehlt, mögliche Frühjahrssaatgutreserven an Feldkontrollen und bestätigte Anbauentscheidungen zu knüpfen. Anbieter können je nach örtlicher Entwicklung Alternativsorten und Lieferfenster besprechen. Das Bulletin unterstützt diese Beobachtung; Bestände zertifizierten Saatguts und künftige Bestellungen erfordern eigene Nachweise. Eine Nachfrageprognose wäre verfrüht."
+            }
+          ]
+        },
+        "fr": {
+          "headline": "Cultures d’hiver européennes : humidité des sols et tolérance au gel s’améliorent",
+          "summary": "La campagne européenne des cultures d’hiver 2026/27 a démarré de manière globalement satisfaisante, selon le bulletin JRC MARS publié le 23 novembre.",
+          "why_it_matters": "SEEDTRADE.EU préconise de relier les réserves éventuelles de semences de printemps aux observations de terrain et aux décisions culturales confirmées. Les fournisseurs peuvent discuter des variétés alternatives et créneaux de livraison selon l’évolution locale. Le bulletin appuie ce suivi ; stocks certifiés et commandes futures demandent des preuves distinctes. Une prévision de demande serait prématurée.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Contexte",
+              "body": "La campagne européenne des cultures d’hiver 2026/27 a démarré de manière globalement satisfaisante, selon le bulletin JRC MARS publié le 23 novembre. Les pluies d’octobre et novembre ont reconstitué l’humidité de nombreux sols touchés par la sécheresse et favorisé l’implantation. Dans les États baltes, un temps plus sec a réduit l’engorgement antérieur."
+            },
+            {
+              "id": "2",
+              "heading": "Éléments vérifiés",
+              "body": "Le froid depuis début novembre a favorisé l’endurcissement dans une grande partie de l’Europe du Nord, de l’Ouest et centrale. La tolérance au gel s’améliore, mais des risques régionaux persistent : lits de semences secs, semis interrompus et cultures tardives insuffisamment endurcies. D’éventuels dégâts de gel ne constituent pas des pertes confirmées."
+            },
+            {
+              "id": "3",
+              "heading": "Intérêt pratique",
+              "body": "Pour 2027, les producteurs de blé d’hiver (Triticum aestivum) et de colza d’hiver (Brassica napus) peuvent utiliser cette évaluation régionale pour cibler leurs visites de parcelles. Vérifier homogénéité, zones de levée tardive et drainage avant de modifier les assolements. Ce meilleur départ automnal fournit une référence pour suivre la survie hivernale."
+            },
+            {
+              "id": "4",
+              "heading": "Interprétation éditoriale et limites",
+              "body": "SEEDTRADE.EU préconise de relier les réserves éventuelles de semences de printemps aux observations de terrain et aux décisions culturales confirmées. Les fournisseurs peuvent discuter des variétés alternatives et créneaux de livraison selon l’évolution locale. Le bulletin appuie ce suivi ; stocks certifiés et commandes futures demandent des preuves distinctes. Une prévision de demande serait prématurée."
+            }
+          ]
+        },
+        "es": {
+          "headline": "Los cultivos de invierno europeos mejoran su humedad y tolerancia a las heladas",
+          "summary": "La campaña europea de cultivos de invierno 2026/27 ha comenzado de forma generalmente satisfactoria, según el boletín JRC MARS publicado el 23 de noviembre.",
+          "why_it_matters": "SEEDTRADE.EU propone vincular las reservas preventivas de semilla de primavera a inspecciones y decisiones de cultivo confirmadas. Los proveedores pueden estudiar variedades alternativas y plazos de entrega según la evolución local. El boletín respalda ese seguimiento; las existencias certificadas y los pedidos futuros requieren evidencia propia. Una previsión de demanda sería prematura.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Contexto",
+              "body": "La campaña europea de cultivos de invierno 2026/27 ha comenzado de forma generalmente satisfactoria, según el boletín JRC MARS publicado el 23 de noviembre. Las lluvias de octubre y noviembre recuperaron la humedad en muchas zonas afectadas por la sequía y favorecieron la implantación. En los países bálticos, el tiempo más seco alivió el encharcamiento previo."
+            },
+            {
+              "id": "2",
+              "heading": "Evidencia",
+              "body": "El frío desde principios de noviembre impulsó la aclimatación en buena parte del norte, oeste y centro de Europa. Esto mejora la tolerancia a las heladas, aunque persisten riesgos regionales: lechos secos, interrupciones de siembra y cultivos tardíos insuficientemente aclimatados. Los posibles daños por heladas no deben contabilizarse como pérdidas confirmadas."
+            },
+            {
+              "id": "3",
+              "heading": "Interés práctico",
+              "body": "Para 2027, los productores de trigo de invierno (Triticum aestivum) y colza de invierno (Brassica napus) pueden utilizar la evaluación regional para orientar las visitas a las parcelas. Revisar uniformidad, zonas de emergencia tardía y drenaje antes de cambiar planes. La mejora otoñal proporciona una referencia para seguir la supervivencia invernal."
+            },
+            {
+              "id": "4",
+              "heading": "Interpretación editorial y límites",
+              "body": "SEEDTRADE.EU propone vincular las reservas preventivas de semilla de primavera a inspecciones y decisiones de cultivo confirmadas. Los proveedores pueden estudiar variedades alternativas y plazos de entrega según la evolución local. El boletín respalda ese seguimiento; las existencias certificadas y los pedidos futuros requieren evidencia propia. Una previsión de demanda sería prematura."
+            }
+          ]
+        },
+        "it": {
+          "headline": "Colture autunno-vernine europee: migliorano umidità del suolo e tolleranza al gelo",
+          "summary": "La campagna europea delle colture autunno-vernine 2026/27 è iniziata in modo generalmente soddisfacente, secondo il bollettino JRC MARS pubblicato il 23 novembre.",
+          "why_it_matters": "SEEDTRADE.EU suggerisce di collegare le eventuali riserve di sementi primaverili alle osservazioni in campo e alle decisioni colturali confermate. I fornitori possono discutere varietà alternative e finestre di consegna in base all’evoluzione locale. Il bollettino sostiene questo monitoraggio; disponibilità certificate e ordini futuri richiedono prove specifiche. Una previsione della domanda sarebbe prematura.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Contesto",
+              "body": "La campagna europea delle colture autunno-vernine 2026/27 è iniziata in modo generalmente soddisfacente, secondo il bollettino JRC MARS pubblicato il 23 novembre. Le piogge di ottobre e novembre hanno ripristinato l’umidità in molte zone colpite dalla siccità, favorendo l’insediamento. Negli Stati baltici, il tempo più asciutto ha attenuato i ristagni precedenti."
+            },
+            {
+              "id": "2",
+              "heading": "Evidenze",
+              "body": "Il freddo dall’inizio di novembre ha favorito l’acclimatazione in gran parte dell’Europa settentrionale, occidentale e centrale. Migliora la tolleranza al gelo, ma restano rischi regionali: letti di semina asciutti, semine interrotte e colture tardive non sufficientemente acclimatate. I possibili danni da gelo non vanno considerati perdite accertate."
+            },
+            {
+              "id": "3",
+              "heading": "Rilevanza pratica",
+              "body": "Per il 2027, i produttori di frumento tenero invernale (Triticum aestivum) e colza invernale (Brassica napus) possono usare la valutazione regionale per programmare i sopralluoghi. Verificare uniformità, zone emerse tardi e drenaggio prima di modificare i piani colturali. Il migliore avvio autunnale offre un riferimento per seguire la sopravvivenza invernale."
+            },
+            {
+              "id": "4",
+              "heading": "Interpretazione editoriale e limiti",
+              "body": "SEEDTRADE.EU suggerisce di collegare le eventuali riserve di sementi primaverili alle osservazioni in campo e alle decisioni colturali confermate. I fornitori possono discutere varietà alternative e finestre di consegna in base all’evoluzione locale. Il bollettino sostiene questo monitoraggio; disponibilità certificate e ordini futuri richiedono prove specifiche. Una previsione della domanda sarebbe prematura."
+            }
+          ]
+        }
+      },
+      "headline": "Europe’s winter crops enter the season with improved moisture and frost tolerance",
+      "summary": "Europe’s 2026/27 winter crop season has begun generally satisfactorily, according to the JRC MARS bulletin published on 23 November.",
+      "why_it_matters": "SEEDTRADE.EU’s commercial interpretation is to link spring seed contingencies to field assessments and confirmed cropping decisions. Suppliers can discuss alternative varieties and delivery windows as local conditions develop. The bulletin supports this monitoring; certified seed stocks and future orders require separate evidence, so a demand forecast would be premature.",
+      "content": [
+        {
+          "id": "1",
+          "heading": "Context",
+          "body": "Europe’s 2026/27 winter crop season has begun generally satisfactorily, according to the JRC MARS bulletin published on 23 November. October and November rainfall replenished soil moisture in many drought-affected areas and supported establishment. In the Baltic states, drier conditions eased earlier waterlogging.",
+          "claim_ids": [
+            "1"
+          ]
+        },
+        {
+          "id": "2",
+          "heading": "Evidence",
+          "body": "Cold weather from early November advanced hardening across much of northern, western and central Europe. This improves frost tolerance but does not remove regional risks. Dry seedbeds, interrupted sowing and insufficiently hardened, late-established crops remain concerns; possible frost injury must not be counted as confirmed losses.",
+          "claim_ids": [
+            "2"
+          ]
+        },
+        {
+          "id": "3",
+          "heading": "Practical relevance",
+          "body": "For the 2027 season, growers of winter wheat (Triticum aestivum) and winter oilseed rape (Brassica napus) can use the regional assessment to guide field inspections. Check stand uniformity, late-emerging areas and drainage before revising crop plans. The improved autumn start is a useful baseline for monitoring winter survival.",
+          "claim_ids": [
+            "3"
+          ]
+        },
+        {
+          "id": "4",
+          "heading": "Editorial interpretation and limits",
+          "body": "SEEDTRADE.EU’s commercial interpretation is to link spring seed contingencies to field assessments and confirmed cropping decisions. Suppliers can discuss alternative varieties and delivery windows as local conditions develop. The bulletin supports this monitoring; certified seed stocks and future orders require separate evidence, so a demand forecast would be premature.",
+          "claim_ids": [
+            "4"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "id": "1",
+          "statement": "Europe’s 2026/27 winter crop season has begun generally satisfactorily, according to the JRC MARS bulletin published on 23 November. October and November rainfall replenished soil moisture in many drought-affected areas and supported establishment. In the Baltic states, drier conditions eased earlier waterlogging.",
+          "evidence_class": "CONFIRMED",
+          "source_ids": [
+            "weather"
+          ],
+          "scope": "Europe",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        },
+        {
+          "id": "2",
+          "statement": "Cold weather from early November advanced hardening across much of northern, western and central Europe. This improves frost tolerance but does not remove regional risks. Dry seedbeds, interrupted sowing and insufficiently hardened, late-established crops remain concerns; possible frost injury must not be counted as confirmed losses.",
+          "evidence_class": "CONFIRMED",
+          "source_ids": [
+            "weather"
+          ],
+          "scope": "Europe",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        },
+        {
+          "id": "3",
+          "statement": "For the 2027 season, growers of winter wheat (Triticum aestivum) and winter oilseed rape (Brassica napus) can use the regional assessment to guide field inspections. Check stand uniformity, late-emerging areas and drainage before revising crop plans. The improved autumn start is a useful baseline for monitoring winter survival.",
+          "evidence_class": "SCENARIO",
+          "source_ids": [
+            "weather"
+          ],
+          "scope": "Europe",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        },
+        {
+          "id": "4",
+          "statement": "SEEDTRADE.EU’s commercial interpretation is to link spring seed contingencies to field assessments and confirmed cropping decisions. Suppliers can discuss alternative varieties and delivery windows as local conditions develop. The bulletin supports this monitoring; certified seed stocks and future orders require separate evidence, so a demand forecast would be premature.",
+          "evidence_class": "SCENARIO",
+          "source_ids": [
+            "weather"
+          ],
+          "scope": "Europe",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        }
+      ],
+      "fingerprint": "445fe516409e9ea99911b8eb3bf1f022eba7f944a4279a2be8a5c2f3f96f8cde"
+    },
+    {
+      "id": "news-rapeseed-long-hypocotyl-deep-sowing-research-2026",
+      "slug": "rapeseed-long-hypocotyl-deep-sowing-research-2026",
+      "canonical_url": "https://seedtrade.eu/news/rapeseed-long-hypocotyl-deep-sowing-research-2026",
+      "schema_version": 2,
+      "stream": "EU Agronomist",
+      "category": "AGRONOMY",
+      "editorial_type": "EDITORIAL_ANALYSIS",
+      "tags": [
+        "EU Agronomist"
+      ],
+      "countries": [],
+      "region_codes": [],
+      "species_ids": [
+        "rapeseed"
+      ],
+      "geography": {
+        "countries": [],
+        "region": "Australia; relevance to European seed professionals"
+      },
+      "links": {
+        "crops": [
+          "rapeseed"
+        ],
+        "countries": [],
+        "regions": [],
+        "cn_codes": [],
+        "market_categories": [],
+        "market_period": null
+      },
+      "publication_date": "2026-11-28",
+      "updated_at": "2026-11-28",
+      "checked_at": "2026-11-28",
+      "valid_until": "2026-12-04",
+      "source_published_at": "2026-11-04",
+      "observation_period": null,
+      "observation_period_basis": "SOURCE_OBSERVATION_WINDOW_NOT_VERIFIED",
+      "classification": "PUBLIC_SAFE",
+      "publication_status": "PUBLIC_SAFE",
+      "publication_eligible": true,
+      "review_status": "APPROVED",
+      "market_engine_input": false,
+      "revision": 1,
+      "corrections": [],
+      "series_id": "brief-occitanie-cereal-establishment-november-2026",
+      "previous_item_id": "brief-occitanie-cereal-establishment-november-2026-2026-11-16",
+      "related_item_ids": [],
+      "assessment_outcome": "NEW_SOURCE_VERIFIED_EDITORIAL_SYNTHESIS",
+      "coverage_limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim.",
+      "image": null,
+      "sources": [
+        {
+          "id": "agronomy",
+          "source_id": "tag-research",
+          "label": "Theoretical and Applied Genetics",
+          "source_type": "RESEARCH_ADVISORY",
+          "url": "https://link.springer.com/article/10.1007/s00122-026-05396-2",
+          "published_at": "2026-11-04",
+          "checked_at": "2026-11-28",
+          "public_access": "VERIFIED_PUBLIC",
+          "date_basis": "Visible publication date or dated release cover",
+          "scope": "Australia; relevance to European seed professionals",
+          "evidence_locator": "Abstract; materials and methods; field validation; publication metadata",
+          "origin_id": "tag-research"
+        }
+      ],
+      "source_name": "Theoretical and Applied Genetics",
+      "source_url": "https://link.springer.com/article/10.1007/s00122-026-05396-2",
+      "source_tier": 1,
+      "provenance_class": "PUBLIC_SOURCE",
+      "localizations": {
+        "de": {
+          "headline": "Rapsforschung verbindet längere Hypokotyle mit besserem Auflaufen aus tiefer Saat",
+          "summary": "Eine am 4.",
+          "why_it_matters": "Züchter und Vermehrer sollten erfragen, wie Etablierungsmerkmale unter den jeweiligen Saatbettbedingungen geprüft wurden. SEEDTRADE.EU sieht darin einen Ansatz für Sortenversuche und Fachgespräche mit Anbietern. Örtlich validierte Saattiefen beibehalten, während weitere Untersuchungen die Eignung des Merkmals für das vorgesehene Produktionssystem prüfen.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Einordnung",
+              "body": "Eine am 4. November in Theoretical and Applied Genetics veröffentlichte Studie untersucht einen züchterischen Ansatz für die bessere Etablierung von Raps (Brassica napus). Geprüft wurde, ob ein längeres Hypokotyl, der Sprossabschnitt unter den Keimblättern, das Auflaufen aus größerer Tiefe beim Zugang zu Bodenfeuchte unterstützt."
+            },
+            {
+              "id": "2",
+              "heading": "Befunde",
+              "body": "Die Arbeit verbindet Laborprüfungen an 255 Akzessionen mit Feldversuchen bei üblicher Saattiefe von 2 cm und tieferer Ablage bei 5 cm. Längere Hypokotyle gingen mit besserem Auflaufen aus der Tiefe einher. Das ist ein experimenteller Nachweis für ein Zuchtmerkmal, kein Beleg, dass alle Handelssorten von tieferer Saat profitieren."
+            },
+            {
+              "id": "3",
+              "heading": "Bedeutung für die Praxis",
+              "body": "Die australischen Versuche liefern einen interessanten Züchtungsansatz für europäische Saatgutfachleute. Vor einer Anwendung bei Winterkulturen sind örtliche Nachweise zu Sorte, Boden und Saatgutvitalität erforderlich. Auflaufen aus größerer Tiefe und Frostüberleben sind getrennte Merkmale; die Studie belegt keine europäische Überwinterungsleistung."
+            },
+            {
+              "id": "4",
+              "heading": "Redaktionelle Bewertung und Grenzen",
+              "body": "Züchter und Vermehrer sollten erfragen, wie Etablierungsmerkmale unter den jeweiligen Saatbettbedingungen geprüft wurden. SEEDTRADE.EU sieht darin einen Ansatz für Sortenversuche und Fachgespräche mit Anbietern. Örtlich validierte Saattiefen beibehalten, während weitere Untersuchungen die Eignung des Merkmals für das vorgesehene Produktionssystem prüfen."
+            }
+          ]
+        },
+        "fr": {
+          "headline": "Colza : un hypocotyle plus long favorise la levée après un semis profond",
+          "summary": "Une étude publiée le 4 novembre dans Theoretical and Applied Genetics examine une piste de sélection pour améliorer l’implantation du colza (Brassica napus).",
+          "why_it_matters": "Pour sélectionneurs et multiplicateurs, la prochaine étape consiste à demander comment ces caractères ont été évalués et dans quels lits de semences. SEEDTRADE.EU propose d’intégrer ces questions aux essais variétaux et aux échanges avec les fournisseurs. Conserver les profondeurs validées localement pendant que de nouveaux travaux examinent le caractère dans le système de production visé.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Contexte",
+              "body": "Une étude publiée le 4 novembre dans Theoretical and Applied Genetics examine une piste de sélection pour améliorer l’implantation du colza (Brassica napus). Les chercheurs ont étudié si un hypocotyle plus long, l’axe de la plantule sous les cotylédons, facilite la levée lorsque la graine est placée plus profondément pour atteindre l’humidité."
+            },
+            {
+              "id": "2",
+              "heading": "Éléments vérifiés",
+              "body": "Les travaux associent un criblage en laboratoire de 255 accessions à une validation au champ à 2 cm, profondeur conventionnelle, et à 5 cm. Les hypocotyles plus longs étaient associés à une meilleure levée en profondeur. Il s’agit d’une preuve expérimentale concernant un caractère de sélection, pas d’un avantage démontré du semis profond pour toutes les variétés commerciales."
+            },
+            {
+              "id": "3",
+              "heading": "Intérêt pratique",
+              "body": "Les essais australiens offrent une piste de sélection utile aux professionnels européens. Avant une application aux cultures d’hiver, il faut des références locales sur la variété, le sol et la vigueur des semences. Levée en profondeur et survie au gel sont des caractères distincts ; l’étude n’établit pas de performance d’hivernage en Europe."
+            },
+            {
+              "id": "4",
+              "heading": "Interprétation éditoriale et limites",
+              "body": "Pour sélectionneurs et multiplicateurs, la prochaine étape consiste à demander comment ces caractères ont été évalués et dans quels lits de semences. SEEDTRADE.EU propose d’intégrer ces questions aux essais variétaux et aux échanges avec les fournisseurs. Conserver les profondeurs validées localement pendant que de nouveaux travaux examinent le caractère dans le système de production visé."
+            }
+          ]
+        },
+        "es": {
+          "headline": "Colza: un hipocótilo más largo mejora la emergencia desde mayor profundidad",
+          "summary": "Un estudio publicado el 4 de noviembre en Theoretical and Applied Genetics analiza una vía de mejora genética para la implantación de la colza (Brassica napus).",
+          "why_it_matters": "Obtentores y multiplicadores pueden preguntar cómo se evaluaron estos caracteres y en qué condiciones de siembra. SEEDTRADE.EU propone incluir esas cuestiones en los ensayos varietales y las consultas a proveedores. Mantener las profundidades validadas localmente mientras nuevos trabajos comprueban el comportamiento del carácter en el sistema de producción previsto.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Contexto",
+              "body": "Un estudio publicado el 4 de noviembre en Theoretical and Applied Genetics analiza una vía de mejora genética para la implantación de la colza (Brassica napus). Los investigadores evaluaron si un hipocótilo más largo, el eje de la plántula situado bajo los cotiledones, facilita la emergencia cuando la semilla se coloca más profunda para alcanzar humedad."
+            },
+            {
+              "id": "2",
+              "heading": "Evidencia",
+              "body": "El trabajo combinó el análisis de 255 accesiones en laboratorio con validación en campo a 2 cm, profundidad convencional, y a 5 cm. Los hipocótilos más largos se asociaron con mejor emergencia desde profundidad. Es evidencia experimental sobre un carácter de mejora, no una demostración de que todas las variedades comerciales se beneficien de sembrar más hondo."
+            },
+            {
+              "id": "3",
+              "heading": "Interés práctico",
+              "body": "Los ensayos australianos ofrecen una vía de mejora útil para el sector europeo. Antes de aplicarla a cultivos de invierno se necesitan datos locales sobre variedad, suelo y vigor de la semilla. La emergencia desde profundidad y la supervivencia a las heladas son caracteres distintos; el estudio no demuestra resultados de invernada europeos."
+            },
+            {
+              "id": "4",
+              "heading": "Interpretación editorial y límites",
+              "body": "Obtentores y multiplicadores pueden preguntar cómo se evaluaron estos caracteres y en qué condiciones de siembra. SEEDTRADE.EU propone incluir esas cuestiones en los ensayos varietales y las consultas a proveedores. Mantener las profundidades validadas localmente mientras nuevos trabajos comprueban el comportamiento del carácter en el sistema de producción previsto."
+            }
+          ]
+        },
+        "it": {
+          "headline": "Colza: ipocotili più lunghi favoriscono l’emergenza dalla semina profonda",
+          "summary": "Uno studio pubblicato il 4 novembre su Theoretical and Applied Genetics esamina una via di miglioramento genetico per l’insediamento della colza (Brassica napus).",
+          "why_it_matters": "Costitutori e moltiplicatori possono chiedere come siano stati valutati questi caratteri e in quali letti di semina. SEEDTRADE.EU propone di integrare tali domande nelle prove varietali e nel confronto con i fornitori. Mantenere le profondità validate localmente mentre ulteriori lavori verificano il carattere nel sistema produttivo previsto.",
+          "content": [
+            {
+              "id": "1",
+              "heading": "Contesto",
+              "body": "Uno studio pubblicato il 4 novembre su Theoretical and Applied Genetics esamina una via di miglioramento genetico per l’insediamento della colza (Brassica napus). I ricercatori hanno verificato se un ipocotile più lungo, l’asse della plantula sotto i cotiledoni, aiuta l’emergenza quando il seme viene deposto più in profondità per raggiungere l’umidità."
+            },
+            {
+              "id": "2",
+              "heading": "Evidenze",
+              "body": "Il lavoro combina analisi di laboratorio su 255 accessioni con verifiche in campo a 2 cm, profondità convenzionale, e a 5 cm. Gli ipocotili più lunghi sono risultati associati a una migliore emergenza dalla profondità. È una prova sperimentale su un carattere di selezione, non la dimostrazione che tutte le varietà commerciali beneficino di semine più profonde."
+            },
+            {
+              "id": "3",
+              "heading": "Rilevanza pratica",
+              "body": "Gli esperimenti australiani offrono una pista di selezione utile ai professionisti europei. Prima di applicarla alle colture invernali occorrono dati locali su varietà, suolo e vigore delle sementi. Emergenza dalla profondità e sopravvivenza al gelo sono caratteri distinti; lo studio non dimostra prestazioni di svernamento europee."
+            },
+            {
+              "id": "4",
+              "heading": "Interpretazione editoriale e limiti",
+              "body": "Costitutori e moltiplicatori possono chiedere come siano stati valutati questi caratteri e in quali letti di semina. SEEDTRADE.EU propone di integrare tali domande nelle prove varietali e nel confronto con i fornitori. Mantenere le profondità validate localmente mentre ulteriori lavori verificano il carattere nel sistema produttivo previsto."
+            }
+          ]
+        }
+      },
+      "headline": "Rapeseed research links longer hypocotyls with better emergence from depth",
+      "summary": "A study published in Theoretical and Applied Genetics on 4 November examines a breeding route to better rapeseed (Brassica napus) establishment.",
+      "why_it_matters": "For breeders and seed producers, the practical next step is to ask how establishment traits were evaluated and under which seedbed conditions. SEEDTRADE.EU’s interpretation is to use those questions in variety trials and supplier discussions. Keep locally validated drilling guidance while further work tests how the trait performs in the intended production system.",
+      "content": [
+        {
+          "id": "1",
+          "heading": "Context",
+          "body": "A study published in Theoretical and Applied Genetics on 4 November examines a breeding route to better rapeseed (Brassica napus) establishment. Researchers tested whether a longer hypocotyl, the seedling axis below the cotyledons, helps plants emerge when seed is placed deeper to reach moisture.",
+          "claim_ids": [
+            "1"
+          ]
+        },
+        {
+          "id": "2",
+          "heading": "Evidence",
+          "body": "The work combined laboratory screening of 255 accessions with field validation at conventional 2 cm and deeper 5 cm sowing. Longer hypocotyls were associated with improved emergence from depth. This is experimental evidence for a breeding trait, rather than a demonstration that all commercial varieties benefit from deeper sowing.",
+          "claim_ids": [
+            "2"
+          ]
+        },
+        {
+          "id": "3",
+          "heading": "Practical relevance",
+          "body": "The Australian experiments offer a useful breeding lead for European seed professionals. Before applying it to winter crops, growers need local evidence on variety, soil conditions and seed vigour. Emergence from depth and frost survival are separate traits; the study does not establish European overwintering performance.",
+          "claim_ids": [
+            "3"
+          ]
+        },
+        {
+          "id": "4",
+          "heading": "Editorial interpretation and limits",
+          "body": "For breeders and seed producers, the practical next step is to ask how establishment traits were evaluated and under which seedbed conditions. SEEDTRADE.EU’s interpretation is to use those questions in variety trials and supplier discussions. Keep locally validated drilling guidance while further work tests how the trait performs in the intended production system.",
+          "claim_ids": [
+            "4"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "id": "1",
+          "statement": "A study published in Theoretical and Applied Genetics on 4 November examines a breeding route to better rapeseed (Brassica napus) establishment. Researchers tested whether a longer hypocotyl, the seedling axis below the cotyledons, helps plants emerge when seed is placed deeper to reach moisture.",
+          "evidence_class": "SUPPORTED",
+          "source_ids": [
+            "agronomy"
+          ],
+          "scope": "Australia; relevance to European seed professionals",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        },
+        {
+          "id": "2",
+          "statement": "The work combined laboratory screening of 255 accessions with field validation at conventional 2 cm and deeper 5 cm sowing. Longer hypocotyls were associated with improved emergence from depth. This is experimental evidence for a breeding trait, rather than a demonstration that all commercial varieties benefit from deeper sowing.",
+          "evidence_class": "SUPPORTED",
+          "source_ids": [
+            "agronomy"
+          ],
+          "scope": "Australia; relevance to European seed professionals",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        },
+        {
+          "id": "3",
+          "statement": "The Australian experiments offer a useful breeding lead for European seed professionals. Before applying it to winter crops, growers need local evidence on variety, soil conditions and seed vigour. Emergence from depth and frost survival are separate traits; the study does not establish European overwintering performance.",
+          "evidence_class": "SCENARIO",
+          "source_ids": [
+            "agronomy"
+          ],
+          "scope": "Australia; relevance to European seed professionals",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        },
+        {
+          "id": "4",
+          "statement": "For breeders and seed producers, the practical next step is to ask how establishment traits were evaluated and under which seedbed conditions. SEEDTRADE.EU’s interpretation is to use those questions in variety trials and supplier discussions. Keep locally validated drilling guidance while further work tests how the trait performs in the intended production system.",
+          "evidence_class": "SCENARIO",
+          "source_ids": [
+            "agronomy"
+          ],
+          "scope": "Australia; relevance to European seed professionals",
+          "limitations": "Source publication dates are distinct from observation periods. Interpretations do not establish seed stock, price or demand forecasts. Photos are illustrative; no documentary claim."
+        }
+      ],
+      "fingerprint": "71f6f9b52f61ea1fb2817c557ab479277749d5a02fda76d145b49e025d3811c4"
     }
   ],
-  "as_of": "2026-11-17",
+  "as_of": "2026-11-28",
   "editorial_model_version": 2
 }

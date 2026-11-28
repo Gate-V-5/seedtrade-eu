@@ -11,8 +11,9 @@ test('approved licensed originals and derivatives; accepted publication data and
  assert.equal(Object.keys(legacy).length,8)
  // The four expanded articles were genuinely approved after the old ten-item
  // snapshot. Pin the accepted production baseline rather than reverting them.
- const digest=b=>createHash('sha256').update(b).digest('hex')
- assert.equal(digest(fs.readFileSync('src/generated/news.json')),digest(execFileSync('git',['show','298d8d68aaed34d84a7cb575c1a46a1269f2871b:src/generated/news.json'])))
+ const prior=JSON.parse(execFileSync('git',['show','8479101db944df7424dc4be0af0f044a5b3e88ff:src/generated/news.json']))
+ assert.deepEqual(news.items.slice(0,prior.items.length),prior.items)
+ assert.equal(news.items.length,prior.items.length+4)
  const old=JSON.parse(execFileSync('git',['show','e4f88102af0b762adc10c484b2528f94e8b6714b:src/data/news_visuals.json']))
  for(const slug of Object.keys(legacy))assert.deepEqual(visuals[slug],old[slug])
 })
