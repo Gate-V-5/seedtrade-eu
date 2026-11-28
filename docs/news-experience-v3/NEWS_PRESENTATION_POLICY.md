@@ -94,3 +94,16 @@ fallback uses the same exact-match rule. Original article JSON, translations,
 source records and quantitative Market Signal separation remain intact.
 Internal provenance belongs in stored evidence, not reader-facing editorial
 prose. Any additional narrative exception requires its own editorial review.
+
+
+## Owner-authorized homepage refinement — 28 November 2026
+
+Homepage Top News uses the shared NewsCard's homepage presentation: one native
+canonical link wraps photograph, category/publication-date metadata, full headline
+and Read more. Region and coverage-status labels remain in records and details;
+they are omitted from compact homepage cards. Four/two/one-column layout and
+shared subgrid rows align media, metadata, headline starts and actions without
+clipping translated headlines. Archive presentation and article heroes are
+unchanged. Reviewed responsive photo crops are homepage-only; partner and event
+graphics retain their approved framing. Earlier fallback record selection and
+publication gates remain unchanged; the original publication date stays visible.

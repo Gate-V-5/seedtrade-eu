@@ -238,10 +238,15 @@ export function NewsReferences({story}) {
     return <li key={source.id || index}><span className="reference-organization">{source.label || ref.organization || ""}</span>{title && <> · {safeUrl ? <a href={safeUrl} rel="noreferrer">{title}</a> : <span>{title}</span>}</>}{safeUrl && !title && <> · <a href={safeUrl} rel="noreferrer">{safeUrl}</a></>}{ref.publication_date && <> · <time dateTime={ref.publication_date}>{ref.publication_date}</time></>}</li>
   })}</ul></section>
 }
-function EditorialVisual({ item, type, hero = false }) {
+function EditorialVisual({ item, type, hero = false, topNews = false }) {
   const t=useT(),{language}=useLanguage()
   const visual=type === "news" ? newsVisuals[item.slug] : fixedEditorialVisuals[item.slug]
   const [failedSrc,setFailedSrc]=useState(null)
+  if(topNews && type === "news" && visual?.classification === "PUBLIC_SAFE" && visual.kind === "EDITORIAL_PHOTOGRAPH") {
+    const card=newsPresentation.top_news_photographs?.[item.slug],src=card?.src || visual.src
+    if(failedSrc===src) return <div className="news-photo-unavailable" role="img" aria-label={visualText(visual,language,"fallback") || t("Photograph unavailable")}>{visualText(visual,language,"fallback") || t("Photograph unavailable")}</div>
+    return <img className="news-editorial-image" src={src} srcSet={card?.variants?.map(v=>`${v.src} ${v.width}w`).join(', ')} sizes={card?.sizes} width={card?.width || visual.width} height={card?.height || visual.height} loading="lazy" decoding="async" alt={visualText(visual,language,"alt")} onError={()=>setFailedSrc(src)} style={{objectPosition:card?.object_position || visual.object_position || "50% 50%"}} data-visual-kind={visual.kind} data-news-photo-policy={visual.image_policy_version}/>
+  }
   if(visual?.classification === "PUBLIC_SAFE" && visual.src && failedSrc !== visual.src) return <img className={`news-editorial-image ${type === "insight" ? "context-image" : ""}`} src={visual.src} onError={()=>setFailedSrc(visual.src)} width={visual.width || 1000} height={visual.height || 560} loading={hero ? "eager" : "lazy"} decoding="async" alt={visual.alt ? `${visualText(visual,language,"alt")} — ${localizedContentText(item,language,type === "news" ? "headline" : "title")}` : `${t("Editorial illustration")}: ${localizedContentText(item,language,"headline")}`} style={{objectPosition:visual.object_position || "50% 50%",...(hero && type === "news" && Number.isFinite(visual.width) ? {maxWidth:`min(100%, ${visual.width}px)`} : {})}} data-visual-kind={visual.kind} data-news-photo-policy={visual.image_policy_version}/>
   if(type === "news") return <div className="news-photo-unavailable" role="img" aria-label={visualText(visual,language,"fallback") || t("Photograph unavailable")}>{visualText(visual,language,"fallback") || t("Photograph unavailable")}</div>
   return <div className={`editorial-visual ${visualKind(item.slug)}`} role="img" aria-label={t("{category} editorial visual",{category:t(item.category)})}><span><I18n text={item.category}/></span><b>{t(geographyLabel(item))}</b><i aria-hidden="true"/></div>
@@ -287,13 +292,22 @@ function useNewsDate() {
 function DailyNewsHighlights() {
   const asOf=useNewsDate(),t=useT(),{language}=useLanguage()
   const highlights=selectHomepageNews(publicNews,asOf,newsSources)
-  return <><nav className="news-stream-links" aria-label={t("News streams")}>{NEWS_STREAMS.map(stream=><a key={stream} href={languageHref(`/news?stream=${encodeURIComponent(stream)}`,language)}><I18n text={stream}/></a>)}</nav>{highlights.length===0&&<p className="news-empty" role="status">{t("No recently published, reviewed update is available. Browse earlier coverage below.")} <a href={languageHref('/news#news-archive',language)}>{t("Browse earlier coverage")}</a></p>}{highlights.length>0 && <div className="news-list">{highlights.map(({stream,item,archived})=><NewsCard compact key={stream} story={item} archived={archived} asOf={asOf}/>)}</div>}</>
+  return <><nav className="news-stream-links" aria-label={t("News streams")}>{NEWS_STREAMS.map(stream=><a key={stream} href={languageHref(`/news?stream=${encodeURIComponent(stream)}`,language)}><I18n text={stream}/></a>)}</nav>{highlights.length===0&&<p className="news-empty" role="status">{t("No recently published, reviewed update is available. Browse earlier coverage below.")} <a href={languageHref('/news#news-archive',language)}>{t("Browse earlier coverage")}</a></p>}{highlights.length>0 && <div className="news-list">{highlights.map(({stream,item,archived})=><NewsCard homepage compact key={stream} story={item} archived={archived} asOf={asOf}/>)}</div>}</>
 }
 function NewsGeography({story}) {const {language}=useLanguage(),t=useT(),codes=story.countries||story.geography?.countries||[];const names=new Intl.DisplayNames([language.toLowerCase()],{type:'region'});return <span className="geography">{codes.length?codes.map(code=>code==='EU'?t('Europe'):names.of(code)).join(', '):t('Europe')}</span>}
-function NewsCard({ story, compact = false, expanded=false, archived=false, asOf=newsDate() }) {
+function NewsCard({ story, compact = false, expanded=false, archived=false, homepage=false, asOf=newsDate() }) {
   const t=useT(),{language}=useLanguage(),event=newsEvent(story)
   const articleHref=languageHref(`/news/${story.slug}`,language)
   const date=new Intl.DateTimeFormat({EN:'en-GB',DE:'de-DE',FR:'fr-FR',ES:'es-ES',IT:'it-IT'}[language],{day:"numeric",month:"short",year:"numeric"}).format(new Date(story.publication_date+"T12:00:00Z"))
+  if(homepage) {
+    const titleId=`top-news-title-${story.slug}`
+    return <article className="news-card compact top-news-card"><a className="top-news-card-link" href={articleHref} aria-labelledby={titleId}>
+      <div className="top-news-media"><EditorialVisual item={story} type="news" topNews/></div>
+      <div className="top-news-meta"><span className="category"><I18n text={newsStream(story) || story.category}/></span><time dateTime={story.publication_date}>{date}</time></div>
+      <h3 id={titleId}>{story.format==="SHORT_NEWS_BRIEF"?localizedContentText(story,language,"headline"):<BotanicalText>{localizedContentText(story,language,"headline")}</BotanicalText>}</h3>
+      <span className="top-news-action"><T>Read more →</T></span>
+    </a></article>
+  }
   return <article className={`news-card ${compact ? "compact" : ""}`}>
     <a className="news-image-link" href={articleHref} aria-label={t("Read {title}",{title:localizedContentText(story,language,"headline")})}><EditorialVisual item={story} type="news"/></a>
     <div className="news-card-body">

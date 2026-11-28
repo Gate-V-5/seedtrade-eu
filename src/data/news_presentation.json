@@ -153,5 +153,207 @@
     "eu-events-euroseeds-valencia-october-2026": "Palacio de Congresos de València.jpg",
     "europe-september-2026-climate-retrospective": "Roundbales.jpg",
     "autumn-2026-agronomy-evidence-review": "Winter wheat plants at ground level - geograph.org.uk - 2648279.jpg"
+  },
+  "top_news_photographs": {
+    "europe-winter-crops-moisture-hardening-november-2026": {
+      "src": "/editorial/top-news/europe-winter-crops-moisture-hardening-november-2026-1280.2d1cbf87e0d2.webp",
+      "width": 1280,
+      "height": 720,
+      "variants": [
+        {
+          "src": "/editorial/top-news/europe-winter-crops-moisture-hardening-november-2026-400.ecab58b91907.webp",
+          "width": 400,
+          "height": 225,
+          "bytes": 26002,
+          "sha256": "ecab58b919077a0bc7ecf72475cfd0c2add77b475ec817d21c8bf0694bacf4d1"
+        },
+        {
+          "src": "/editorial/top-news/europe-winter-crops-moisture-hardening-november-2026-800.d06ff2498c61.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 105978,
+          "sha256": "d06ff2498c61d8c3d82383a7d15976061d932ee1e2b3478629a14c00050a615c"
+        },
+        {
+          "src": "/editorial/top-news/europe-winter-crops-moisture-hardening-november-2026-1280.2d1cbf87e0d2.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 278876,
+          "sha256": "2d1cbf87e0d202a98137e2b48d513bdb0336dbda22196adcaceedd1973f2aaa2"
+        }
+      ],
+      "sizes": "(max-width:620px) calc(100vw - 30px), (max-width:1120px) calc((100vw - 80px)/2), 280px",
+      "object_position": "50% 50%",
+      "source_focal_point": {
+        "x": 0.5,
+        "y": 0.68
+      },
+      "crop": {
+        "x": 0,
+        "y": 426,
+        "width": 2272,
+        "height": 1278,
+        "sourceWidth": 2272,
+        "sourceHeight": 1704
+      },
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Winter_wheat.jpg",
+      "original_local_path": "assets/licensed-news-originals/nov28-weather.jpg",
+      "original_sha256": "64f59cde0bd2ff0d164a161c4677bc58dfe157c34302015d671628f1e0e8848f",
+      "licence": "Public domain (author dedication)",
+      "licence_url": "https://commons.wikimedia.org/wiki/File:Winter_wheat.jpg#file",
+      "creator": "Канопус Киля",
+      "changes": "Cropped from the unchanged approved original to a reviewed 16:9 composition; resized to responsive WebP derivatives. Natural colour and exposure preserved. No synthetic content or framing.",
+      "reviewed_at": "2026-11-28"
+    },
+    "rapeseed-long-hypocotyl-deep-sowing-research-2026": {
+      "src": "/editorial/top-news/rapeseed-long-hypocotyl-deep-sowing-research-2026-1280.dc94b2f04ae0.webp",
+      "width": 1280,
+      "height": 720,
+      "variants": [
+        {
+          "src": "/editorial/top-news/rapeseed-long-hypocotyl-deep-sowing-research-2026-400.30237a7a93b6.webp",
+          "width": 400,
+          "height": 225,
+          "bytes": 43362,
+          "sha256": "30237a7a93b603791d96f3d283f9645ff6278a24cfeb718d95a2434642acb138"
+        },
+        {
+          "src": "/editorial/top-news/rapeseed-long-hypocotyl-deep-sowing-research-2026-800.8891fc848bef.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 136062,
+          "sha256": "8891fc848befbd72f92fccf764b00cf17d16586d2e5b3ed3ba8679256ee50b2c"
+        },
+        {
+          "src": "/editorial/top-news/rapeseed-long-hypocotyl-deep-sowing-research-2026-1280.dc94b2f04ae0.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 284912,
+          "sha256": "dc94b2f04ae05f69a55b970ff847237e99b29ffd7353a84c9dfd2a8b162ab0a5"
+        }
+      ],
+      "sizes": "(max-width:620px) calc(100vw - 30px), (max-width:1120px) calc((100vw - 80px)/2), 280px",
+      "object_position": "50% 50%",
+      "source_focal_point": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "crop": {
+        "x": 0,
+        "y": 134.5875000000001,
+        "width": 1610,
+        "height": 905.625,
+        "sourceWidth": 1610,
+        "sourceHeight": 1068
+      },
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Brassica_napus_young_plant,_koolzaad_jonge_plant.jpg",
+      "original_local_path": "assets/licensed-news-originals/nov28-agronomy.jpg",
+      "original_sha256": "afda8f2e935705d26658dc9b5d0fa39d72d32619fe798712a0725c260259c178",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creator": "Rasbak",
+      "changes": "Cropped from the unchanged approved original to a reviewed 16:9 composition; resized to responsive WebP derivatives. Natural colour and exposure preserved. No synthetic content or framing.",
+      "reviewed_at": "2026-11-28"
+    },
+    "eu-cereal-oilseed-november-2026-balance-sheets": {
+      "src": "/editorial/top-news/eu-cereal-oilseed-november-2026-balance-sheets-1280.b4272b050612.webp",
+      "width": 1280,
+      "height": 720,
+      "variants": [
+        {
+          "src": "/editorial/top-news/eu-cereal-oilseed-november-2026-balance-sheets-400.28716893058f.webp",
+          "width": 400,
+          "height": 225,
+          "bytes": 28202,
+          "sha256": "28716893058fd9c7fb1a1b0949183ffdb3903024d6f1d42e26dc5a1adca34b4d"
+        },
+        {
+          "src": "/editorial/top-news/eu-cereal-oilseed-november-2026-balance-sheets-800.fc332b3a52d4.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 112902,
+          "sha256": "fc332b3a52d4354fb53fc1b02392a5185545d673215d1cdefc90be6ee8ea8202"
+        },
+        {
+          "src": "/editorial/top-news/eu-cereal-oilseed-november-2026-balance-sheets-1280.b4272b050612.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 296544,
+          "sha256": "b4272b05061267610f24fc9fc2102c4bde1338c3a52f3bd75a4febbadb5b0372"
+        }
+      ],
+      "sizes": "(max-width:620px) calc(100vw - 30px), (max-width:1120px) calc((100vw - 80px)/2), 280px",
+      "object_position": "50% 50%",
+      "source_focal_point": {
+        "x": 0.5,
+        "y": 0.45
+      },
+      "crop": {
+        "x": 0,
+        "y": 229.5,
+        "width": 4080,
+        "height": 2295,
+        "sourceWidth": 4080,
+        "sourceHeight": 3060
+      },
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Grain_storage_silos_near_Droschka,_Thuringia.jpg",
+      "original_local_path": "assets/licensed-news-originals/nov28-trade.jpg",
+      "original_sha256": "dbf6033187ebc62b4915403e9bea87dce4ec3f3ecae06d3116de85d66bf0abd8",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creator": "Steffen Mokosch",
+      "changes": "Cropped from the unchanged approved original to a reviewed 16:9 composition; resized to responsive WebP derivatives. Natural colour and exposure preserved. No synthetic content or framing.",
+      "reviewed_at": "2026-11-28"
+    },
+    "december-2026-ista-seed-health-priming-webinars": {
+      "src": "/editorial/top-news/december-2026-ista-seed-health-priming-webinars-1280.7d2a8565a6ac.webp",
+      "width": 1280,
+      "height": 720,
+      "variants": [
+        {
+          "src": "/editorial/top-news/december-2026-ista-seed-health-priming-webinars-400.484b2e599206.webp",
+          "width": 400,
+          "height": 225,
+          "bytes": 20718,
+          "sha256": "484b2e5992069b56e38b304d23c6baf28ee03da4938abe76714522d794e18b8a"
+        },
+        {
+          "src": "/editorial/top-news/december-2026-ista-seed-health-priming-webinars-800.aa0e66171e64.webp",
+          "width": 800,
+          "height": 450,
+          "bytes": 69382,
+          "sha256": "aa0e66171e64e529ad41cf5f81096236e5ed30592b84659df358ddece91315f5"
+        },
+        {
+          "src": "/editorial/top-news/december-2026-ista-seed-health-priming-webinars-1280.7d2a8565a6ac.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 163670,
+          "sha256": "7d2a8565a6ac8ab381788abfd50cf473b77d709b1bd63052ca8a3fd7b53b4f3b"
+        }
+      ],
+      "sizes": "(max-width:620px) calc(100vw - 30px), (max-width:1120px) calc((100vw - 80px)/2), 280px",
+      "object_position": "50% 50%",
+      "source_focal_point": {
+        "x": 0.5,
+        "y": 0.42
+      },
+      "crop": {
+        "x": 0,
+        "y": 76.67999999999995,
+        "width": 2272,
+        "height": 1278,
+        "sourceWidth": 2272,
+        "sourceHeight": 1704
+      },
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Kiemtafel_(germination_table).jpg",
+      "original_local_path": "assets/licensed-news-originals/nov28-events.jpg",
+      "original_sha256": "cc281c19ada1bcf06b7ab0b9fc0ee55e834413f806607eec528623ca42098d4c",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creator": "Rasbak",
+      "changes": "Cropped from the unchanged approved original to a reviewed 16:9 composition; resized to responsive WebP derivatives. Natural colour and exposure preserved. No synthetic content or framing.",
+      "reviewed_at": "2026-11-28"
+    }
   }
 }

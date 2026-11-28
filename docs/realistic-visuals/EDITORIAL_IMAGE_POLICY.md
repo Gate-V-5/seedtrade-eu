@@ -76,3 +76,25 @@ ShareAlike and real-photo requirements remain unchanged. V3 is the canonical pre
 ## Group-specific visual policy
 
 [Visual Asset Policy V1](../visual-policy/VISUAL_ASSET_POLICY.md) governs the four protected visual groups. News photography requirements apply to News;they do not authorize replacing owner-protected GATE category/Evidence artwork or partner assets.
+
+
+## Top News photographic composition — 28 November 2026
+
+The existing Photography Standard V1 additionally requires clear, sharp,
+subject-relevant composition with sufficient original resolution, natural colour
+and exposure, and a useful full-width 16:9 crop. Review the focal subject at
+desktop, tablet and mobile card sizes; preserve botanically important plant
+features. Do not bake grey gutters, letterboxing or decorative frames into card
+derivatives. Never invent detail, upscale a small original or distort proportions.
+
+The existing news presentation registry may hold reviewed responsive card
+derivatives and source focal/crop coordinates under top_news_photographs.
+Original photographs, original hashes, source/licence evidence and article hero
+images remain unchanged. All derivatives inherit the exact original commercial
+reuse, attribution and ShareAlike terms. The article's existing Photo credits
+disclosure continues to identify the original and state that it was adapted.
+The shared homepage component uses full-width cover framing and the reviewed
+focal position, with a 16:9 cover fallback for future photographs. Existing
+V1 editorial review and licensing checks apply; no extra approval procedure is
+introduced. This applies only to Top News photographs. Preserve contain framing
+for official event artwork, logos, partner branding and protected GATE imagery.
