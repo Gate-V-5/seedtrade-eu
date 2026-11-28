@@ -12,6 +12,7 @@ import NewsPage from './NewsPage.jsx'
 import {newsStream,newsEvent,newsDate,eventStatusLabel} from './news.mjs'
 import B2bLanguageNotice from './b2b/B2bLanguageNotice.jsx'
 import B2bNavigation from './b2b/B2bNavigation.jsx'
+import HeroMemberLink from './HeroMemberLink.jsx'
 import LegalPage from './legal/LegalPage.jsx'
 import {listingTitle} from './listingMetadata.mjs'
 import {carouselCanAdvance} from './presentationAccessibility.mjs'
@@ -488,15 +489,15 @@ function HeroCoverageMetrics() {
   const value=(n,format=number)=>n==null?t('Data unavailable'):format.format(n)
   const metrics=[
     ['seed species',value(summary.species),'Identified seed species; analytical coverage varies by species.'],
-    ['EU seed trade value',value(summary.tradeValue,money),'EU internal dispatches plus extra-EU imports and exports; same completed reporting month. Mirror internal imports are excluded.'],
+    ['EU seed trade value · internal + external',value(summary.tradeValue,money),'EU internal dispatches plus extra-EU imports and exports; same completed reporting month. Mirror internal imports are excluded.'],
     ['EU internal seed trade volume',summary.internalVolume==null?t('Data unavailable'):`${volume.format(summary.internalVolume)} t`,'Exporter-reported intra-EU dispatches, in tonnes; same reporting month as Trade Pulse.'],
     ['Active Marketplace offers',value(summary.offers),'Only genuine, seller-authorized, active, non-expired public offers are counted. Unverified and demonstration listings are excluded.'],
     ['Countries covered',value(summary.countries),'EU reporting countries with eligible seed-trade observations in the same completed month; not all trading partners.'],
     ['weather regions',value(summary.weatherRegions),'Supported weather regions; this is configuration coverage, not a count of current weather observations.'],
   ]
-  return <div className="hero-coverage" aria-label={t("SeedTrade platform coverage")}>
+  return <div className="hero-statistics"><p className="hero-trade-period"><I18n text="Trade reporting month: {period}" values={{period:new Intl.DateTimeFormat(locale,{month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(summary.period+"-01T12:00:00Z"))}}/></p><div className="hero-coverage" aria-label={t("SeedTrade platform coverage")}>
     {metrics.map(([label,display,description],index)=><div key={label} title={`${t(description)}${index===1||index===2||index===4?` ${summary.period}`:''}`} aria-describedby={`stage1-metric-${index}`}><strong>{display}</strong><span>{t(label)}</span><p id={`stage1-metric-${index}`} className="stage1-visually-hidden">{t(description)}</p></div>)}
-  </div>
+  </div></div>
 }
 
 function Home() {
@@ -509,18 +510,19 @@ function Home() {
         <div className="hero-copy">
           <p className="eyebrow"><T>European seed market intelligence</T></p>
           <h1><T>European seed market intelligence</T> <span><T>for better decisions.</T></span></h1>
-          <p className="hero-body"><T>Trade data, supply evidence, representative prices, weather exposure and verified B2B opportunities in one professional platform.</T></p>
-          <div className="hero-actions"><a className="btn primary" href="/market"><T>Explore market</T></a><a className="btn secondary" href="/buying-requests"><T>Buying requests</T></a></div>
+          <p className="hero-body"><T>Access European seed market intelligence, trade statistics, price indicators and agronomic insights. Connect with professional seed buyers and suppliers across Europe.</T></p>
+          <div className="hero-actions"><a className="btn primary" href={languageHref("/market",language)}><T>Explore Market</T></a><a className="btn secondary" href={languageHref("/buying-requests",language)}><T>Explore Marketplace</T></a></div>
+          <HeroMemberLink/>
         </div>
         <HeroCoverageMetrics/>
       </div>
       <SignalPanel/>
     </section>
-    <main>
+    <main className="homepage-content">
       <section className="top-news"><div className="section-head"><div><p className="eyebrow"><T>Top News</T></p><h2><T>What is changing now</T></h2></div><a href={languageHref('/news',language)}><T>Browse News</T><span aria-hidden="true"> →</span></a></div><DailyNewsHighlights/></section>
       <IntelligenceOverview/><PeriodNote/>
       <section className="market-snapshot" {...marketCarousel.handlers}><div className="section-head"><div><p className="eyebrow"><T>Current market numbers</T></p><h2><T>European Seed Market Snapshot</T></h2></div><a href="/market"><T>All categories →</T></a></div><SnapshotCardTrain cards={catalogueSnapshot} shown={circularSlice(catalogueSnapshot,marketCarousel.position,marketCarousel.visible)}/><div className="carousel-controls"><button className="carousel-pause" type="button" aria-pressed={marketCarousel.manualPaused} onClick={marketCarousel.togglePause}>{t(marketCarousel.manualPaused?"Resume rotation":"Pause rotation")}</button><button type="button" onClick={()=>marketCarousel.move(-1)} aria-label={t("Previous market category")}>←</button><button type="button" onClick={()=>marketCarousel.move(1)} aria-label={t("Next market category")}>→</button></div><p className="rotation-note"><T>Cards advance one position approximately every 2–3 seconds. This is display rotation only.</T></p></section>
-      <HomepageEventStrip/><section id="research-insights" className="insights-teaser"><div className="section-head"><div><p className="eyebrow"><T>Research & Partner Insights / Events</T></p><h2><T>Context beyond the numbers</T></h2></div><a href="/insights"><T>View all →</T></a></div><div className="article-grid visual-insights">{featuredInsights(insights).map(a => <ArticleCard key={a.slug} article={a} homepage/>)}</div><div className="insights-cooperation"><a href="mailto:info@seedtrade.eu"><T>Discuss a Partner Insight</T> <span aria-hidden="true">→</span></a></div></section>
+      <HomepageEventStrip/><section id="research-insights" className="insights-teaser"><div className="section-head"><div><p className="eyebrow"><T>Research · Industry · Events</T></p><h2><T>Industry Insights & Events</T></h2></div><a href="/insights"><T>View all →</T></a></div><div className="article-grid visual-insights">{featuredInsights(insights).map(a => <ArticleCard key={a.slug} article={a} homepage/>)}</div><div className="insights-cooperation"><a href="mailto:info@seedtrade.eu"><T>Discuss a Partner Insight</T> <span aria-hidden="true">→</span></a></div></section>
       <ActiveBuyingRequests/><NetworkInterest/>
     </main>
   </>
