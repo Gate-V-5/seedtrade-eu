@@ -1834,7 +1834,7 @@ footer{display:grid;grid-template-columns:minmax(220px,1.6fr) repeat(3,minmax(13
 .dashboard-hero .hero-coverage{padding-top:6px}
 .dashboard-hero .hero-coverage>div{padding:10px 8px 6px 0;gap:4px}
 .dashboard-hero .hero-coverage strong{font-size:clamp(20px,1.55vw,24px);line-height:1.2;font-variant-numeric:tabular-nums}
-.dashboard-hero .hero-coverage span{margin:0;font-size:13px;line-height:1.4;font-weight:500;letter-spacing:0;text-transform:none;color:#40564d;hyphens:auto;overflow-wrap:break-word}
+.dashboard-hero .hero-coverage span{margin:0;font-size:13px;line-height:1.4;font-weight:500;letter-spacing:0;text-transform:none;color:#40564d;hyphens:none;word-break:normal;overflow-wrap:normal}
 .homepage-content #research-insights .insight-card-link{padding-top:0;margin-top:0}
 .dashboard-hero .signal-panel{gap:8px;padding:16px}
 .dashboard-hero .signal-panel>small{font-size:12px;line-height:1.45;color:#cbd8e1}
