@@ -33,5 +33,6 @@ test('fallback never grants approval, changes dates or exposes future/private su
 test('approved Insights publications, images, selection, analytics and unrelated production functions remain byte-identical',()=>{
  const files=execFileSync('git',['ls-tree','-r','--name-only',base],{encoding:'utf8'}).trim().split('\n')
  for(const path of files.filter(p=>/^(public\/editorial\/stage5\/|docs\/stage5-insights-v1\/)/.test(p)||/^src\/(EventsCalendar\.|partnerInsights\.mjs|eventsCalendar\.mjs|data\/(events_calendar|partner_audience|partner_visuals)\.json|generated\/insights\.json|i18n\/eventsMessages\.js)/.test(p)))assert.deepEqual(fs.readFileSync(path),execFileSync('git',['show',base+':'+path]),path)
- for(const path of ['src/generated/kaina_prices_public.json','src/generated/price_evidence_public.json','src/generated/trade_pulse_public.json','server/b2b/legal/registry.json','server/index.mjs','src/legal/analyticsPolicy.mjs'])assert.deepEqual(fs.readFileSync(path),execFileSync('git',['show',base+':'+path]),path)
+ // The owner-authorized GA4 release supersedes the historical analytics-off module only.
+ for(const path of ['src/generated/kaina_prices_public.json','src/generated/price_evidence_public.json','src/generated/trade_pulse_public.json','server/b2b/legal/registry.json','server/index.mjs'])assert.deepEqual(fs.readFileSync(path),execFileSync('git',['show',base+':'+path]),path)
 })

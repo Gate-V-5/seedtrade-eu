@@ -1,109 +1,65 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
-import path from 'node:path'
-import {createHash} from 'node:crypto'
-import {pathToFileURL} from 'node:url'
-import React,{act} from 'react'
-import {renderToString} from 'react-dom/server'
-import {JSDOM,ResourceLoader} from 'jsdom'
-import {build} from 'vite'
-
-const output=path.resolve('tmp/analytics-off-checks')
-fs.mkdirSync(output,{recursive:true})
-const nodeEnvironment=process.env.NODE_ENV
-await build({logLevel:'error',build:{ssr:path.resolve('tests/fixtures/analyticsOffEntry.jsx'),outDir:output,emptyOutDir:false,copyPublicDir:false,
-  rollupOptions:{external:['react','react/jsx-runtime','react/jsx-dev-runtime'],output:{entryFileNames:'analytics-off.mjs'}}}})
-if(nodeEnvironment===undefined)delete process.env.NODE_ENV;else process.env.NODE_ENV=nodeEnvironment
-const {AppV2,routeMeta,translate,NON_ESSENTIAL_ANALYTICS_ENABLED,loadGTM,track}=await import(pathToFileURL(path.join(output,'analytics-off.mjs')).href)
-const observations=[]
-
-async function browser({route='/market?q=red+clover',consent=null,blockedStorage=false,language='EN'},work){
-  const requests=[],tags=[],analyticsStorage=[],events=[]
-  class NoNetwork extends ResourceLoader{fetch(url){requests.push(String(url));return null}}
-  const dom=new JSDOM('<!doctype html><html><head></head><body><div id="app"></div></body></html>',{url:'http://127.0.0.1:4175'+route,resources:new NoNetwork(),pretendToBeVisual:true})
-  if(consent!==null)dom.window.localStorage.setItem('seedtrade_analytics_consent',consent)
-  const storage=dom.window.Storage.prototype,read=storage.getItem,write=storage.setItem
-  storage.getItem=function(key){if(key==='seedtrade_analytics_consent')analyticsStorage.push(['read',key]);if(blockedStorage)throw new Error('Storage unavailable');return read.call(this,key)}
-  storage.setItem=function(key,value){if(key==='seedtrade_analytics_consent')analyticsStorage.push(['write',key]);if(blockedStorage)throw new Error('Storage unavailable');return write.call(this,key,value)}
-  dom.window.dataLayer=[];dom.window.dataLayer.push=(...items)=>events.push(...items)
-  dom.window.navigator.sendBeacon=url=>{requests.push(String(url));return false}
-  dom.window.XMLHttpRequest.prototype.open=function(method,url){requests.push(String(url))}
-  dom.window.XMLHttpRequest.prototype.send=function(){}
-  dom.window.WebSocket=class{constructor(url){requests.push(String(url))}}
-  const append=dom.window.Node.prototype.appendChild
-  dom.window.Node.prototype.appendChild=function(node){if(['SCRIPT','IFRAME'].includes(node.tagName))tags.push(node.outerHTML);return append.call(this,node)}
-  const previous=Object.fromEntries(['window','document','fetch','IS_REACT_ACT_ENVIRONMENT'].map(key=>[key,globalThis[key]]))
-  const noFetch=async url=>{requests.push(String(url));throw Error('No network allowed')}
-  Object.assign(globalThis,{window:dom.window,document:dom.window.document,fetch:noFetch,IS_REACT_ACT_ENVIRONMENT:true})
-  dom.window.fetch=noFetch
-  const app=React.createElement(React.StrictMode,null,React.createElement(AppV2,{initialLanguage:language}))
-  let mounted;const errors=[]
-  try{
-    document.getElementById('app').innerHTML=renderToString(app)
-    const {hydrateRoot}=await import('react-dom/client')
-    await act(async()=>{mounted=hydrateRoot(document.getElementById('app'),app,{onRecoverableError:e=>errors.push(e.message)})})
-    await act(async()=>{await new Promise(resolve=>setTimeout(resolve,10))})
-    await work(dom)
-    assert.equal(document.querySelector('.consent'),null)
-    assert.equal(document.querySelector('#seedtrade-gtm'),null)
-    assert.deepEqual(tags,[]);assert.deepEqual(events,[]);assert.deepEqual(analyticsStorage,[])
-    assert.deepEqual(requests,[],'No fetch, beacon, XHR, socket or resource-loader requests')
-    assert.deepEqual(errors,[],'No hydration repair')
-    observations.push({route,language,legacyConsent:consent,blockedStorage,requests:requests.length,injectedTags:tags.length,analyticsStorageAccesses:analyticsStorage.length,dataLayerEvents:events.length,bannerVisible:false})
-  }finally{
-    if(mounted)await act(async()=>mounted.unmount())
-    dom.window.close();Object.assign(globalThis,previous)
-  }
+import {JSDOM} from 'jsdom'
+import {parseConsent,parseSessionRejection,publicAnalyticsPage,CONSENT_DAYS,CONSENT_KEY,REJECTION_COOKIE,GA4_MEASUREMENT_ID} from '../src/legal/analyticsPolicy.mjs'
+import {consentCopy} from '../src/legal/consentCopy.mjs'
+let scenario=0
+async function browser(work,{grant=null,rejection=null,blockedStorage=false}={}){
+ const dom=new JSDOM('<!doctype html><body></body>',{url:'https://seedtrade.eu/market?token=DO_NOT_SEND#private'}),saved=Object.fromEntries(['window','document','location'].map(k=>[k,globalThis[k]]));
+ Object.assign(globalThis,{window:dom.window,document:dom.window.document,location:dom.window.location});dom.window.setInterval=()=>1
+ if(grant)dom.window.localStorage.setItem(CONSENT_KEY,grant)
+ if(rejection)dom.window.document.cookie=REJECTION_COOKIE+'='+encodeURIComponent(rejection)+'; Path=/; Secure; SameSite=Lax'
+ if(blockedStorage)Object.defineProperty(dom.window,'localStorage',{get(){throw Error('Blocked storage')}})
+ const policy=await import('../src/legal/analyticsPolicy.mjs?scenario='+ ++scenario)
+ try{await work(policy,dom)}finally{dom.window.close();for(const [k,v]of Object.entries(saved)){if(v===undefined)delete globalThis[k];else globalThis[k]=v}}
 }
-
-test('the product candidate reuses the reviewed immutable-off policy, with no fallback tracker loader',()=>{
-  assert.equal(NON_ESSENTIAL_ANALYTICS_ENABLED,false)
-  assert.equal(createHash('sha256').update(fs.readFileSync('src/legal/analyticsPolicy.mjs')).digest('hex'),'815af42076095f581d632164eeb36eceaf4f50eb20aef20e4ba7ffeb72d00e7f')
-  const app=fs.readFileSync('src/AppV2.jsx','utf8'),entry=fs.readFileSync('index.html','utf8')
-  assert.match(app,/import \{track,loadGTM\} from '\.\/legal\/analyticsPolicy\.mjs'/)
-  for(const text of [app,entry])assert.doesNotMatch(text,/googletagmanager\.com|google-analytics\.com|GTM-K9SVZHR7|dataLayer|seedtrade_analytics_consent/)
+const grantAt=now=>JSON.stringify({version:1,analytics:'granted',recordedAt:now,expiresAt:now+CONSENT_DAYS*86400000})
+test('only a valid affirmative record can persist analytics consent; legacy/malformed/expired records fail closed',()=>{
+ const now=Date.now();assert.equal(parseConsent(grantAt(now),now).analytics,'granted')
+ for(const raw of [null,'granted','denied','{}',JSON.stringify({version:1,analytics:'denied',recordedAt:now}),grantAt(now+1),grantAt(now-(CONSENT_DAYS+1)*86400000)])assert.equal(parseConsent(raw,now),null)
+ assert.equal(parseSessionRejection(JSON.stringify({version:1,analytics:'denied',recordedAt:now}),now).analytics,'denied');assert.equal(parseSessionRejection(grantAt(now),now),null)
 })
-
-test('fresh, denied, granted, malformed and unavailable legacy storage cannot activate analytics or display an opt-in',async()=>{
-  for(const consent of [null,'denied','granted','unknown-value'])await browser({consent},async()=>{
-    assert.equal(loadGTM(),false);assert.equal(track('test',{page_path:'/market'}),false)
-    assert.equal(document.querySelectorAll('.catalogue-seed-card').length,1)
-    assert.equal(document.querySelector('.catalogue-seed-card').dataset.entityId,'red-clover')
-    assert.match(document.querySelector('.catalogue-production-link').getAttribute('href'),/entity=red-clover&/)
-    assert.equal(document.querySelectorAll('.catalogue-category-tile').length,6)
-  })
-  await browser({consent:'granted',blockedStorage:true},async()=>{assert.equal(loadGTM(),false);assert.equal(track('test'),false)})
+test('eligible public descriptors omit all search/fragment/form information and reduce referrers to origin',()=>{
+ const p=publicAnalyticsPage('/market','DE',true,'https://person:secret@example.org/path?email=private#token')
+ assert.deepEqual(p,{page_location:'https://seedtrade.eu/market',page_title:'Market Intelligence | SEEDTRADE.EU',page_referrer:'https://example.org/',language:'de'})
+ for(const path of ['/b2b/admin','/b2b/account','/b2b/verify-email','/b2b/reset-password','/admin','/market?token=secret','/news/alice@example.org','/unknown'])assert.equal(publicAnalyticsPage(path,'en',true),null)
+ assert(publicAnalyticsPage('/b2b/register','en',true));assert.equal(publicAnalyticsPage('/market','en',false),null)
 })
-
-test('legacy storage and consent-change events plus ordinary catalogue interaction cannot re-enable tracking',async()=>{
-  await browser({consent:'granted'},async dom=>{
-    await act(async()=>{
-      window.dispatchEvent(new dom.window.StorageEvent('storage',{key:'seedtrade_analytics_consent',newValue:'granted'}))
-      window.dispatchEvent(new dom.window.CustomEvent('consentchange',{detail:{analytics:'granted'}}))
-      document.querySelector('.catalogue-clear-search').click()
-    })
-    assert.equal(document.querySelector('#catalogue-search').value,'')
-    assert.equal(document.querySelectorAll('.catalogue-category-tile').length,6)
-    assert.equal(loadGTM(),false);assert.equal(track('manual_legacy_attempt'),false)
-  })
+test('new visitors and untrusted historical consent cannot create a tag or frame',async()=>{
+ for(const raw of [null,'granted','unknown',JSON.stringify({analytics:'granted'})])await browser(p=>{p.initializeConsent();p.setAnalyticsPage('/market','EN',true);assert.equal(p.getConsent(),null);assert.equal(document.querySelector('iframe'),null);assert.equal(p.track('page_view'),false)}, {grant:raw})
 })
-
-test('the privacy notice describes disabled analytics in all five existing languages without changing SEO identity',async()=>{
-  const key='Personal data is processed only for stated platform purposes and subject to applicable data-protection rights. Non-essential analytics is disabled. REQUIRES_QUALIFIED_LEGAL_REVIEW.'
-  for(const language of ['EN','DE','FR','ES','IT'])await browser({route:'/privacy',consent:'granted',language},async()=>{
-    assert.equal(document.querySelector('main .lead').textContent,translate(language,key))
-    assert.equal(document.title,routeMeta('/privacy').title)
-    assert.equal(document.querySelector('link[rel=canonical]').href,'https://seedtrade.eu/privacy')
-    assert.equal(document.querySelector('meta[name=robots]').content,'index,follow')
-  })
+test('rejection is a session cookie, dismissible state and never a persistent grant',async()=>{
+ await browser((p,dom)=>{p.setAnalyticsPage('/market','EN',true);p.saveConsent('denied');assert.equal(p.getConsent().analytics,'denied');assert.equal(window.localStorage.getItem(CONSENT_KEY),null);assert.equal(document.querySelector('iframe'),null);const cookie=dom.cookieJar.getCookiesSync('https://seedtrade.eu/').find(c=>c.key===REJECTION_COOKIE);assert(cookie);assert.equal(cookie.expiryTime(),Infinity)})
 })
-
-test('the global disabled policy covers production evidence, news and home page views with legacy opt-in',async()=>{
-  for(const route of ['/production-intelligence?entity=red-clover&country=LT&metric=CERTIFIED_SEED_AREA&year=2025','/news','/'])await browser({route,consent:'granted'},async()=>{
-    assert.ok(document.querySelector('main'))
-    assert.ok(document.querySelector('footer'))
-  })
+test('session rejection survives a document reload, while a new session without that cookie prompts again',async()=>{
+ const rejection=JSON.stringify({version:1,analytics:'denied',recordedAt:Date.now()});await browser(p=>{p.initializeConsent();assert.equal(p.getConsent().analytics,'denied');assert.equal(p.loadGTM(),false)},{rejection});await browser(p=>{p.initializeConsent();assert.equal(p.getConsent(),null)})
 })
-
-test.after(()=>fs.writeFileSync(path.join(output,'runtime-observations.json'),JSON.stringify({method:'Instrumented local JSDOM SSR/hydration; no live browser or external requests',observations},null,2)+'\n'))
+test('affirmative consent persists, creates only one runtime, and keeps standard GA identifiers on later page initialization',async()=>{
+ await browser(p=>{p.setAnalyticsPage('/market','EN',true);p.saveConsent('granted');assert.equal(JSON.parse(window.localStorage.getItem(CONSENT_KEY)).analytics,'granted');p.loadGTM();p.setAnalyticsPage('/market','DE',true);assert.equal(document.querySelectorAll('#seedtrade-analytics-runtime').length,1);assert.equal(document.querySelectorAll('script[src*="google"]').length,0);assert.equal(document.querySelector('iframe').referrerPolicy,'no-referrer')})
+ await browser(p=>{document.cookie='_ga=GA1.1.test; Path=/; Secure';p.initializeConsent();assert(document.cookie.includes('_ga='));p.setAnalyticsPage('/market','EN',true);assert.equal(document.querySelectorAll('iframe').length,1);assert(document.cookie.includes('_ga='))},{grant:grantAt(Date.now())})
+})
+test('withdrawal removes the persistent grant and analytics cookies, preserves essential cookies and records a session denial',async()=>{
+ await browser(p=>{p.setAnalyticsPage('/market','EN',true);p.saveConsent('granted');document.cookie='_ga=test; Path=/; Domain=.seedtrade.eu; Secure';document.cookie='_ga_TFLL2QHGMJ=test; Path=/; Secure';document.cookie='necessary_session=keep; Path=/; Secure';let notified;p.subscribeConsent(v=>{notified=v});p.saveConsent('denied');assert.equal(notified.analytics,'denied');assert.equal(window.localStorage.getItem(CONSENT_KEY),null);assert.equal(document.querySelector('iframe'),null);assert(!document.cookie.includes('_ga'));assert(document.cookie.includes('necessary_session=keep'));assert(document.cookie.includes(REJECTION_COOKIE+'='))})
+})
+test('private routes cannot run analytics even with an affirmative preference',async()=>{
+ for(const path of ['/b2b/account','/b2b/admin','/b2b/verify-email','/b2b/reset-password'])await browser(p=>{p.setAnalyticsPage(path,'EN',true);assert.equal(document.querySelector('iframe'),null);assert.equal(p.getConsent().analytics,'granted')},{grant:grantAt(Date.now())})
+})
+test('unavailable storage stays denied until an explicit action and never prevents rejection',async()=>{
+ await browser(p=>{p.setAnalyticsPage('/market','EN',true);assert.equal(document.querySelector('iframe'),null);p.saveConsent('granted');assert(document.querySelector('iframe'));p.saveConsent('denied');assert.equal(document.querySelector('iframe'),null);assert.equal(p.getConsent().analytics,'denied')},{blockedStorage:true})
+})
+test('standard engagement uses focused visible public-page time and stops immediately on withdrawal',async()=>{
+ await browser(p=>{
+  let now=0,focused=true,visible='visible';Object.defineProperty(window.performance,'now',{value:()=>now});document.hasFocus=()=>focused;Object.defineProperty(document,'visibilityState',{get:()=>visible,configurable:true})
+  p.setAnalyticsPage('/market','EN',true);p.saveConsent('granted');const element=document.querySelector('iframe'),engagement=[]
+  element.contentWindow.seedtradeAnalytics={start(){},engage(ms){engagement.push(ms)},stop(){},flush(){}}
+  element.onload();now=12000;focused=false;window.dispatchEvent(new window.Event('blur'));assert.deepEqual(engagement,[12000])
+  now=20000;focused=true;window.dispatchEvent(new window.Event('focus'));now=24000;visible='hidden';document.dispatchEvent(new window.Event('visibilitychange'));assert.deepEqual(engagement,[12000,4000])
+  p.saveConsent('denied');now=50000;window.dispatchEvent(new window.Event('pagehide'));assert.deepEqual(engagement,[12000,4000])
+ })
+})
+test('all five banner/disclosure localizations retain the correct tag identity and consent choices',()=>{
+ for(const language of ['EN','DE','FR','ES','IT']){const c=consentCopy[language];for(const k of ['title','body','accept','reject','privacy','update','archive','source'])assert(c[k]?.trim());assert.equal(c.paragraphs.length,5);assert(c.paragraphs.join(' ').includes(GA4_MEASUREMENT_ID));assert(c.paragraphs.join(' ').includes(REJECTION_COOKIE));assert(!c.paragraphs.join(' ').includes('\uFFFD'))}
+ assert.equal(consentCopy.EN.body,'We use essential cookies to operate our website and optional analytics cookies to understand visitor activity and improve SEEDTRADE.EU.')
+ const runtime=fs.readFileSync('public/analytics-runtime.html','utf8');assert.equal((runtime.match(/G-TFLL2QHGMJ/g)||[]).length,1);assert(runtime.includes('allow_google_signals:false'));assert(runtime.includes('send_page_view:false'))
+})

@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><title>Optional analytics runtime</title></head><body><script>
+// No tag loads on direct access. The consenting public page starts this isolated
+// document explicitly; GA never attaches automatic listeners to Member forms.
+(()=>{
+ const ID='G-TFLL2QHGMJ';let started=false,last=null,stopped=false,current=null
+ const denied={analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'}
+ function gtag(){window.dataLayer.push(arguments)}
+ function valid(p){return p&&/^https:\/\/seedtrade\.eu\/(?:[a-z0-9-]+\/)*[a-z0-9-]*$/.test(p.page_location)&&typeof p.page_title==='string'&&p.page_title.length<200&&!/[<>@?#]/.test(p.page_title)}
+ function event(p){if(!started||stopped||!valid(p)||p.page_location===last)return;last=p.page_location;current=p;gtag('event','page_view',{...p,send_to:ID})}
+ window.seedtradeAnalytics={
+  start(p){if(started||stopped||parent===window||!valid(p))return
+   started=true;window.dataLayer=[];window.gtag=gtag;window['ga-disable-'+ID]=false
+   // Match the public document's focus without exposing its DOM, form data or URL to automatic measurements.
+   try{Object.defineProperty(document,'hasFocus',{value:()=>parent.document.hasFocus()})}catch{}
+   gtag('consent','default',denied);gtag('consent','update',{...denied,analytics_storage:'granted'})
+   gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',false)
+   gtag('js',new Date());gtag('config',ID,{...p,send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,cookie_expires:15552000,cookie_update:false,cookie_flags:'SameSite=Lax;Secure',linker:{accept_incoming:false,domains:[]}})
+   event(p)
+   const tag=document.createElement('script');tag.id='seedtrade-ga4';tag.async=true;tag.referrerPolicy='no-referrer';tag.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(tag)
+  },
+  page:event,
+  // This is GA4's standard engagement event. Its duration comes from the
+  // consenting public page's actual visible/focused time, never iframe visibility.
+  engage(milliseconds){if(started&&!stopped&&current&&Number.isFinite(milliseconds)&&milliseconds>0)gtag('event','user_engagement',{...current,engagement_time_msec:Math.round(milliseconds),send_to:ID})},
+  flush(){if(started&&!stopped)window.dispatchEvent(new PageTransitionEvent('pagehide',{persisted:false}))},
+  stop(){stopped=true;window['ga-disable-'+ID]=true;window.dataLayer=[];window.stop()}
+ }
+})();
+</script></body></html>

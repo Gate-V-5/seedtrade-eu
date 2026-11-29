@@ -2,6 +2,8 @@ import React from 'react';
 import {useT,useLanguage} from '../i18n/index.jsx';
 import registry from './registry.json';
 import {simpleFullTerms,simpleTerms} from '../../shared/simpleBrokerageTerms.mjs';
+import {AnalyticsPrivacyDisclosure} from './AnalyticsConsent.jsx';
+import {consentCopy} from './consentCopy.mjs';
 
 // All text is rendered as text nodes. Legal Markdown cannot inject executable HTML.
 function Text({text}) {
@@ -16,7 +18,7 @@ function Text({text}) {
   });
 }
 export default function LegalPage({kind}) {
-  const t=useT(); const {language}=useLanguage(); const locale='en';
+  const t=useT(); const {language}=useLanguage(); const locale='en';const copy=consentCopy[language]||consentCopy.EN;
   const snapshot=registry.documents[kind];
   if(!snapshot)return null;
   const doc=snapshot.document;
@@ -26,11 +28,11 @@ export default function LegalPage({kind}) {
     <h1 lang="en">{kind==='terms'?'B2B Terms':'Privacy Notice'}</h1>
     {registry.approval.status!=='APPROVED'&&<p role="note"><strong>{t('Local review draft. Not approved for publication or public acceptance.')}</strong></p>}
     <p>{t('Legal documents are provided in English.')}</p>{kind==='terms'&&doc.changeNotice&&<aside role="note" lang="en"><h2>Governance revision — {doc.changeNotice.publishedDate}</h2><p>{doc.changeNotice.text}</p><a href={'/legal/snapshots/'+doc.changeNotice.previousSnapshotId+'.html'}>Previous accepted version</a></aside>}
-    <article lang={locale}>{doc.translations[locale].map((section,i)=><section key={section.heading} id={anchors[i]}>
+    <article lang={locale}>{doc.translations[locale].map((section,i)=><section key={section.heading} id={kind==='privacy'&&i===4?'analytics-cookies':anchors[i]}>
       {kind==='terms'&&i===3&&<span id="enquiries"/>}
-      <h2>{section.heading}</h2><Text text={section.text}/>
+      <h2>{section.heading}</h2>{kind==='privacy'&&i===4?<AnalyticsPrivacyDisclosure/>:<Text text={section.text}/>}
     </section>)}</article>
-    <p><a href={snapshot.path}>{t('Save or print the English version')}</a> &#183; <a href={`/legal/snapshots/${snapshot.id}.json`} download>{t('Download exact source')}</a></p>
+    <p><a href={snapshot.path}>{kind==='privacy'?copy.archive:t('Save or print the English version')}</a> &#183; <a href={`/legal/snapshots/${snapshot.id}.json`} download>{kind==='privacy'?copy.source:t('Download exact source')}</a></p>
     {kind==='terms'&&<section id="brokerage" lang={language.toLowerCase()}>
       <h2>{simpleFullTerms[language][0]}</h2>
       {simpleFullTerms[language].slice(1).map((paragraph,i)=>/^\d+\. /.test(paragraph)?<h3 key={i}>{paragraph}</h3>:<p key={i}>{paragraph}</p>)}

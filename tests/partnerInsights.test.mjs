@@ -70,8 +70,8 @@ test('DEMO metrics stay honest and LIVE fails closed without all verified defini
  assert.equal(audienceMetrics({...audience,mode:'LIVE',live:{verified:true,values:audience.demo}}),null)
  assert.throws(()=>audienceMetrics({mode:'AUTO'}))
 })
-test('Existing analytics policy stays OFF; event hooks remove email, tokens, referrers and query parameters',()=>{
- assert.equal(NON_ESSENTIAL_ANALYTICS_ENABLED,false)
+test('Consent-gated GA4 capability leaves custom editorial hooks inactive and strips private link data',()=>{
+ assert.equal(NON_ESSENTIAL_ANALYTICS_ENABLED,true)
  assert.equal(insightEvent('article_view',featured[0],'EN'),false)
  let captured;insightEvent('registration_cta_click',featured[0],'fr','https://example.org/register?token=secret&utm_source=private',(...args)=>{captured=args;return true})
  assert.equal(captured[1].target,'example.org');assert.doesNotMatch(JSON.stringify(captured),/secret|private|token|utm_/)
