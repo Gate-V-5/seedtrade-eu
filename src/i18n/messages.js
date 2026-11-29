@@ -1,4 +1,5 @@
 import {homepageRefinementRows} from './homepageRefinementMessages.js'
+import {heroPolishRows} from './heroPolishMessages.js'
 import {simpleRows} from '../b2b/simpleMessages.mjs'
 import {marketplaceStage6Rows} from './marketplaceStage6Messages.js'
 import {eventsRows} from './eventsMessages.js'
@@ -835,7 +836,7 @@ const rows = [
   ["escaa summary field area", "ESCAA-Flächenübersicht", "Surface de la synthèse ESCAA", "Superficie del resumen ESCAA", "Superficie del riepilogo ESCAA"],
 ]
 const codes = ["DE", "FR", "ES", "IT"]
-const existingRows=[...homepageRefinementRows,...partnerInsightsRows,...priceCardRows,...marketBriefingRows,...b2bRows,...marketCardNameRows,...rows,...snapshotIntelligenceRows,...stage1Rows,...newsStage2Rows]
+const existingRows=[...homepageRefinementRows,...partnerInsightsRows,...priceCardRows,...marketBriefingRows,...b2bRows,...marketCardNameRows,...rows,...snapshotIntelligenceRows,...stage1Rows,...newsStage2Rows,...heroPolishRows]
 const existingKeys=new Set(existingRows.map(row=>row[0]))
 const preservedRows=[...existingRows,...[...stage3Rows,...stage3CoverageRows,...currentSignalRows,...multiCropRows,...integratedStage3Rows,...eventsRows].filter(row=>!existingKeys.has(row[0]))]
 const preservedKeys=new Set(preservedRows.map(row=>row[0]))

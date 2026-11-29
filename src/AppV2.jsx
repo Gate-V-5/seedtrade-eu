@@ -61,6 +61,7 @@ import speciesMaster from "./data/species_master_v1_1.json"
 import cropMasterSummary from "./generated/crop_master_summary.json"
 import { countDistinctSeedSpecies } from "./cropMasterModel.mjs"
 import {eligiblePublicListings,stage1Summary,verifiedFreshUpdate} from './stage1Metrics.mjs'
+import {formatHeroTradeValue} from './heroPresentation.mjs'
 import {pulseCnRows} from './i18n/stage1Messages.js'
 import { rollingCompletedHistory, rollingCompletedRange, pulseComparisonPeriod, pulseCardPeriod, pulseBarPercent, pulseFormat } from "./tradePulsePeriods.mjs"
 import { priceConfidence, marketSignalConfidence } from "./evidenceConfidence.mjs"
@@ -484,19 +485,19 @@ function HeroCoverageMetrics() {
   const locale={EN:'en-GB',DE:'de-DE',FR:'fr-FR',ES:'es-ES',IT:'it-IT'}[language]
   const summary=stage1Summary({pulse:tradePulse,species:cropMasterSummary,weather,listings:rfqs})
   const number=new Intl.NumberFormat(locale,{maximumFractionDigits:0})
-  const money=new Intl.NumberFormat(locale,{style:'currency',currency:'EUR',notation:'compact',maximumFractionDigits:1})
+  const money={format:n=>formatHeroTradeValue(n,language)}
   const volume=new Intl.NumberFormat(locale,{maximumFractionDigits:0})
   const value=(n,format=number)=>n==null?t('Data unavailable'):format.format(n)
   const metrics=[
-    ['seed species',value(summary.species),'Identified seed species; analytical coverage varies by species.'],
-    ['EU seed trade value · internal + external',value(summary.tradeValue,money),'EU internal dispatches plus extra-EU imports and exports; same completed reporting month. Mirror internal imports are excluded.'],
-    ['EU internal seed trade volume',summary.internalVolume==null?t('Data unavailable'):`${volume.format(summary.internalVolume)} t`,'Exporter-reported intra-EU dispatches, in tonnes; same reporting month as Trade Pulse.'],
-    ['Active Marketplace offers',value(summary.offers),'Only genuine, seller-authorized, active, non-expired public offers are counted. Unverified and demonstration listings are excluded.'],
+    ['Seed species',value(summary.species),'Identified seed species; analytical coverage varies by species.'],
+    ['Total EU seed trade value',value(summary.tradeValue,money),'EU internal dispatches plus extra-EU imports and exports; same completed reporting month. Mirror internal imports are excluded.'],
+    ['Intra-EU seed trade volume',summary.internalVolume==null?t('Data unavailable'):`${volume.format(summary.internalVolume)} t`,'Exporter-reported intra-EU dispatches, in tonnes; same reporting month as Trade Pulse.'],
+    ['Active selling offers',value(summary.offers),'Only genuine, seller-authorized, active, non-expired public offers are counted. Unverified and demonstration listings are excluded.'],
     ['Countries covered',value(summary.countries),'EU reporting countries with eligible seed-trade observations in the same completed month; not all trading partners.'],
-    ['weather regions',value(summary.weatherRegions),'Supported weather regions; this is configuration coverage, not a count of current weather observations.'],
+    ['Weather regions',value(summary.weatherRegions),'Supported weather regions; this is configuration coverage, not a count of current weather observations.'],
   ]
   return <div className="hero-statistics"><p className="hero-trade-period"><I18n text="Trade reporting month: {period}" values={{period:new Intl.DateTimeFormat(locale,{month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(summary.period+"-01T12:00:00Z"))}}/></p><div className="hero-coverage" aria-label={t("SeedTrade platform coverage")}>
-    {metrics.map(([label,display,description],index)=><div key={label} title={`${t(description)}${index===1||index===2||index===4?` ${summary.period}`:''}`} aria-describedby={`stage1-metric-${index}`}><strong>{display}</strong><span>{t(label)}</span><p id={`stage1-metric-${index}`} className="stage1-visually-hidden">{t(description)}</p></div>)}
+    {metrics.map(([label,display,description],index)=><div key={label} title={`${t(description)}${index===1||index===2||index===4?` ${summary.period}`:''}`} aria-describedby={`stage1-metric-${index}`}><strong>{display}</strong><span>{t(label)}</span>{index===1&&<small className="hero-metric-scope">{t('Internal + external')}</small>}<p id={`stage1-metric-${index}`} className="stage1-visually-hidden">{t(description)}</p></div>)}
   </div></div>
 }
 

@@ -1925,3 +1925,16 @@ footer{display:grid;grid-template-columns:minmax(220px,1.6fr) repeat(3,minmax(13
  .top-news{--editorial-card-inset:8px}
  #research-insights>.section-head{flex-wrap:wrap;gap:0}
 }
+
+/* Final Hero cosmetic polish; approved data and responsive editorial grids are unchanged. */
+.dashboard-hero .hero-copy h1{text-wrap:balance}
+.dashboard-hero .hero-copy h1>span{max-width:100%;vertical-align:top;text-wrap:balance}
+html[lang="en"] .dashboard-hero .hero-copy h1>span{display:inline-block}
+.dashboard-hero .hero-metric-scope{font-size:12px;line-height:1.4;font-weight:400;color:#40564d;hyphens:none;word-break:normal;overflow-wrap:normal}
+.dashboard-hero .signal-panel .pulse-flow dl>div{border-color:rgb(188 213 225 / 14%)}
+@media(min-width:1121px){
+ .dashboard-hero{align-items:stretch}
+ .dashboard-hero .hero-intro,.dashboard-hero .signal-panel{align-self:stretch;height:auto}
+ .dashboard-hero .hero-coverage{align-items:start}
+ .dashboard-hero .hero-coverage>div{gap:2px}
+}
