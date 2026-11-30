@@ -85,9 +85,12 @@ def run(state_dir):
     state['alerts'][key]={'claimedUTC':now,'delivery':'PENDING'}
    write(state_dir/'state.json',state)
    env={**os.environ}
-   for line in Path('/etc/seedtrade-production/app.env').read_text().splitlines():
-    if line.startswith('SMTP_') and '=' in line:
-     key,value=line.split('=',1);env[key]=value
+   # Use the existing running application's effective values. EnvironmentFile
+   # quoting belongs to systemd; splitting its source text would corrupt secrets.
+   pid=subprocess.check_output(['systemctl','show','seedtrade-production.service','-p','MainPID','--value'],text=True,timeout=10).strip()
+   effective=dict(item.split('=',1) for item in (Path('/proc')/pid/'environ').read_bytes().decode().split('\0') if '=' in item)
+   for key in ['SMTP_HOST','SMTP_PORT','SMTP_USER','SMTP_PASS','SMTP_FROM']:
+    if key in effective:env[key]=effective[key]
    try:
     q=subprocess.run([NODE,str(HERE/'security_notify.mjs')],input=json.dumps({'text':'\n'.join(lines)}),env=env,capture_output=True,text=True,timeout=30)
     accepted=q.returncode==0 and q.stdout.strip()=='OPERATOR_ALERT_ACCEPTED'
