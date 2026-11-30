@@ -4,7 +4,7 @@ import QualitySpecifications from './b2b/QualitySpecifications.jsx'
 import {listingTrading} from './listingTrading.mjs'
 import EventsCalendar,{HomepageEventStrip} from './EventsCalendar.jsx'
 import {languageHref} from './i18n/languageState.mjs'
-import {InsightArticle,InsightVisual,InsightContext} from './PartnerInsights.jsx'
+import {InsightArticle,InsightVisual,InsightContext,PartnerAudience} from './PartnerInsights.jsx'
 import {featuredInsights} from './partnerInsights.mjs'
 import {activeInsights,insightState,insightNow,insightDate} from '../shared/insightsLifecycle.mjs'
 import AnalysisContinuation from './AnalysisContinuation.jsx'
@@ -531,6 +531,7 @@ function Home() {
       <IntelligenceOverview/><PeriodNote/>
       <section className="market-snapshot" {...marketCarousel.handlers}><div className="section-head"><div><p className="eyebrow"><T>Current market numbers</T></p><h2><T>European Seed Market Snapshot</T></h2></div><a href="/market"><T>All categories →</T></a></div><SnapshotCardTrain cards={catalogueSnapshot} shown={circularSlice(catalogueSnapshot,marketCarousel.position,marketCarousel.visible)}/><div className="carousel-controls"><button className="carousel-pause" type="button" aria-pressed={marketCarousel.manualPaused} onClick={marketCarousel.togglePause}>{t(marketCarousel.manualPaused?"Resume rotation":"Pause rotation")}</button><button type="button" onClick={()=>marketCarousel.move(-1)} aria-label={t("Previous market category")}>←</button><button type="button" onClick={()=>marketCarousel.move(1)} aria-label={t("Next market category")}>→</button></div><p className="rotation-note"><T>Cards advance one position approximately every 2–3 seconds. This is display rotation only.</T></p></section>
       <HomepageEventStrip/><section id="research-insights" className="insights-teaser"><div className="section-head"><div><p className="eyebrow"><T>Research · Industry · Events</T></p><h2><T>Industry Insights & Events</T></h2></div></div><div className="article-grid visual-insights">{featuredInsights(insights).map(a => <ArticleCard key={a.slug} article={a} homepage/>)}</div><div className="insights-cooperation"><a href={languageHref("/insights",language)}><T>View all →</T></a><a href="mailto:info@seedtrade.eu"><T>Discuss a Partner Insight</T> <span aria-hidden="true">→</span></a></div></section>
+      <PartnerAudience/>
       <ActiveBuyingRequests/><NetworkInterest/>
     </main>
   </>
