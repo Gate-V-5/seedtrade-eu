@@ -168,3 +168,11 @@
 @media(max-width:768px){.article-grid.insights-grid .insight-card{padding:0 12px 12px}}
 @media(max-width:360px){.article-grid.insights-grid{grid-template-columns:minmax(0,1fr)}}
 #research-insights.insights-teaser .visual-insights>.article-card:first-child .insight-image-frame{aspect-ratio:16/9}
+#research-insights.insights-teaser .editorial-card-body{display:contents}
+#research-insights.insights-teaser .insight-card .insight-card-summary{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;font-size:14px;line-height:1.5;margin:0;overflow:hidden}
+#research-insights.insights-teaser .insight-card-action{grid-row:7;min-height:44px;margin:0;font-size:14px;line-height:1.5}
+#research-insights.insights-teaser .insight-publication{grid-row:6}
+@media(max-width:768px){
+ #research-insights.insights-teaser .article-card h3{font-size:17px;line-height:1.35;margin:0}
+ #research-insights.insights-teaser .article-card:first-child h3{font-size:22px}
+}

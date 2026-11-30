@@ -17,7 +17,9 @@ export function InsightVisual({article,hero=false}){
 export function InsightContext({article,labelDates=false}){
  const {language}=useLanguage(),t=useT(),event=insightEventDetails(article)
  const location=event?.attendanceMode==='OnlineEventAttendanceMode'?t('Online webinar'):event?.country?event.city+', '+new Intl.DisplayNames([language.toLowerCase()],{type:'region'}).of(event.country):event?.location
- return <p className="insight-context">{event?<><time dateTime={event.startDate}>{insightDateRange(event,language)}</time>{location&&<> · {t(location)}</>}</>:<T>Lithuania</T>}</p>
+ const context=article.location||article.geography?.label||(article.slug==='lagrenas-contract-seed-multiplication-lithuania'?'Lithuania':null)
+ if(!event&&!context)return null
+ return <p className="insight-context">{event?<><time dateTime={event.startDate}>{insightDateRange(event,language)}</time>{location&&<> · {t(location)}</>}</>:t(context)}</p>
 }
 export function PartnerAudience(){
  const {language}=useLanguage(),t=useT(),m=audienceMetrics(audience)
@@ -37,7 +39,7 @@ export function InsightArticle({article}){
  return <main className="article editorial-page partner-article">
   <a href={href('/insights')}><T>← All insights</T></a>
   <header className="partner-article-head"><span className="category"><T>{article.category}</T></span><InsightContext article={article}/><h1>{l('title')}</h1><p className="lead">{l('summary')}</p><div className="article-meta"><span><T>Published</T> <time dateTime={article.publication_date}>{insightDate(article.publication_date,language)}</time></span><span>{article.author}</span>{article.source_checked_date&&<span><T>Source checked</T> <time dateTime={article.source_checked_date}>{insightDate(article.source_checked_date,language)}</time></span>}</div></header>
-  <figure className="partner-hero"><InsightVisual article={article} hero/>{v&&<figcaption>{v.credit||v.creator} · {v.caption&&<T>{v.caption}</T>}{v.license_url&&<> · <a href={v.license_url} rel="noreferrer">{v.license}</a></>}</figcaption>}</figure>
+  <figure className="partner-hero"><InsightVisual article={article} hero/>{v&&<figcaption>{v.credit||v.creator}{v.caption&&<> · <T>{v.caption}</T></>}{v.license_url&&<> · <a href={v.license_url} rel="noreferrer">{v.license}</a></>}</figcaption>}</figure>
   {article.partner_disclosure&&<aside className="partner"><T>Partner Insight disclosure:</T> {l('partner_disclosure')}</aside>}
   <div className="partner-article-body">{article.content.map((s,i)=><section key={i}><h2>{l(`content.${i}.heading`)}</h2><p>{l(`content.${i}.body`)}</p></section>)}</div>
   {article.cta&&<aside className="insight-cta"><a className="insight-primary-cta" href={article.cta.url} rel="noreferrer" onClick={e=>click(e,article.cta.kind)}><T>{article.cta.label}</T></a>{article.secondary_cta&&<a href={article.secondary_cta.url} rel="noreferrer" onClick={e=>click(e,article.secondary_cta.kind)}><T>{article.secondary_cta.label}</T></a>}</aside>}
