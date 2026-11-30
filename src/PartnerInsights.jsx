@@ -12,7 +12,7 @@ import './PartnerInsights.css'
 export function InsightVisual({article,hero=false}){
  const {language}=useLanguage(),v=visuals[article.slug]||fixedVisuals[article.slug]
  if(!v)return null
- return <div className={`insight-image-frame${hero?' insight-image-frame-hero':''}`} data-media-treatment={/PHOTOGRAPH/.test(v.kind||'')?'photograph':'graphic'} style={{'--insight-native-width':`${v.width}px`}}><img className="news-editorial-image context-image" src={v.src} width={v.width} height={v.height} alt={v.localizations?.[language.toLowerCase()]?.alt||v.alt} loading={hero?'eager':'lazy'} decoding="async"/></div>
+ return <div className={`insight-image-frame${hero?' insight-image-frame-hero':''}`} data-media-treatment={/PHOTOGRAPH/.test(v.kind||'')?'photograph':'graphic'} style={{'--insight-native-width':`${v.width}px`,...(!hero&&{'--insight-artwork':`url("${v.src}")`})}}><img className="news-editorial-image context-image" src={v.src} width={v.width} height={v.height} alt={v.localizations?.[language.toLowerCase()]?.alt||v.alt} loading={hero?'eager':'lazy'} decoding="async"/></div>
 }
 export function InsightContext({article,labelDates=false}){
  const {language}=useLanguage(),t=useT(),event=insightEventDetails(article)
