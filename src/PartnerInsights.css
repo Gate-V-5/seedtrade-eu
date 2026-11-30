@@ -110,3 +110,61 @@
 #research-insights .insights-cooperation a:focus-visible{outline:3px solid #176444;outline-offset:3px}
 @media(max-width:768px){#research-insights .visual-insights .article-card:nth-child(n+3){display:flex}#research-insights .insights-cooperation{justify-content:flex-start}}
 @media(prefers-reduced-motion:reduce){#research-insights .insight-card-link{transition:none}}
+
+/* Shared Insights presentation, including future approved publications. */
+.insights-grid,#research-insights .visual-insights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+#research-insights .visual-insights{grid-template-columns:repeat(3,minmax(0,1fr))}
+.insight-card,#research-insights .visual-insights .insight-card{position:relative;display:grid;grid-template-rows:subgrid;grid-row:span 7;row-gap:10px;min-width:0;padding:0 16px 16px;border:1px solid #d4ded9;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px #153b2a08;background:#fff}
+.insight-card .insight-card-link,#research-insights .insight-card-link{display:contents;color:inherit;font-weight:400;text-decoration:none}
+.insight-card-link:after{content:"";position:absolute;inset:0;z-index:1}
+.insight-card .editorial-card-body,#research-insights .editorial-card-body{display:contents}
+.insight-card:focus-within{outline:3px solid #176444;outline-offset:3px}
+.insight-card:hover{background:#f3f7f4}
+.insight-card .insight-image-frame,#research-insights .insight-image-frame{width:calc(100% + 32px);margin-inline:-16px;height:auto;aspect-ratio:16/9;background:#f0f4f1}
+.insight-image-frame[data-media-treatment=graphic] img{object-fit:contain;padding:8px;box-sizing:border-box}
+.insight-image-frame[data-media-treatment=photograph] img{object-fit:cover;padding:0}
+.insight-card .category,#research-insights .category,.partner-article .category{display:inline-flex;justify-self:start;align-self:start;width:fit-content;max-width:100%;margin:0;padding:4px 8px;font-size:12px;line-height:1.35;border-radius:4px;white-space:normal}
+.insight-card .insight-context,#research-insights .insight-context{margin:0;font-size:13px;line-height:1.5;color:#40564d}
+.insight-card h3,#research-insights .article-card h3{font-size:21px;line-height:1.3;margin:0;text-wrap:balance;overflow-wrap:break-word}
+.insight-card .insight-card-summary,#research-insights .article-card .insight-card-summary{margin:0;font-size:15px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.insight-card .insight-publication,#research-insights .insight-publication{display:flex;flex-direction:column;gap:4px;margin:0;font-size:13px;line-height:1.5;color:#40564d}
+.insight-card .insight-card-action,#research-insights .insight-card-action{display:flex;align-items:center;min-height:44px;margin:0;padding-top:4px;font-size:14px;font-weight:700;color:#145c3b}
+#research-insights .insights-cooperation{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:12px}
+.partner-article.article{width:100%;max-width:960px;margin:0 auto;padding:30px 24px;box-sizing:border-box}
+.partner-article .partner-article-head{margin:18px 0 22px}
+.partner-article h1{font-size:clamp(27px,3.2vw,40px);line-height:1.22;text-wrap:balance;margin:12px 0 16px;overflow-wrap:break-word}
+.partner-article .lead{font-size:18px;line-height:1.7;margin:0 0 16px}
+.partner-article .article-meta{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0;font-size:13px;line-height:1.6}
+.partner-article .partner-hero{margin:20px 0 24px}
+.partner-article .insight-image-frame-hero{height:auto;aspect-ratio:16/9;max-height:400px;background:#f0f4f1}
+.partner-article .insight-image-frame-hero[data-media-treatment=graphic]{aspect-ratio:auto;height:auto;max-height:none;padding:12px;box-sizing:border-box}
+.partner-article .insight-image-frame-hero[data-media-treatment=graphic] img{width:auto;height:auto;max-width:min(100%,var(--insight-native-width));max-height:300px;object-fit:contain}
+.partner-article .partner-article-body{max-width:none;margin:24px 0}
+.partner-article .partner-article-body p{font-size:18px;line-height:1.7}
+.partner-article .partner{margin:20px 0;padding:14px 18px;border-radius:8px;font-size:15px;line-height:1.65;background:#f3f7f4}
+.partner-article .source-panel{font-size:15px;line-height:1.65}
+.partner-article .insight-context{margin:10px 0}
+@media(max-width:768px){
+ #research-insights .visual-insights{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ #research-insights .insight-card:first-child{grid-column:1/-1}
+ #research-insights .insight-card{padding:0 12px 12px;row-gap:8px}
+ #research-insights .insight-image-frame{width:calc(100% + 24px);margin-inline:-12px}
+ #research-insights .article-card h3{font-size:17px;line-height:1.35}
+ #research-insights .article-card:first-child h3{font-size:22px}
+ #research-insights .article-card .insight-card-summary{font-size:14px}
+ #research-insights .insights-cooperation{align-items:flex-start;gap:0 16px}
+ .partner-article.article{padding:24px 18px}
+ .partner-article .partner-article-body p,.partner-article .lead{font-size:17px}
+ .insights-grid .insight-card{padding:0 12px 12px}
+ .insights-grid .insight-image-frame{width:calc(100% + 24px);margin-inline:-12px}
+ .insights-grid .insight-card h3{font-size:19px}
+}
+@media(max-width:480px){.insights-grid .insight-card h3{font-size:17px}.insights-grid .insight-card-summary{font-size:14px}}
+@media(max-width:360px){.insights-grid{grid-template-columns:minmax(0,1fr)}.partner-article.article{padding-inline:16px}}
+/* Outrank the legacy global editorial selectors without affecting News. */
+.article-grid.insights-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.article-grid.insights-grid .insight-card{display:grid;grid-template-rows:subgrid;grid-row:span 7;padding:0 16px 16px;row-gap:10px}
+.partner-article.article .partner-article-head h1{font-size:clamp(27px,3.2vw,40px);line-height:1.22;letter-spacing:-.025em;margin:12px 0 16px}
+@media(max-width:768px){.article-grid.insights-grid .insight-card{padding:0 12px 12px}}
+@media(max-width:360px){.article-grid.insights-grid{grid-template-columns:minmax(0,1fr)}}
+#research-insights.insights-teaser .visual-insights>.article-card:first-child .insight-image-frame{aspect-ratio:16/9}

@@ -9,7 +9,7 @@ const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),data=read('src/generated/ins
 const digest=p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex')
 const decision=read('docs/stage5-insights-v1/ASSET_RIGHTS.json').ownerPublicationDecision
 const ownerPublication=decision?.status==='OWNER_AUTHORIZED_PUBLICATION'&&decision.source==='Explicit owner instruction: STAGE 5 FINAL RELEASE AND BASELINE FREEZE'&&decision.articleDataSha256===digest('src/generated/insights.json')&&decision.visualDataSha256===digest('src/data/partner_visuals.json')&&decision.eventRegisterSha256===digest('src/data/events_calendar.json')
-const featured=featuredInsights(data);assert.equal(featured.length,3)
+const featured=featuredInsights(data);assert.ok(featured.length<=3,'Only selected active publications may be featured')
 for(const a of featured){
  assert.ok(a.sources?.length&&a.cta&&a.seo?.canonical)
  for(const l of ['en','de','fr','es','it']){const copy=l==='en'?a:a.localizations[l];assert.ok(copy?.title&&copy.summary&&copy.content.length===a.content.length);assert.ok(copy.content.every(s=>s.heading&&s.body))}
@@ -21,4 +21,4 @@ for(const a of featured){
 }
 for(const v of Object.values(visuals)){assert.ok(v.reuse_basis&&v.creator);assert.equal(createHash('sha256').update(fs.readFileSync('public'+v.src)).digest('hex'),v.sha256)}
 assert.ok(audienceMetrics(read('src/data/partner_audience.json')),'LIVE audience statistics require verified data sources')
-console.log('Partner Insights PASS: 3 featured articles, 5 languages, asset provenance/hash checks, honest audience mode. Publication approval and image reuse remain gated.')
+console.log(`Partner Insights PASS: ${featured.length} active featured articles, 5 languages, asset provenance/hash checks, honest audience mode. Publication approval and image reuse remain gated.`)

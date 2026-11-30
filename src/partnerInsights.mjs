@@ -1,8 +1,9 @@
 import {track} from './legal/analyticsPolicy.mjs'
+import {activeInsights} from '../shared/insightsLifecycle.mjs'
 
 export function featuredInsights(data){
   return (data.featured_slugs || data.articles.slice(0,3).map(a=>a.slug))
-    .map(slug=>data.articles.find(a=>a.slug===slug)).filter(Boolean)
+    .map(slug=>activeInsights(data.articles).find(a=>a.slug===slug)).filter(Boolean)
 }
 
 // LIVE is deliberately not inferred from the presence of a number or tag ID.

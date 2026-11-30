@@ -3,6 +3,7 @@ import {confirmedCalendarEvents} from '../src/eventsCalendar.mjs'
 /** Create unique SEO route shells and fail-closed noindex private shells. */
 import fs from 'node:fs/promises'
 import {insightEventSchema} from '../src/partnerInsights.mjs'
+import {insightState} from '../shared/insightsLifecycle.mjs'
 import {listingTitle} from '../src/listingMetadata.mjs'
 import {publicNewsItems} from '../src/news.mjs'
 import {validateDailyNews} from './validate_daily_news.mjs'
@@ -53,8 +54,9 @@ for (const article of insights.articles) routes.push([
   `insights/${article.slug}`,
   article.seo.title,
   article.seo.description,
-  true,
+  insightState(article,undefined,undefined,insights.articles).active,
 ])
+routes.push(['insights/_retired','Publication unavailable','SeedTrade.eu information.',false])
 for (const item of publicNews) routes.push([
   `news/${item.slug}`,
   `${item.headline} | SeedTrade.eu`,
@@ -76,7 +78,7 @@ for (const privateRoute of ['rfq', 'offer', 'account', 'admin']) routes.push([
   false,
 ])
 
-const articleByRoute = new Map(insights.articles.map(item => [`insights/${item.slug}`, item]))
+const articleByRoute = new Map(insights.articles.filter(a=>insightState(a,undefined,undefined,insights.articles).active).map(item => [`insights/${item.slug}`, item]))
 const newsByRoute = new Map(publicNews.map(item => [`news/${item.slug}`, item]))
 const cropByRoute = new Map(market.crops.map(item => [`market/${item.slug}`, item]))
 

@@ -7,6 +7,8 @@ import {readFileSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import {createRequire} from 'node:module'
 import { createNetworkHandler } from './networkInterest.mjs'
+import {insightState,filterInsightHtml,filterInsightSitemap} from '../shared/insightsLifecycle.mjs'
+const insightArticles=JSON.parse(readFileSync(new URL('../src/generated/insights.json',import.meta.url))).articles
 
 const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, SMTP_FROM, PORT } = process.env
 if (![SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, SMTP_FROM].every(Boolean)) throw new Error('Server SMTP configuration is incomplete')
@@ -29,6 +31,10 @@ const server = http.createServer(async (req, res) => {
   let pathname, rawPathname
   try { rawPathname = new URL(req.url, 'http://localhost').pathname; pathname = decodeURIComponent(rawPathname) } catch { res.writeHead(400); return res.end() }
   if (pathname.includes('\0') || pathname.split('/').includes('..') || pathname.startsWith('/api/')) { res.writeHead(404); return res.end() }
+  const insightPath=pathname.replace(/\/index\.html$/,'').replace(/\/$/,'')
+  if(insightPath==='/insights/_retired'){res.writeHead(404,{'X-Robots-Tag':'noindex'});return res.end()}
+  const insight=insightArticles.find(a=>insightPath==='/insights/'+a.slug)
+  const retired=insight&&!insightState(insight,undefined,undefined,insightArticles).active
   // Only these exact private application pages may open in an approved activation.
   const b2bPage = /^\/b2b\/(?:register|verify-email|account|reset-password|admin)\/?$/.test(pathname) && rawPathname === pathname
   if (/^\/b2b(?:\/|$)/i.test(pathname) && !b2bPage) {
@@ -38,10 +44,13 @@ const server = http.createServer(async (req, res) => {
   const target = path.resolve(dist, `.${pathname}`)
   if (target !== dist && !target.startsWith(dist + path.sep)) { res.writeHead(404); return res.end() }
   try {
-    const file = (await stat(target)).isDirectory() ? path.join(target, 'index.html') : target
-    const data = await readFile(file)
+    const file = retired ? path.join(dist,'insights/_retired/index.html') : (await stat(target)).isDirectory() ? path.join(target, 'index.html') : target
+    let data = await readFile(file)
+    const insightsPage=pathname==='/'||/^\/insights(?:\/|$)/.test(pathname)
+    if(insightsPage)data=Buffer.from(filterInsightHtml(data.toString('utf8'),insightArticles))
+    if(pathname==='/sitemap.xml')data=Buffer.from(filterInsightSitemap(data.toString('utf8'),insightArticles))
     const extension = path.extname(file).toLowerCase()
-    res.writeHead(200, { 'Content-Type': mime[extension] || 'application/octet-stream', 'X-Content-Type-Options': 'nosniff', 'Cache-Control': b2bPage ? 'no-store' : extension === '.html' ? 'no-cache, must-revalidate' : 'public, max-age=31536000, immutable', ...(b2bPage ? {'Referrer-Policy':'no-referrer','X-Frame-Options':'DENY','X-Robots-Tag':'noindex, nofollow'} : {}) })
+    res.writeHead(retired?410:200, { 'Content-Type': mime[extension] || 'application/octet-stream', 'X-Content-Type-Options': 'nosniff', 'Cache-Control': b2bPage ? 'no-store' : extension === '.html'||pathname==='/sitemap.xml' ? 'no-cache, must-revalidate' : 'public, max-age=31536000, immutable', ...(retired?{'X-Robots-Tag':'noindex, nofollow'}:{}), ...(b2bPage ? {'Referrer-Policy':'no-referrer','X-Frame-Options':'DENY','X-Robots-Tag':'noindex, nofollow'} : {}) })
     res.end(req.method === 'HEAD' ? undefined : data)
   } catch { res.writeHead(404); res.end() }
 })
