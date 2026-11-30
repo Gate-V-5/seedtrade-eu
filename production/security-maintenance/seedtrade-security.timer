@@ -1,0 +1,8 @@
+[Unit]
+Description=Daily SEEDTRADE.EU dependency security check
+[Timer]
+OnCalendar=*-*-* 09:40:00 Europe/Vilnius
+Persistent=true
+Unit=seedtrade-security.service
+[Install]
+WantedBy=timers.target

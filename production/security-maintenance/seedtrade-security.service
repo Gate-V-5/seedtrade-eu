@@ -1,0 +1,17 @@
+[Unit]
+Description=SEEDTRADE.EU read-only daily dependency security maintenance
+After=network-online.target
+Wants=network-online.target
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -B /opt/seedtrade-security/current/scripts/security_monitor.py
+Environment=PATH=/opt/seedtrade-staging/runtime/node-v22.23.4/bin:/usr/local/bin:/usr/bin:/bin
+Environment=npm_config_cache=/var/lib/seedtrade-security/npm-cache
+Environment=npm_config_update_notifier=false
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/seedtrade-security
+UMask=0077
+TimeoutStartSec=1200

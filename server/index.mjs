@@ -3,18 +3,27 @@ import http from 'node:http'
 import { readFile, stat } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
+import {readFileSync} from 'node:fs'
+import {createHash} from 'node:crypto'
+import {createRequire} from 'node:module'
 import { createNetworkHandler } from './networkInterest.mjs'
 
 const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, SMTP_FROM, PORT } = process.env
 if (![SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, SMTP_FROM].every(Boolean)) throw new Error('Server SMTP configuration is incomplete')
 const port = Number(SMTP_PORT)
 if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('Invalid SMTP_PORT')
-const transport = nodemailer.createTransport({ host: SMTP_HOST, port, secure: port === 465, auth: { user: SMTP_USER, pass: SMTP_PASS } })
+const transport = nodemailer.createTransport({ host: SMTP_HOST, port, secure: port === 465, auth: { user: SMTP_USER, pass: SMTP_PASS }, disableFileAccess: true, disableUrlAccess: true })
 const networkInterest = createNetworkHandler({ sendMail: options => transport.sendMail(options), from: SMTP_FROM })
+// Bind the responding process to its installed mail dependency and locked release.
+const lockBytes=readFileSync(new URL('../package-lock.json',import.meta.url),'utf8').replace(/\r\n/g,'\n')
+const mailVersion=createRequire(import.meta.url)('nodemailer/package.json').version
+if(mailVersion!==JSON.parse(lockBytes).packages['node_modules/nodemailer'].version)throw new Error('Installed mail dependency does not match the lockfile')
+const dependencyRelease=createHash('sha256').update(lockBytes).digest('hex')
 const dist = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../dist')
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.ico': 'image/x-icon', '.webp': 'image/webp', '.woff2': 'font/woff2' }
 
 const server = http.createServer(async (req, res) => {
+  res.setHeader('X-SeedTrade-Dependency-Release',dependencyRelease)
   if (req.url?.split('?')[0] === '/api/network-interest') return networkInterest(req, res)
   if (req.method !== 'GET' && req.method !== 'HEAD') { res.writeHead(405); return res.end() }
   let pathname, rawPathname

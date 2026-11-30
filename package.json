@@ -12,15 +12,18 @@
     "build:vite": "node scripts/validate_news_publication.mjs && node scripts/validate_editorial_assets.mjs && node scripts/validate_catalogue_photographs.mjs && node scripts/validate_visual_assets.mjs && vite build --manifest && node scripts/prerender_seo.mjs && node scripts/prerender_static_first.mjs && node scripts/validate_news_presentation.mjs && node scripts/validate_catalogue_photographs.mjs --finalize && node scripts/generate_sitemap.mjs && node scripts/validate_visual_assets.mjs --finalize",
     "build": "node scripts/validate_events_calendar.mjs && node scripts/validate_partner_insights.mjs && node scripts/validate_price_evidence.mjs && npm run build:vite",
     "postinstall": "npm run build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "prebuild": "node scripts/dependency_security.mjs gate",
+    "security:scan": "node scripts/dependency_security.mjs scan",
+    "postbuild": "node scripts/dependency_security_release.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^6.1.1",
     "jpeg-js": "0.4.4",
-    "nodemailer": "^7.0.13",
+    "nodemailer": "10.1.4",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "vite": "^8.2.2"
+    "vite": "8.3.3"
   },
   "devDependencies": {
     "jsdom": "^26.1.0"

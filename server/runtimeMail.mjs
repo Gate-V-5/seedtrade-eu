@@ -16,5 +16,5 @@ export function createRuntimeMail(env, createTransport = nodemailer.createTransp
   if (![SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, SMTP_FROM].every(Boolean)) throw new Error('Server SMTP configuration is incomplete')
   const port = Number(SMTP_PORT)
   if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('Invalid SMTP_PORT')
-  return { from: SMTP_FROM, transport: createTransport({ host: SMTP_HOST, port, secure: port === 465, auth: { user: SMTP_USER, pass: SMTP_PASS } }) }
+  return { from: SMTP_FROM, transport: createTransport({ host: SMTP_HOST, port, secure: port === 465, auth: { user: SMTP_USER, pass: SMTP_PASS }, disableFileAccess: true, disableUrlAccess: true }) }
 }
