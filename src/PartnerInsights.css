@@ -114,7 +114,7 @@
 /* Shared Insights presentation, including future approved publications. */
 .insights-grid,#research-insights .visual-insights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
 #research-insights .visual-insights{grid-template-columns:repeat(3,minmax(0,1fr))}
-.insight-card,#research-insights .visual-insights .insight-card{position:relative;display:grid;grid-template-rows:subgrid;grid-row:span 7;row-gap:10px;min-width:0;padding:0 16px 16px;border:1px solid #d4ded9;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px #153b2a08;background:#fff}
+.insight-card,#research-insights .visual-insights .insight-card{position:relative;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:subgrid;grid-row:span 7;row-gap:10px;min-width:0;padding:0 16px 16px;border:1px solid #d4ded9;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px #153b2a08;background:#fff}
 .insight-card .insight-card-link,#research-insights .insight-card-link{display:contents;color:inherit;font-weight:400;text-decoration:none}
 .insight-card-link:after{content:"";position:absolute;inset:0;z-index:1}
 .insight-card .editorial-card-body,#research-insights .editorial-card-body{display:contents}
