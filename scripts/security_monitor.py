@@ -53,7 +53,7 @@ def run(state_dir):
   fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
   previous=json.loads((state_dir/'state.json').read_text()) if (state_dir/'state.json').exists() else {}
   reports={};errors=[]
-  for context in ['repository','website','api']:
+  for context in ['repository','website','api','news-worker']:
    try:
     if context=='repository':
      head=json.loads(fetch(f'https://api.github.com/repos/{REPO}/git/ref/heads/main'))['object']['sha'];report=source_scan(head)
@@ -61,10 +61,15 @@ def run(state_dir):
      identity=website_identity()
      if identity.get('format')!='seedtrade-dependency-release-v1':raise ValueError('DEPLOYED_IDENTITY_INVALID')
      report=source_scan(identity['revision'],identity['lockSha256'])
-    else:
+    elif context=='api':
      root=Path('/opt/seedtrade-production/current/api').resolve(strict=True);report=scan(root,inventory=True);report['release']=root.parent.name
      q=subprocess.run(['systemctl','show','seedtrade-production.service','-p','MainPID','--value'],capture_output=True,text=True,check=True,timeout=10)
      if (Path('/proc')/q.stdout.strip()/'cwd').resolve(strict=True)!=root:raise ValueError('ACTIVE_API_RELEASE_MISMATCH')
+    else:
+     q=subprocess.run(['systemctl','show','seedtrade-news.service','-p','WorkingDirectory','--value'],capture_output=True,text=True,check=True,timeout=10)
+     root=Path(q.stdout.strip()).resolve(strict=True)
+     if not root.is_relative_to('/opt/seedtrade-news/releases'):raise ValueError('NEWS_SOURCE_IDENTITY_INVALID')
+     report=scan(root);report['release']=root.parent.name
     reports[context]=report
    except Exception as error:errors.append({'context':context,'errorType':type(error).__name__})
   state,alerts=transition(previous,reports,errors)

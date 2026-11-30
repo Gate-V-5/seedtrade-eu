@@ -24,6 +24,14 @@ The existing VPS systemd scheduler runs `seedtrade-security.timer` daily at
   normalized lock hash at `/data/dependency-security-release.json`.
 - Actual current API manifest/lockfile, checking that its active process uses
   that release directory.
+- The dependency lock of the existing news worker's configured source directory.
+
+The API's existing sealed artifact omits a type-only `@types/node` peer and
+retains an unused `iconv-lite` 0.6.3. Its loaded mysql2 resolves nested iconv-lite
+0.7.3. Those packaging warnings are recorded; the monitor additionally submits
+every installed package/version, including nested and unused packages, to npm's
+documented bulk advisory endpoint. A failed installed-inventory advisory request
+is an error. The existing API code, packages, service and configuration are preserved.
 
 The website marker contains only a public repository commit and lock digest.
 Its HTTP response must carry the same digest from the responding Node process;
@@ -32,6 +40,9 @@ versions must also be checked at each release. The marker uses the last dependen
 editorial updates preserve existing deterministic runtime verification. Daily
 website source scanning supplements the existing Hostinger installed-package
 scanner; it does not claim a refreshed Hostinger result or OS process-list access.
+Private editorial handoff builds omit `.git`; their release marker uses the
+reviewed dependency-source commit/hash in `config/dependency-security-source.json`.
+Update that binding when dependency files change; it cannot authorize different locks.
 
 Reports are private under `/var/lib/seedtrade-security/latest.json`; timestamped
 history retains the last 90 executions. Severity, package, installed versions,
