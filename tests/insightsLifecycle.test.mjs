@@ -1,7 +1,11 @@
 import test from 'node:test';import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {readFileSync,existsSync} from 'node:fs';
 import {activeInsights,insightState,insightDate,insightDateRange,filterInsightHtml,filterInsightSitemap} from '../shared/insightsLifecycle.mjs';
 const articles=JSON.parse(readFileSync(new URL('../src/generated/insights.json',import.meta.url))).articles;
+
+test('Passenger cannot bypass runtime retirement through a source public sitemap',()=>{
+ assert.equal(existsSync(new URL('../public/sitemap.xml',import.meta.url)),false);
+});
 test('Euroseeds is retired while ongoing INTERPOM and all unrelated featured publications remain',()=>{
  const current=activeInsights(articles,'2026-11-30T15:00:00Z');assert.equal(current.length,4);assert(!current.some(a=>a.slug.startsWith('euroseeds')));assert(current.some(a=>a.slug.startsWith('interpom')));assert(current.some(a=>a.category==='PARTNER INSIGHT'));
 });

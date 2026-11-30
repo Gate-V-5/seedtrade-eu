@@ -48,6 +48,8 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
  const news=JSON.parse(fs.readFileSync(path.join(root,'src/generated/news.json'),'utf8'));const modifications=new Map(news.items.map(i=>[i.canonical_url,i.updated_at||i.publication_date]));
  const xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(url=>'  <url><loc>'+url+'</loc>'+(modifications.has(url)?'<lastmod>'+modifications.get(url)+'</lastmod>':'')+'</url>').join('\n')+'\n</urlset>\n'
  fs.writeFileSync(path.join(root,'dist/sitemap.xml'),xml)
- if(process.argv.includes('--sync-public'))fs.writeFileSync(path.join(root,'public/sitemap.xml'),xml)
+ // Passenger serves source public files before Node. Keep the generated sitemap
+ // in dist only so runtime Insights retirement also applies between builds.
+ if(fs.existsSync(path.join(root,'public/sitemap.xml')))throw new Error('Static public sitemap would bypass runtime Insights retirement')
  console.log('Sitemap: '+urls.length+' verified nonduplicate public canonical URLs')
 }
