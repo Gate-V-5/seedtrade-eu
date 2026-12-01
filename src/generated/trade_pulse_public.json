@@ -1,9 +1,9 @@
 {
   "schema": "SEEDTRADE_EU_SEED_TRADE_PULSE_V1",
-  "generated_at": "2026-11-24T15:55:45.773515+00:00",
+  "generated_at": "2026-12-01T23:55:51.613002+00:00",
   "classification": "PUBLIC_SAFE",
   "source": "Eurostat COMEXT DS-045409",
-  "source_artifact_sha256": "d4d376c4ceaf3d29242bfd65647837d80a883438dd2aee64b5443aaf4734c1fc",
+  "source_artifact_sha256": "6d3d84dc04c299e62d2a1b37b8eccccb4483f744423d41304c15540594d4bd85",
   "latest_completed_period": "2026-08",
   "latest_available_partial_period": "2026-09",
   "partial_period_excluded": true,
@@ -1444,11 +1444,11 @@
     "definition": "EU reporting countries with eligible paired observations in this reporting month, across the three trade views; not partner-country count."
   },
   "refresh": {
-    "last_check_at": "2026-11-24T15:55:45.773515+00:00",
-    "last_success_at": "2026-11-24T15:55:45.773515+00:00",
+    "last_check_at": "2026-12-01T23:55:51.613002+00:00",
+    "last_success_at": "2026-12-01T23:55:51.613002+00:00",
     "source_updated_at": "2026-11-13T11:00:00+0100",
     "source_timestamp_verified": true,
-    "source_manifest_sha256": "d4d376c4ceaf3d29242bfd65647837d80a883438dd2aee64b5443aaf4734c1fc",
+    "source_manifest_sha256": "6d3d84dc04c299e62d2a1b37b8eccccb4483f744423d41304c15540594d4bd85",
     "publication_rule": "All bounded slices validated; newest month has all 27 reporters, 40 CN codes and 3 flows; 24-month coverage checked against accepted historical reporter sets. Unexplained gaps reject publication. YoY withheld if reporter coverage differs. Absent cells never zero-filled; official data can be revised.",
     "scheduler_status": "LOCAL_IMPLEMENTATION_ONLY_NOT_INSTALLED",
     "errors": [],
