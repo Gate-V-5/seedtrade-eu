@@ -1,9 +1,9 @@
 {
   "format": "seedtrade-dependency-security-v1",
   "status": "SCANNED",
-  "checkedUTC": "2026-12-03T12:29:11.823Z",
-  "lockSha256": "6f535ecd6ed10584717bc37241cca2b64db1c68eaed8d05fce995744d6136d74",
-  "inventoryVerified": false,
+  "checkedUTC": "2026-12-09T21:29:46.257Z",
+  "lockSha256": "8d0899acfced39ecd64a08cc99ce4ad7e24b4c81bc4e45ff2f29b03e7b888f77",
+  "inventoryVerified": true,
   "full": {
     "counts": {
       "info": 0,
