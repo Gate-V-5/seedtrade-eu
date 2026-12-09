@@ -20,7 +20,7 @@
   "dependencies": {
     "@vitejs/plugin-react": "^6.1.1",
     "jpeg-js": "0.4.4",
-    "nodemailer": "10.1.4",
+    "nodemailer": "10.6.5",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "vite": "8.3.3"
