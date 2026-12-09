@@ -28,7 +28,7 @@
         "EU_EXPORTS"
       ],
       "artifact": "trade_pulse_public.json",
-      "sha256": "3596463a73c30f008dd8414b981cd7fcebbec888e1f3018e2c4d0d7a55841066",
+      "sha256": "5b90f61c6cde6df42706723463ed92b3ae55ac4e4bd637cac5542c6a9476ed82",
       "included_cn_code_count": 40,
       "accepted_observations": 120965,
       "source_request_grid": "40 CN8 x 27 EU reporters;2024-01 through 2026-06",

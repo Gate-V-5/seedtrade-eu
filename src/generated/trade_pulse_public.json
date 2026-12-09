@@ -1,6 +1,6 @@
 {
   "schema": "SEEDTRADE_EU_SEED_TRADE_PULSE_V1",
-  "generated_at": "2026-12-01T23:55:51.613002+00:00",
+  "generated_at": "2026-12-09T18:59:19.641707+00:00",
   "classification": "PUBLIC_SAFE",
   "source": "Eurostat COMEXT DS-045409",
   "source_artifact_sha256": "6d3d84dc04c299e62d2a1b37b8eccccb4483f744423d41304c15540594d4bd85",
@@ -1444,8 +1444,8 @@
     "definition": "EU reporting countries with eligible paired observations in this reporting month, across the three trade views; not partner-country count."
   },
   "refresh": {
-    "last_check_at": "2026-12-01T23:55:51.613002+00:00",
-    "last_success_at": "2026-12-01T23:55:51.613002+00:00",
+    "last_check_at": "2026-12-09T18:59:19.641707+00:00",
+    "last_success_at": "2026-12-09T18:59:19.641707+00:00",
     "source_updated_at": "2026-11-13T11:00:00+0100",
     "source_timestamp_verified": true,
     "source_manifest_sha256": "6d3d84dc04c299e62d2a1b37b8eccccb4483f744423d41304c15540594d4bd85",
