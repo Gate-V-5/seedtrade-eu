@@ -20,22 +20,35 @@ def digest(raw):return hashlib.sha256(raw.replace(b'\r\n',b'\n')).hexdigest()
 def write(path,value):
  temp=path.with_suffix('.tmp');temp.write_text(json.dumps(value,indent=2)+'\n',encoding='utf8');temp.chmod(0o600);temp.replace(path)
 def alert_key(context,f):return '|'.join([context,f['package'],f['advisory'],f['severity'],','.join(f['versions'])])
+def grouped_findings(reports):
+ groups={}
+ for context,report in reports.items():
+  for f in report['full']['findings']:
+   key=(f['package'],f['advisory'],f['severity']);g=groups.setdefault(key,{**f,'versions':[],'environments':[],'sources':[]})
+   g['versions']=sorted(set(g['versions']+f['versions']));g['environments']=sorted(set(g['environments']+[context]));g['sources']=sorted(set(g['sources']+f.get('sources',['npm'])))
+ return list(groups.values())
 def transition(previous,reports,errors):
  failures=previous.get('failures',0)+1 if errors else 0
- seen=previous.get('alerts',{})
- active={alert_key(context,f):f for context,report in reports.items() for f in report['full']['findings'] if RANK.get(f['severity'],0)>=3}
- # Preserve deduplication through scanner outages. Resolved findings may alert if reintroduced.
- keep={k:v for k,v in seen.items() if k in active or (errors and k.split('|',1)[0] not in reports)}
- alerts=[(key,f) for key,f in active.items() if key not in seen]
+ seen=previous.get('alerts',{});active={alert_key('advisory',f):f for f in grouped_findings(reports) if RANK.get(f['severity'],0)>=3}
+ # Migrate matching legacy environment-specific claims without resending mail.
+ migrated={}
+ for key,f in active.items():
+  claims=[v for k,v in seen.items() if k.split('|')[1:]==key.split('|')[1:]]
+  if key in seen:claims.append(seen[key])
+  if claims:
+   claim=next((v for v in claims if v.get('delivery') in ['PENDING','UNKNOWN_REQUIRES_REVIEW']),claims[0]);migrated[key]={**claim,'environments':f['environments']}
+ keep=dict(seen) if errors else {}
+ keep.update(migrated);alerts=[(key,f) for key,f in active.items() if key not in migrated]
  if failures>=3:
   key='monitor|repeated-failure'
   if key not in seen:alerts.append((key,{'failure':True}))
-  elif key in seen:keep[key]=seen[key]
+  else:keep[key]=seen[key]
  return {'failures':failures,'alerts':keep},alerts
+
 def scan(root,inventory=False):
- env={**os.environ,'SEEDTRADE_NPM_CLI':NPM,'PATH':str(Path(NODE).parent)+':'+os.environ.get('PATH','')}
+ env={**os.environ,'SEEDTRADE_NPM_CLI':NPM,'SEEDTRADE_ADVISORY_CACHE':'/var/lib/seedtrade-security/advisory-cache','PATH':str(Path(NODE).parent)+':'+os.environ.get('PATH','')}
  q=subprocess.run([NODE,str(HERE/'dependency_security.mjs'),'runtime' if inventory else 'scan',str(root)],env=env,capture_output=True,text=True,timeout=210)
- if q.returncode:raise RuntimeError('DEPENDENCY_SCAN_FAILED')
+ if q.returncode:raise RuntimeError('DEPENDENCY_SCAN_FAILED:'+q.stderr.strip()[-1000:])
  report=json.loads(q.stdout)
  if report.get('status')!='SCANNED':raise RuntimeError('SCAN_NOT_SUCCESSFUL')
  return report
@@ -53,7 +66,7 @@ def run(state_dir):
   fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
   previous=json.loads((state_dir/'state.json').read_text()) if (state_dir/'state.json').exists() else {}
   reports={};errors=[]
-  for context in ['repository','website','api']:
+  for context in ['repository','website','api','news-worker']:
    try:
     if context=='repository':
      head=json.loads(fetch(f'https://api.github.com/repos/{REPO}/git/ref/heads/main'))['object']['sha'];report=source_scan(head)
@@ -61,28 +74,36 @@ def run(state_dir):
      identity=website_identity()
      if identity.get('format')!='seedtrade-dependency-release-v1':raise ValueError('DEPLOYED_IDENTITY_INVALID')
      report=source_scan(identity['revision'],identity['lockSha256'])
-    else:
+    elif context=='api':
      root=Path('/opt/seedtrade-production/current/api').resolve(strict=True);report=scan(root,inventory=True);report['release']=root.parent.name
      q=subprocess.run(['systemctl','show','seedtrade-production.service','-p','MainPID','--value'],capture_output=True,text=True,check=True,timeout=10)
      if (Path('/proc')/q.stdout.strip()/'cwd').resolve(strict=True)!=root:raise ValueError('ACTIVE_API_RELEASE_MISMATCH')
+    else:
+     q=subprocess.run(['systemctl','show','seedtrade-news.service','-p','WorkingDirectory','--value'],capture_output=True,text=True,check=True,timeout=10)
+     root=Path(q.stdout.strip()).resolve(strict=True)
+     if not root.is_relative_to('/opt/seedtrade-news/releases'):raise ValueError('NEWS_SOURCE_IDENTITY_INVALID')
+     report=scan(root);report['release']=root.parent.name
     reports[context]=report
-   except Exception as error:errors.append({'context':context,'errorType':type(error).__name__})
+   except Exception as error:errors.append({'context':context,'errorType':type(error).__name__,'error':str(error)[:1200]})
   state,alerts=transition(previous,reports,errors)
   now=datetime.datetime.now(datetime.timezone.utc).isoformat()
-  result={'format':'seedtrade-security-monitor-v1','checkedUTC':now,'status':'SCANNER_ERROR' if errors else 'SCANNED','reports':reports,'errors':errors,'consecutiveFailures':state['failures'],'operator':'info@seedtrade.eu','productionDependenciesModified':False}
+  result={'format':'seedtrade-security-monitor-v1','checkedUTC':now,'status':'SCANNER_ERROR' if errors else 'SCANNED','reports':reports,'errors':errors,'consecutiveFailures':state['failures'],'operator':'info@seedtrade.eu','productionDependenciesModified':False,'advisorySources':['npm','github-authoritative'],'findings':grouped_findings(reports),'countsComplete':not errors}
   state.update(checkedUTC=now)
   if alerts:
    lines=['SEEDTRADE.EU security maintenance',now]
    for key,f in alerts:
     if f.get('failure'):lines.append('Monitoring failed at least three consecutive runs. Inspect the private maintenance report and restore advisory/deployment checks; no clean result is claimed.')
-    else:lines.append(f"{key.split('|')[0]}: {f['package']} {', '.join(f['versions'])}; {f['advisory']}; {f['severity']}; patched: {f['patched'] or 'not reported'}. Select the smallest patched release and run affected-workflow tests before deploying.")
+    else:lines.append(f"{', '.join(f['environments'])}: {f['package']} {', '.join(f['versions'])}; {f['advisory']}; {f['severity']}; patched: {f['patched'] or 'not reported'}. Select the smallest patched release and run affected-workflow tests before deploying.")
     # Claim durably before SMTP: ambiguous delivery is never blindly repeated.
-    state['alerts'][key]={'claimedUTC':now,'delivery':'PENDING'}
+    state['alerts'][key]={'claimedUTC':now,'delivery':'PENDING','environments':f.get('environments',[])}
    write(state_dir/'state.json',state)
    env={**os.environ}
-   for line in Path('/etc/seedtrade-production/app.env').read_text().splitlines():
-    if line.startswith('SMTP_') and '=' in line:
-     key,value=line.split('=',1);env[key]=value
+   # Use the existing running application's effective values. EnvironmentFile
+   # quoting belongs to systemd; splitting its source text would corrupt secrets.
+   pid=subprocess.check_output(['systemctl','show','seedtrade-production.service','-p','MainPID','--value'],text=True,timeout=10).strip()
+   effective=dict(item.split('=',1) for item in (Path('/proc')/pid/'environ').read_bytes().decode().split('\0') if '=' in item)
+   for key in ['SMTP_HOST','SMTP_PORT','SMTP_USER','SMTP_PASS','SMTP_FROM']:
+    if key in effective:env[key]=effective[key]
    try:
     q=subprocess.run([NODE,str(HERE/'security_notify.mjs')],input=json.dumps({'text':'\n'.join(lines)}),env=env,capture_output=True,text=True,timeout=30)
     accepted=q.returncode==0 and q.stdout.strip()=='OPERATOR_ALERT_ACCEPTED'

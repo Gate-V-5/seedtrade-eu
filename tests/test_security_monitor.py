@@ -1,6 +1,19 @@
 import importlib.util,pathlib,unittest
 spec=importlib.util.spec_from_file_location('security_monitor',pathlib.Path(__file__).resolve().parents[1]/'scripts/security_monitor.py');monitor=importlib.util.module_from_spec(spec);spec.loader.exec_module(monitor)
 class SecurityMonitorTests(unittest.TestCase):
+ def test_sources_and_environments_share_one_claim_with_environment_details(self):
+  f={'package':'ws','advisory':'GHSA-fixture','versions':['8.23.0'],'severity':'high','sources':['npm','github-authoritative'],'patched':'8.23.2'}
+  reports={k:{'full':{'findings':[f]}}for k in ['repository','website','news-worker']}
+  state,alerts=monitor.transition({},reports,[]);self.assertEqual(len(alerts),1);key,finding=alerts[0];self.assertEqual(finding['environments'],['news-worker','repository','website'])
+  state['alerts'][key]={'delivery':'ACCEPTED','environments':finding['environments']}
+  self.assertEqual(monitor.transition(state,reports,[])[1],[])
+ def test_legacy_ambiguous_operator_claim_migrates_without_resend(self):
+  f={'package':'ws','advisory':'GHSA-fixture','versions':['8.23.0'],'severity':'high'}
+  old={'alerts':{'website|ws|GHSA-fixture|high|8.23.0':{'delivery':'UNKNOWN_REQUIRES_REVIEW'}}}
+  state,alerts=monitor.transition(old,{'website':{'full':{'findings':[f]}}},[]);self.assertEqual(alerts,[]);self.assertEqual(len(state['alerts']),1);self.assertEqual(next(iter(state['alerts'].values()))['delivery'],'UNKNOWN_REQUIRES_REVIEW')
+ def test_moderate_remains_reported_without_operator_alert(self):
+  f={'package':'fixture','advisory':'GHSA-moderate','versions':['1.0.0'],'severity':'moderate'}
+  reports={'repository':{'full':{'findings':[f]}}};self.assertEqual(monitor.transition({},reports,[])[1],[]);self.assertEqual(monitor.grouped_findings(reports)[0]['environments'],['repository'])
  def test_alert_dedup_escalation_resolution_and_reintroduction(self):
   finding={'package':'fixture','advisory':'GHSA-fixture-only','versions':['1.0.0'],'severity':'high'}
   reports={'repository':{'full':{'findings':[finding]}}}

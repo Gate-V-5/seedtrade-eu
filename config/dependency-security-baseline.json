@@ -1,9 +1,571 @@
 {
   "format": "seedtrade-dependency-security-v1",
   "status": "SCANNED",
-  "checkedUTC": "2026-12-09T21:29:46.257Z",
-  "lockSha256": "8d0899acfced39ecd64a08cc99ce4ad7e24b4c81bc4e45ff2f29b03e7b888f77",
+  "checkedUTC": "2026-12-10T04:46:06.562Z",
+  "lockSha256": "664fd8f2413bc03f3b9abd57ebbb196c3a1a6c7f7eaaf3afc99db6170ef2a192",
   "inventoryVerified": true,
+  "inventoryWarnings": [],
+  "npm": {
+    "full": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "findings": []
+    },
+    "production": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "findings": []
+    }
+  },
+  "supplementary": {
+    "status": "SCANNED",
+    "checkedUTC": "2026-12-10T04:46:06.559Z",
+    "oldestSourceUTC": "2026-12-10T04:33:26.279Z",
+    "cacheMaxAgeSeconds": 3600,
+    "publicAccess": true,
+    "packagesChecked": 87,
+    "repositoriesChecked": 52,
+    "advisoriesRetrieved": 93,
+    "coverage": [
+      {
+        "package": "@asamuzakjp/css-color",
+        "version": "7.0.1",
+        "repository": "asamuzaK/cssColor",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@csstools/color-helpers",
+        "version": "6.1.3",
+        "repository": "csstools/postcss-plugins",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@csstools/css-calc",
+        "version": "3.4.0",
+        "repository": "csstools/postcss-plugins",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@csstools/css-color-parser",
+        "version": "4.2.3",
+        "repository": "csstools/postcss-plugins",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@csstools/css-parser-algorithms",
+        "version": "4.0.0",
+        "repository": "csstools/postcss-plugins",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@csstools/css-tokenizer",
+        "version": "4.0.1",
+        "repository": "csstools/postcss-plugins",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@oxc-project/types",
+        "version": "0.156.0",
+        "repository": "oxc-project/oxc",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-android-arm-eabi",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-android-arm64",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-darwin-arm64",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-darwin-x64",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-freebsd-x64",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-linux-arm-gnueabihf",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-linux-arm64-gnu",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-linux-arm64-musl",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-linux-ppc64-gnu",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-linux-s390x-gnu",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-linux-x64-gnu",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-linux-x64-musl",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-openharmony-arm64",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-win32-arm64-msvc",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/binding-win32-x64-msvc",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@rolldown/pluginutils",
+        "version": "1.0.1",
+        "repository": "rolldown/plugins",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "@vitejs/plugin-react",
+        "version": "6.1.1",
+        "repository": "vitejs/vite-plugin-react",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "agent-base",
+        "version": "7.1.4",
+        "repository": "TooTallNate/proxy-agents",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "cssstyle",
+        "version": "4.6.0",
+        "repository": "jsdom/cssstyle",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "data-urls",
+        "version": "5.0.0",
+        "repository": "jsdom/data-urls",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "debug",
+        "version": "4.4.3",
+        "repository": "debug-js/debug",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "decimal.js",
+        "version": "10.6.0",
+        "repository": "MikeMcl/decimal.js",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "detect-libc",
+        "version": "2.1.2",
+        "repository": "lovell/detect-libc",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "entities",
+        "version": "6.0.1",
+        "repository": "fb55/entities",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "fdir",
+        "version": "6.5.0",
+        "repository": "thecodrr/fdir",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "fsevents",
+        "version": "2.3.3",
+        "repository": "fsevents/fsevents",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "html-encoding-sniffer",
+        "version": "4.0.0",
+        "repository": "jsdom/html-encoding-sniffer",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "http-proxy-agent",
+        "version": "7.0.2",
+        "repository": "TooTallNate/proxy-agents",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "https-proxy-agent",
+        "version": "7.0.6",
+        "repository": "TooTallNate/proxy-agents",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "iconv-lite",
+        "version": "0.6.3",
+        "repository": "ashtuchkin/iconv-lite",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "is-potential-custom-element-name",
+        "version": "1.0.1",
+        "repository": "mathiasbynens/is-potential-custom-element-name",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "jpeg-js",
+        "version": "0.4.4",
+        "repository": "eugeneware/jpeg-js",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "js-tokens",
+        "version": "4.0.0",
+        "repository": "lydell/js-tokens",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "jsdom",
+        "version": "26.1.0",
+        "repository": "jsdom/jsdom",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "lightningcss",
+        "version": "1.33.0",
+        "repository": "parcel-bundler/lightningcss",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "lightningcss-android-arm64",
+        "version": "1.33.0",
+        "repository": "parcel-bundler/lightningcss",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "lightningcss-darwin-arm64",
+        "version": "1.33.0",
+        "repository": "parcel-bundler/lightningcss",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "lightningcss-darwin-x64",
+        "version": "1.33.0",
+        "repository": "parcel-bundler/lightningcss",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "lightningcss-freebsd-x64",
+        "version": "1.33.0",
+        "repository": "parcel-bundler/lightningcss",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "lightningcss-linux-arm-gnueabihf",
+        "version": "1.33.0",
+        "repository": "parcel-bundler/lightningcss",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "lightningcss-linux-arm64-gnu",
+        "version": "1.33.0",
+        "repository": "parcel-bundler/lightningcss",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "lightningcss-linux-arm64-musl",
+        "version": "1.33.0",
+        "repository": "parcel-bundler/lightningcss",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "lightningcss-linux-x64-gnu",
+        "version": "1.33.0",
+        "repository": "parcel-bundler/lightningcss",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "lightningcss-linux-x64-musl",
+        "version": "1.33.0",
+        "repository": "parcel-bundler/lightningcss",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "lightningcss-win32-arm64-msvc",
+        "version": "1.33.0",
+        "repository": "parcel-bundler/lightningcss",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "lightningcss-win32-x64-msvc",
+        "version": "1.33.0",
+        "repository": "parcel-bundler/lightningcss",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "loose-envify",
+        "version": "1.4.0",
+        "repository": "zertosh/loose-envify",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "lru-cache",
+        "version": "11.5.3",
+        "repository": "isaacs/node-lru-cache",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "ms",
+        "version": "2.1.3",
+        "repository": "vercel/ms",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "nanoid",
+        "version": "3.3.20",
+        "repository": "ai/nanoid",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "nodemailer",
+        "version": "10.6.5",
+        "repository": "nodemailer/nodemailer",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "nwsapi",
+        "version": "2.2.28",
+        "repository": "dperini/nwsapi",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "parse5",
+        "version": "7.3.0",
+        "repository": "inikulin/parse5",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "picocolors",
+        "version": "1.1.1",
+        "repository": "alexeyraspopov/picocolors",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "picomatch",
+        "version": "4.0.7",
+        "repository": "micromatch/picomatch",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "postcss",
+        "version": "8.5.32",
+        "repository": "postcss/postcss",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "punycode",
+        "version": "2.3.1",
+        "repository": "mathiasbynens/punycode.js",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "react",
+        "version": "18.3.1",
+        "repository": "facebook/react",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "react-dom",
+        "version": "18.3.1",
+        "repository": "facebook/react",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "rolldown",
+        "version": "1.2.18",
+        "repository": "rolldown/rolldown",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "rrweb-cssom",
+        "version": "0.8.0",
+        "repository": "rrweb-io/CSSOM",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "safer-buffer",
+        "version": "2.1.2",
+        "repository": "ChALkeR/safer-buffer",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "saxes",
+        "version": "6.0.0",
+        "repository": "lddubeau/saxes",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "scheduler",
+        "version": "0.23.2",
+        "repository": "facebook/react",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "source-map-js",
+        "version": "1.2.2",
+        "repository": "7rulnik/source-map-js",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "symbol-tree",
+        "version": "3.2.4",
+        "repository": "jsdom/js-symbol-tree",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "tinyglobby",
+        "version": "0.2.17",
+        "repository": "SuperchupuDev/tinyglobby",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "tldts",
+        "version": "7.4.24",
+        "repository": "remusao/tldts",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "tldts-core",
+        "version": "7.4.24",
+        "repository": "remusao/tldts",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "tough-cookie",
+        "version": "5.1.2",
+        "repository": "salesforce/tough-cookie",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "tr46",
+        "version": "5.1.1",
+        "repository": "jsdom/tr46",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "vite",
+        "version": "8.3.7",
+        "repository": "vitejs/vite",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "w3c-xmlserializer",
+        "version": "5.0.0",
+        "repository": "jsdom/w3c-xmlserializer",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "webidl-conversions",
+        "version": "7.0.0",
+        "repository": "jsdom/webidl-conversions",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "whatwg-encoding",
+        "version": "3.1.1",
+        "repository": "jsdom/whatwg-encoding",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "whatwg-mimetype",
+        "version": "4.0.0",
+        "repository": "jsdom/whatwg-mimetype",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "whatwg-url",
+        "version": "14.2.0",
+        "repository": "jsdom/whatwg-url",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "ws",
+        "version": "8.23.2",
+        "repository": "websockets/ws",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "xml-name-validator",
+        "version": "5.0.0",
+        "repository": "jsdom/xml-name-validator",
+        "source": "github-maintainer"
+      },
+      {
+        "package": "xmlchars",
+        "version": "2.2.0",
+        "repository": "lddubeau/xmlchars",
+        "source": "github-maintainer"
+      }
+    ],
+    "fallbacks": [],
+    "full": [],
+    "production": []
+  },
   "full": {
     "counts": {
       "info": 0,
@@ -25,5 +587,267 @@
       "total": 0
     },
     "findings": []
-  }
+  },
+  "installed": {
+    "inventory": [
+      {
+        "name": "@asamuzakjp/css-color",
+        "version": "7.0.1"
+      },
+      {
+        "name": "@csstools/color-helpers",
+        "version": "6.1.3"
+      },
+      {
+        "name": "@csstools/css-calc",
+        "version": "3.4.0"
+      },
+      {
+        "name": "@csstools/css-color-parser",
+        "version": "4.2.3"
+      },
+      {
+        "name": "@csstools/css-parser-algorithms",
+        "version": "4.0.0"
+      },
+      {
+        "name": "@csstools/css-tokenizer",
+        "version": "4.0.1"
+      },
+      {
+        "name": "@oxc-project/types",
+        "version": "0.156.0"
+      },
+      {
+        "name": "@rolldown/binding-win32-x64-msvc",
+        "version": "1.2.18"
+      },
+      {
+        "name": "@rolldown/pluginutils",
+        "version": "1.0.1"
+      },
+      {
+        "name": "@vitejs/plugin-react",
+        "version": "6.1.1"
+      },
+      {
+        "name": "agent-base",
+        "version": "7.1.4"
+      },
+      {
+        "name": "cssstyle",
+        "version": "4.6.0"
+      },
+      {
+        "name": "data-urls",
+        "version": "5.0.0"
+      },
+      {
+        "name": "debug",
+        "version": "4.4.3"
+      },
+      {
+        "name": "decimal.js",
+        "version": "10.6.0"
+      },
+      {
+        "name": "detect-libc",
+        "version": "2.1.2"
+      },
+      {
+        "name": "entities",
+        "version": "6.0.1"
+      },
+      {
+        "name": "fdir",
+        "version": "6.5.0"
+      },
+      {
+        "name": "html-encoding-sniffer",
+        "version": "4.0.0"
+      },
+      {
+        "name": "http-proxy-agent",
+        "version": "7.0.2"
+      },
+      {
+        "name": "https-proxy-agent",
+        "version": "7.0.6"
+      },
+      {
+        "name": "iconv-lite",
+        "version": "0.6.3"
+      },
+      {
+        "name": "is-potential-custom-element-name",
+        "version": "1.0.1"
+      },
+      {
+        "name": "jpeg-js",
+        "version": "0.4.4"
+      },
+      {
+        "name": "js-tokens",
+        "version": "4.0.0"
+      },
+      {
+        "name": "jsdom",
+        "version": "26.1.0"
+      },
+      {
+        "name": "lightningcss",
+        "version": "1.33.0"
+      },
+      {
+        "name": "lightningcss-win32-x64-msvc",
+        "version": "1.33.0"
+      },
+      {
+        "name": "loose-envify",
+        "version": "1.4.0"
+      },
+      {
+        "name": "lru-cache",
+        "version": "11.5.3"
+      },
+      {
+        "name": "ms",
+        "version": "2.1.3"
+      },
+      {
+        "name": "nanoid",
+        "version": "3.3.20"
+      },
+      {
+        "name": "nodemailer",
+        "version": "10.6.5"
+      },
+      {
+        "name": "nwsapi",
+        "version": "2.2.28"
+      },
+      {
+        "name": "parse5",
+        "version": "7.3.0"
+      },
+      {
+        "name": "picocolors",
+        "version": "1.1.1"
+      },
+      {
+        "name": "picomatch",
+        "version": "4.0.7"
+      },
+      {
+        "name": "postcss",
+        "version": "8.5.32"
+      },
+      {
+        "name": "punycode",
+        "version": "2.3.1"
+      },
+      {
+        "name": "react",
+        "version": "18.3.1"
+      },
+      {
+        "name": "react-dom",
+        "version": "18.3.1"
+      },
+      {
+        "name": "rolldown",
+        "version": "1.2.18"
+      },
+      {
+        "name": "rrweb-cssom",
+        "version": "0.8.0"
+      },
+      {
+        "name": "safer-buffer",
+        "version": "2.1.2"
+      },
+      {
+        "name": "saxes",
+        "version": "6.0.0"
+      },
+      {
+        "name": "scheduler",
+        "version": "0.23.2"
+      },
+      {
+        "name": "source-map-js",
+        "version": "1.2.2"
+      },
+      {
+        "name": "symbol-tree",
+        "version": "3.2.4"
+      },
+      {
+        "name": "tinyglobby",
+        "version": "0.2.17"
+      },
+      {
+        "name": "tldts",
+        "version": "7.4.24"
+      },
+      {
+        "name": "tldts-core",
+        "version": "7.4.24"
+      },
+      {
+        "name": "tough-cookie",
+        "version": "5.1.2"
+      },
+      {
+        "name": "tr46",
+        "version": "5.1.1"
+      },
+      {
+        "name": "vite",
+        "version": "8.3.7"
+      },
+      {
+        "name": "w3c-xmlserializer",
+        "version": "5.0.0"
+      },
+      {
+        "name": "webidl-conversions",
+        "version": "7.0.0"
+      },
+      {
+        "name": "whatwg-encoding",
+        "version": "3.1.1"
+      },
+      {
+        "name": "whatwg-mimetype",
+        "version": "4.0.0"
+      },
+      {
+        "name": "whatwg-url",
+        "version": "14.2.0"
+      },
+      {
+        "name": "ws",
+        "version": "8.23.2"
+      },
+      {
+        "name": "xml-name-validator",
+        "version": "5.0.0"
+      },
+      {
+        "name": "xmlchars",
+        "version": "2.2.0"
+      }
+    ],
+    "findings": [],
+    "counts": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    }
+  },
+  "installedInventoryAudited": true
 }

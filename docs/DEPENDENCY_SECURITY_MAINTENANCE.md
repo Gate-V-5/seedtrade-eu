@@ -10,9 +10,10 @@ Owner acceptance of a new high/critical production finding requires a concrete
 documented reason and mitigation before updating the baseline. Never suppress an
 advisory to make the report look clean.
 
-An advisory-service outage is an error, not a clean scan. An identical lock may
-use a recorded successful clean production scan for at most 72 hours; changed
-locks and older evidence require a successful scan. A successful release should
+An advisory-service outage is an error, not a clean scan. Every build requires
+both npm and supplementary authoritative advisory checks to succeed. The earlier
+72-hour outage fallback is removed; failed required checks stop the build.
+A successful release should
 refresh the baseline with `node scripts/dependency_security.mjs scan .
 config/dependency-security-baseline.json` after review. No script upgrades packages.
 
@@ -65,3 +66,40 @@ database history and original publishing schedules. To remove this monitoring
 addition during rollback, disable only `seedtrade-security.timer`, restore its
 saved units/current link if previously installed, and retain private reports.
 Do not alter the news or COMEXT schedules.
+
+## Supplementary authoritative advisories (2026-12-10)
+
+Every scan now combines npm with published GitHub maintainer Security Advisories.
+Package/version repository metadata comes from the public npm registry. Direct,
+transitive and platform-specific resolved lock entries are checked; runtime scans
+also include installed nested and orphan packages. npm's bundled semver engine
+evaluates ranges, including maintainer comma-separated release branches. Versions
+outside supported parseable ranges are never silently marked clean.
+
+GitHub API pagination is exhausted. If the unauthenticated API rate limit is
+reached, the same maintainer's public HTML advisory list and detail pages are
+checked with exhaustive pagination and mandatory identity/range/severity fields.
+Unknown HTML, unconfirmed empty lists, invalid responses and failed required
+requests fail the scan. Packages without a GitHub repository use the public
+GitHub global npm advisory endpoint; inaccessible required coverage is an error.
+No credentials, paid services or additional platform are introduced.
+
+Successful public responses may be shared for at most one hour. Reports include
+the oldest source timestamp, package coverage and any verified HTML fallback.
+Errors are never cached as clean data; expired evidence cannot rescue a failed
+refresh. The existing job uses its private state directory for this cache and
+retains the original 20-minute service budget and daily schedule.
+
+Findings merge by package and GHSA across sources. The report retains individual
+environments and a grouped summary; a single durable operator claim covers the
+same finding across environments. Compatible legacy claims migrate without
+resending, including ambiguous delivery claims. Existing moderate/low reporting,
+high/critical alerts, escalation, resolution/reintroduction and three consecutive
+failure policy remain. A partial failed run explicitly sets countsComplete=false
+and SCANNER_ERROR and cannot be described as zero vulnerabilities.
+
+The production scheduler checks the existing repository, website identity, API
+process inventory and configured News source. The operator's Windows workspace
+uses the same combined checker during maintenance; no new workstation scheduler
+or remote access is installed. Future News handoff sources carry both checker
+modules, the pinned lock, dependency source binding and reviewed baseline.
