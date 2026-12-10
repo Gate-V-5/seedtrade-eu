@@ -1,6 +1,14 @@
 import importlib.util,pathlib,unittest
+from unittest.mock import patch
+from types import SimpleNamespace
 spec=importlib.util.spec_from_file_location('security_monitor',pathlib.Path(__file__).resolve().parents[1]/'scripts/security_monitor.py');monitor=importlib.util.module_from_spec(spec);spec.loader.exec_module(monitor)
 class SecurityMonitorTests(unittest.TestCase):
+ def test_public_git_head_is_exact_and_never_uses_an_api_or_stale_fallback(self):
+  result=SimpleNamespace(returncode=0,stdout='a'*40+'\trefs/heads/main\n')
+  with patch.object(monitor.subprocess,'run',return_value=result)as run:
+   self.assertEqual(monitor.repository_head(),'a'*40);self.assertIn('credential.helper=',run.call_args.args[0]);self.assertEqual(run.call_args.kwargs['env']['GIT_TERMINAL_PROMPT'],'0')
+  for result in [SimpleNamespace(returncode=1,stdout=''),SimpleNamespace(returncode=0,stdout='invalid\trefs/heads/main'),SimpleNamespace(returncode=0,stdout='a'*40+'\trefs/heads/other')]:
+   with patch.object(monitor.subprocess,'run',return_value=result):self.assertRaisesRegex(RuntimeError,'HEAD_UNAVAILABLE',monitor.repository_head)
  def test_sources_and_environments_share_one_claim_with_environment_details(self):
   f={'package':'ws','advisory':'GHSA-fixture','versions':['8.23.0'],'severity':'high','sources':['npm','github-authoritative'],'patched':'8.23.2'}
   reports={k:{'full':{'findings':[f]}}for k in ['repository','website','news-worker']}

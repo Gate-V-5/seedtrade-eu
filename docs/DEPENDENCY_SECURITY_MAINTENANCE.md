@@ -76,6 +76,9 @@ also include installed nested and orphan packages. npm's bundled semver engine
 evaluates ranges, including maintainer comma-separated release branches. Versions
 outside supported parseable ranges are never silently marked clean.
 
+Repository main is identified by its exact public Git reference with credential
+helpers disabled, independently of the GitHub REST API quota. An unavailable or
+ambiguous reference fails the repository scan without a stale fallback.
 GitHub API pagination is exhausted. If the unauthenticated API rate limit is
 reached, the same maintainer's public HTML advisory list and detail pages are
 checked with exhaustive pagination and mandatory identity/range/severity fields.

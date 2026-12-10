@@ -1,6 +1,6 @@
 """Daily read-only repository/deployment audits. Runs on the existing VPS scheduler."""
 from pathlib import Path
-import argparse,datetime,hashlib,json,os,subprocess,tempfile,urllib.request
+import argparse,datetime,hashlib,json,os,re,subprocess,tempfile,urllib.request
 
 REPO='Gate-V-5/seedtrade-eu'
 NODE='/opt/seedtrade-staging/runtime/node-v22.23.4/bin/node'
@@ -17,6 +17,14 @@ def website_identity():
   if response.headers.get('X-SeedTrade-Dependency-Release')!=identity.get('lockSha256'):raise ValueError('WEBSITE_PROCESS_LOCK_MISMATCH')
   return identity
 def digest(raw):return hashlib.sha256(raw.replace(b'\r\n',b'\n')).hexdigest()
+
+def repository_head():
+ # Public Git refs have an independent transport from the quota-limited API.
+ # Never consult credentials or infer a head from stale deployment evidence.
+ q=subprocess.run(['git','-c','credential.helper=','ls-remote','--exit-code','--refs',f'https://github.com/{REPO}.git','refs/heads/main'],env={**os.environ,'GIT_TERMINAL_PROMPT':'0'},capture_output=True,text=True,timeout=30)
+ lines=q.stdout.strip().splitlines()
+ if q.returncode or len(lines)!=1 or not re.fullmatch(r'[0-9a-f]{40}\s+refs/heads/main',lines[0]):raise RuntimeError('PUBLIC_REPOSITORY_HEAD_UNAVAILABLE')
+ return lines[0].split()[0]
 def write(path,value):
  temp=path.with_suffix('.tmp');temp.write_text(json.dumps(value,indent=2)+'\n',encoding='utf8');temp.chmod(0o600);temp.replace(path)
 def alert_key(context,f):return '|'.join([context,f['package'],f['advisory'],f['severity'],','.join(f['versions'])])
@@ -69,7 +77,7 @@ def run(state_dir):
   for context in ['repository','website','api','news-worker']:
    try:
     if context=='repository':
-     head=json.loads(fetch(f'https://api.github.com/repos/{REPO}/git/ref/heads/main'))['object']['sha'];report=source_scan(head)
+     head=repository_head();report=source_scan(head)
     elif context=='website':
      identity=website_identity()
      if identity.get('format')!='seedtrade-dependency-release-v1':raise ValueError('DEPLOYED_IDENTITY_INVALID')
