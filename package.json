@@ -23,9 +23,14 @@
     "nodemailer": "10.6.5",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "vite": "8.3.3"
+    "vite": "8.3.7"
   },
   "devDependencies": {
     "jsdom": "^26.1.0"
+  },
+  "overrides": {
+    "ws": "8.23.2",
+    "tldts": "7.4.24",
+    "@asamuzakjp/css-color": "7.0.1"
   }
 }
